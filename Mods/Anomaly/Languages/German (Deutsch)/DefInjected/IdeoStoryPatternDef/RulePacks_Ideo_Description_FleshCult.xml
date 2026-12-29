@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_fleshlessonIntro] [r_lesson]. [r_fleshlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s [book] on [concept]</li>
+        <li>book-&gt;discourse</li>
+        <li>book-&gt;sermon</li>
+        <li>book-&gt;conclave</li>
+        <li>book-&gt;congregation</li>
+        <li>concept-&gt;the Blood Rites</li>
+        <li>concept-&gt;the Visceral Sacraments</li>
+        <li>concept-&gt;Sanguine Blessings</li>
+        <li>concept-&gt;Fleshbound Devotion</li>
+        <li>concept-&gt;the basics of Mangled Reverence</li>
+        <li>concept-&gt;the fundamentals of Carnal Offerings</li>
+        <li>fleshlessonIntro-&gt;Listen, you writhing masses of flesh! We gather here amidst the stench of decay and the cacophony of screams to pay homage to our undulating god! Let us revel in the symphony of agony and exalt in the divine carnage that courses through our veins! The Flesh shows us that</li>
+        <li>fleshlessonIntro-&gt;Gather 'round, you festering disciples of the flesh! Behold the pulsating altar of our depravity, where blood flows like rivers and screams echo into eternity! It will then become clear:</li>
+        <li>fleshlessonIntro-&gt;Welcome, you trembling devotees of the grotesque! As we descend into the depths of madness and embrace the putrid flesh that binds us, let us drown in the crimson tide of our devotion. It'll teach us one thing:</li>
+        <li>fleshlessonIntro-&gt;Listen, you quivering masses of sinew and bone! Here in the heart of our sacred abattoir, let us rend our flesh and tear open our souls in worship of the twisted monstrosities that dwell within! Prepare to receive their forbidden wisdom:</li>
+        <li>fleshlessonIntro-&gt;Welcome, you maddened acolytes of the macabre! As we dance upon the graves of the fallen and drink deep from the chalice of despair, let us offer our sacrificial flesh to the insatiable hunger of the inhumane. You will show everyone that</li>
+        <li>fleshlessonReinforcement-&gt;As we depart, let the echoes of our unholy communion resonate within you, driving you deeper into the embrace of our fleshly god.</li>
+        <li>fleshlessonReinforcement-&gt;Go forth, disciples, and spread the gospel of the flesh. Let the world bear witness to the glorious abominations we have beheld here today.</li>
+        <li>fleshlessonReinforcement-&gt;May the writhing tendrils of our deity guide your every step, leading you further down the path of grotesque enlightenment.</li>
+        <li>fleshlessonReinforcement-&gt;With the stench of decay clinging to your skin, go forth and sow the seeds of our unholy gospel. Let our abominable faith flourish in the shadow of our divine flesh.</li>
+        <li>fleshlessonReinforcement-&gt;Until we gather again amidst the carnage and the chaos, may the grotesque blessings of our deity be upon you, binding you ever tighter to its fleshy embrace.</li>
+    -->
+    <AM_FleshDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_fleshlessonIntro] [r_lesson]. [r_fleshlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], [book] über [concept]</li>
+        <li>book-&gt;Abhandlung</li>
+        <li>book-&gt;Predigt</li>
+        <li>book-&gt;Konklave</li>
+        <li>book-&gt;Versammlung</li>
+        <li>concept-&gt;die Blutriten</li>
+        <li>concept-&gt;die viszeralen Sakramente</li>
+        <li>concept-&gt;blutige Segnungen</li>
+        <li>concept-&gt;fleischgebundene Hingabe</li>
+        <li>concept-&gt;die Grundlagen zerfleischter Ehrfurcht</li>
+        <li>concept-&gt;die Grundzüge fleischlicher Opfergaben</li>
+        <li>fleshlessonIntro-&gt;Hört her, ihr zuckenden Fleischmassen! Wir versammeln uns hier inmitten des Gestanks der Verwesung und der Kakofonie der Schreie, um unserem wogenden Gott zu huldigen! Lasst uns in der Symphonie der Qual schwelgen und über das göttliche Gemetzel jubeln, das durch unsere Adern strömt! Das Fleisch zeigt uns, dass</li>
+        <li>fleshlessonIntro-&gt;Kommt näher, ihr eiternden Jünger des Fleisches! Seht den pulsierenden Altar unserer Verderbtheit, wo das Blut in Strömen fließt und die Schreie in die Ewigkeit hallen! Dann wird klar werden, dass</li>
+        <li>fleshlessonIntro-&gt;Willkommen, ihr zitternden Anhänger des Grotesken! Während wir in die Tiefen des Wahnsinns hinabsteigen und das faulige Fleisch umarmen, das uns bindet, wollen wir in der purpurnen Flut unserer Hingabe ertrinken. Sie wird uns lehren, dass</li>
+        <li>fleshlessonIntro-&gt;Hört her, ihr bebenden Massen aus Sehnen und Knochen! Hier im Herzen unseres heiligen Schlachthauses wollen wir unser Fleisch zerreißen und unsere Seelen aufbrechen, um die verdrehten Monstrositäten in uns zu verehren! Macht euch bereit für ihre verbotene Weisheit, dass</li>
+        <li>fleshlessonIntro-&gt;Willkommen, ihr wahnsinnigen Akolythen des Makabren! Während wir auf den Gräbern der Gefallenen tanzen und tief aus dem Kelch der Verzweiflung trinken, wollen wir dem unstillbaren Hunger des Unmenschlichen unser Opferfleisch darbringen. Ihr werdet allen zeigen, dass</li>
+        <li>fleshlessonReinforcement-&gt;Wenn wir nun scheiden, soll das Echo unserer unheiligen Kommunion in euch nachhallen und euch tiefer in die Umarmung unseres fleischlichen Gottes treiben.</li>
+        <li>fleshlessonReinforcement-&gt;Geht hin, Jünger, und verbreitet das Evangelium des Fleisches. Die Welt soll Zeuge der glorreichen Abscheulichkeiten werden, die wir heute hier erblickt haben.</li>
+        <li>fleshlessonReinforcement-&gt;Mögen die zuckenden Tentakel unserer Gottheit jeden eurer Schritte lenken und euch weiter auf den Pfad der grotesken Erleuchtung führen.</li>
+        <li>fleshlessonReinforcement-&gt;Geht hin, den Gestank der Verwesung noch auf der Haut, und sät die Saat unseres unheiligen Evangeliums. Unser abscheulicher Glaube soll im Schatten unseres göttlichen Fleisches gedeihen.</li>
+        <li>fleshlessonReinforcement-&gt;Bis wir uns inmitten von Gemetzel und Chaos wieder versammeln, möge der groteske Segen unserer Gottheit auf euch ruhen und euch immer fester an ihre fleischige Umarmung binden.</li>
+    </AM_FleshDescription.rules.rulesStrings>
+</LanguageData>

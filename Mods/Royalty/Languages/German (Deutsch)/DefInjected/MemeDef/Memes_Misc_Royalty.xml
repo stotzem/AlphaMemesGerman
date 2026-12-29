@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: psychic vampirism -->
+    <AM_PsychicVampirism.label>mentaler Vampirismus</AM_PsychicVampirism.label>
+    <!-- EN: Meditation is useless and a waste of time. If we want to master the powers of the mind we will have to rip the psychic energy from the still pulsating brains of our enemies. -->
+    <AM_PsychicVampirism.description>Meditation ist nutzlose Zeitverschwendung. Wenn wir die Kräfte des Geistes beherrschen wollen, müssen wir die mentale Energie aus den noch pulsierenden Gehirnen unserer Feinde reißen.</AM_PsychicVampirism.description>
+    <!-- EN:
+        <li>memeAdjective-&gt;draining</li>
+        <li>memeAdjective-&gt;psychic</li>
+        <li>memeHyphenPrefix-&gt;mind</li>
+        <li>memeConcept-&gt;psychic draining</li>
+        <li>memeLeaderNoun-&gt;thaumaturge</li>
+        <li>memeMoralist-&gt;sorcerer</li>
+        <li>memeMoralist-&gt;warlock</li>
+    -->
+    <AM_PsychicVampirism.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;aussaugend</li>
+        <li>memeAdjective-&gt;mental</li>
+        <li>memeHyphenPrefix-&gt;psycho</li>
+        <li>memeHyphenPrefix-&gt;mento</li>
+        <li>memeComPrefix-&gt;Geist</li>
+        <li>memeComPrefix-&gt;Hirn</li>
+        <li>memeConcept-&gt;Geistesentleerung</li>
+        <li>memeConceptGender-&gt;|F|Geistesentleerung</li>
+        <li>memeConceptGenGender-&gt;|F|Geistesentleerung</li>
+        <li>memeLeaderNoun-&gt;Thaumaturg</li>
+        <li>memeLeaderNounGender-&gt;|M|Thaumaturg</li>
+        <li>memeLeaderNounComSuffix-&gt;thaumaturg</li>
+        <li>memeMoralist-&gt;Zauberer</li>
+        <li>memeMoralist-&gt;Hexenmeister</li>
+        <li>memeMoralistGender-&gt;|M|Zauberer</li>
+        <li>memeMoralistGender-&gt;|M|Hexenmeister</li>
+        <li>memeMoralistComSuffix-&gt;zauberer</li>
+        <li>memeMoralistComSuffix-&gt;hexenmeister</li>
+    </AM_PsychicVampirism.generalRules.rulesStrings>
+    <!-- EN:
+        <li>creation(tag=meme_PsychicVampirism)        -&gt;[deity0_name] gifted humanity with psychic powers so we can follow [deity0_possessive] will.</li>
+        <li>episode(uses=1,tag=meme_PsychicVampirism)  -&gt;[deity0_name] said to all the [memberNamePlural], "The power of the mind is limitless. Drain the mind of your enemies and you will be unstoppable."</li>
+        <li>intro(tag=meme_PsychicVampirism)           -&gt;[memberNamePlural] built a great [altarName] on the [place_summary] [place_name], a place of learning and a school to hone one's psychic powers to exalt [deity0_name]'s will.</li>
+        <li>conflict(tag=meme_PsychicVampirism)        -&gt;A coward [foeLeader], seeking to deny the will of [deity0_name], told [foeLeader_possessive] [foeSoldiers] to attack [deity0_name]'s followers with insane psychic powers.</li>
+        <li>founderJoin(tag=meme_PsychicVampirism)     -&gt;[deity0_name] blessed a [place_job] named [founderName] with [deity0_possessive] uncanny mental prowess, and [founder_pronoun] drained the mental energies of the attackers, leaving them powerless.</li>
+        <li>victory(tag=meme_PsychicVampirism)         -&gt;[founderName] approached the kneeling [foeLeader] and slaughtered [foeLeader_objective] for the glory of [deity0_name].</li>
+        <li>setup(tag=meme_PsychicVampirism)           -&gt;Our founder [founderName] was a psychic warrior living in the shattered ruins of a fallen Glitterworld. [founder_pronoun] had an incredible mental discipline, that manifested in wild psychic powers.</li>
+        <li>story(uses=1,tag=meme_PsychicVampirism)    -&gt;[founder_pronoun] undertood that your mind must be honed to be used as a weapon, and that psychic power is something that must be acquired by force. No senseless meditation technique will turn you into a bastion of psychic powers.</li>
+        <li>lessonIntro(tag=meme_PsychicVampirism)         -&gt;In all my years teaching the discipline of mind combat, I learned one lesson that is more important than anything else:</li>
+        <li>lesson(tag=meme_PsychicVampirism)              -&gt;psychic powers must be acquired by force, pried from the still pulsating mind of a fallen enemy</li>
+        <li>lessonReinforcement(tag=meme_PsychicVampirism) -&gt;Others will try to convince you that ancient techniques of meditation are somehow more useful than laying the mind of your enemies bare and ripping their psychic power for your own use. They are fools.</li>
+        <li>archistBasis(tag=meme_PsychicVampirism)    -&gt;The archotechs are pure minds, pristine intellects that are so far beyond anything else as to be like gods. They didn't get to their stage by playing nice.</li>
+        <li>archistFact(tag=meme_PsychicVampirism)     -&gt;Psychic powers are a gift from the archotechs. But it is a gift that we will need to pry from the still pulsating minds of our fallen enemies.</li>
+        <li>archistProphecy(tag=meme_PsychicVampirism) -&gt;[inTheEnd], the archotechs will choose those with the greatest psychic powers, and only them will be allowed to transcend.</li>
+        <li>animistFact(tag=meme_PsychicVampirism)     -&gt;The spirits are the ultimate minds, and by prying the psychic power from the still pulsating minds of our fallen enemies we can commune with them.</li>
+        <li>serketistProphecy(tag=meme_PsychicVampirism)-&gt;[itIsSaid] we will pry the psychic power from the still pulsating minds of our fallen enemies, and use those newfound powers to venerate our beloved insects.</li>
+        <li>chthonianProphecy(tag=meme_PsychicVampirism)-&gt;These eldritch entities are the ultimate intellects, as vast and deep as entire nebulae, their madness engulfing a thousand stars. Only by prying the psychic power from the still pulsating minds of our fallen enemies can we hope to stand against them.</li>
+        <li>esotericismProphecy(tag=meme_PsychicVampirism)-&gt;We will pry the psychic power from the still pulsating minds of our fallen enemies to unlock all these secrets, baring them for all to see.</li>
+        <li>eschatologismFact(tag=meme_PsychicVampirism)-&gt;We will pryg the psychic power from the still pulsating minds of our fallen enemies and use our destructive powers to slaughter everyone who stands in our way.</li>
+        <li>introMemo(tag=meme_PsychicVampirism)-&gt;There have been rumours floating around that a competing company is using psychics to try and uncover some of our corporate secrets. This cannot be allowed to stand, so if you have any info that could lead to apprehending these disgusting corporate spies feel free to contact us ASAP.</li>
+    -->
+    <AM_PsychicVampirism.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_PsychicVampirism)-&gt;[deity0_name] schenkte der Menschheit mentale Kräfte, damit wir [deity0_possessive]em Willen folgen können.</li>
+        <li>episode(uses=1,tag=meme_PsychicVampirism)-&gt;[deity0_name] sprach zu allen [members_dat]: "Die Kraft des Geistes ist grenzenlos. Saugt den Geist eurer Feinde aus, und ihr werdet unaufhaltsam sein."</li>
+        <li>intro(tag=meme_PsychicVampirism)-&gt;Auf [place_summary_dat_def] [place_name] errichteten die [members_nom] ein großes Heiligtum namens [altarName], einen Ort des Lernens und eine Schule, um die eigenen mentalen Kräfte zu schärfen und den Willen [deity0_name_s] zu preisen.</li>
+        <li>conflict(tag=meme_PsychicVampirism)-&gt;[ein_Anfuehrer_feige] wollte den Willen [deity0_name_s] missachten und ließ die Anhänger [deity0_name_s] mit irrsinnigen mentalen Kräften angreifen.</li>
+        <li>founderJoin(tag=meme_PsychicVampirism)-&gt;[deity0_name] segnete [einen_Arbeiter] namens [founderName] mit [deity0_possessive]er unheimlichen Geisteskraft, und [founder_pronoun] saugte die mentalen Energien der Angreifer aus, bis sie machtlos waren.</li>
+        <li>victory(tag=meme_PsychicVampirism)-&gt;[founderName] trat vor [den_Anfuehrer] und machte dem Ganzen ein blutiges Ende, zum Ruhme [deity0_name_s].</li>
+        <li>setup(tag=meme_PsychicVampirism)-&gt;[unser_Gruender] [founderName] kämpfte mit der Kraft des Geistes und lebte in den zerstörten Ruinen einer gefallenen Glitzerwelt. [founder_pronoun] besaß eine unglaubliche geistige Disziplin, die sich in wilden mentalen Kräften äußerte.</li>
+        <li>story(uses=1,tag=meme_PsychicVampirism)-&gt;[founderName] verstand, dass man den Geist schärfen muss, um ihn als Waffe zu nutzen, und dass mentale Kraft mit Gewalt errungen werden muss. Keine sinnlose Meditationstechnik macht dich zu einer Bastion mentaler Macht.</li>
+        <li>lessonIntro(tag=meme_PsychicVampirism)-&gt;In all den Jahren, in denen ich die Kunst des Geisteskampfes lehrte, lernte ich eine Lektion, die wichtiger ist als alles andere: dass</li>
+        <li>lesson(tag=meme_PsychicVampirism)-&gt;mentale Kräfte mit Gewalt errungen werden müssen, herausgerissen aus dem noch pulsierenden Geist eines gefallenen Feindes</li>
+        <li>lessonReinforcement(tag=meme_PsychicVampirism)-&gt;Andere werden versuchen, dir einzureden, uralte Meditationstechniken seien nützlicher, als den Geist deiner Feinde bloßzulegen und ihnen die mentale Kraft zu entreißen. Sie sind Narren.</li>
+        <li>archistBasis(tag=meme_PsychicVampirism)-&gt;Die Archotechs sind reiner Geist, makelloser Verstand, allem anderen so weit voraus, dass sie Göttern gleichen. Mit Nettigkeit haben sie das nicht erreicht.</li>
+        <li>archistFact(tag=meme_PsychicVampirism)-&gt;Mentale Kräfte sind ein Geschenk der Archotechs. Doch es ist ein Geschenk, das wir aus dem noch pulsierenden Geist unserer gefallenen Feinde herausreißen müssen.</li>
+        <li>archistProphecy(tag=meme_PsychicVampirism)-&gt;[inTheEnd] werden die Archotechs jene mit den größten mentalen Kräften auswählen, und nur sie dürfen transzendieren.</li>
+        <li>animistFact(tag=meme_PsychicVampirism)-&gt;Die Geister sind der höchste Verstand, und wenn wir die mentale Kraft aus dem noch pulsierenden Geist unserer gefallenen Feinde reißen, können wir mit ihnen in Verbindung treten.</li>
+        <li>serketistProphecy(tag=meme_PsychicVampirism)-&gt;[itIsSaid], dass wir die mentale Kraft aus dem noch pulsierenden Geist unserer gefallenen Feinde reißen und mit ihr unsere geliebten Insekten verehren werden.</li>
+        <li>chthonianProphecy(tag=meme_PsychicVampirism)-&gt;Diese unheimlichen Wesen sind der höchste Verstand, so gewaltig und tief wie ganze Nebel, und ihr Wahnsinn verschlingt tausend Sterne. Nur wenn wir die mentale Kraft aus dem noch pulsierenden Geist unserer gefallenen Feinde reißen, können wir hoffen, gegen sie zu bestehen.</li>
+        <li>esotericismProphecy(tag=meme_PsychicVampirism)-&gt;Wir werden die mentale Kraft aus dem noch pulsierenden Geist unserer gefallenen Feinde reißen, um all diese Geheimnisse zu lüften und vor aller Augen bloßzulegen.</li>
+        <li>eschatologismFact(tag=meme_PsychicVampirism)-&gt;Wir werden die mentale Kraft aus dem noch pulsierenden Geist unserer gefallenen Feinde reißen und mit unseren zerstörerischen Kräften jeden abschlachten, der uns im Weg steht.</li>
+        <li>introMemo(tag=meme_PsychicVampirism)-&gt;Gerüchten zufolge setzt ein Konkurrenzunternehmen Medien ein, um an unsere Firmengeheimnisse zu kommen. Das können wir nicht hinnehmen. Wenn ihr also Hinweise habt, die zur Ergreifung dieser widerlichen Firmenspione führen könnten, meldet euch bitte umgehend bei uns.</li>
+        <li>ein_Anfuehrer_feige(foeLeader_gender!=Female)-&gt;ein feiger [place_foeLeader_mas_nom_indef]</li>
+        <li>ein_Anfuehrer_feige(foeLeader_gender==Female)-&gt;eine feige [place_foeLeader_fem_nom_indef]</li>
+        <li>ein_Anfuehrer_feige(priority=-1)-&gt;ein feiger [foeLeader]</li>
+        <li>unser_Gruender(founder_gender!=Female)-&gt;unser Gründer</li>
+        <li>unser_Gruender(founder_gender==Female)-&gt;unsere Gründerin</li>
+    </AM_PsychicVampirism.descriptionMaker.rules.rulesStrings>
+    <!-- EN: Psychics -->
+    <AM_PsychicVampirism.symbolPacks.0.ideoName>|M|Psychismus</AM_PsychicVampirism.symbolPacks.0.ideoName>
+    <!-- EN: pshychic powers -->
+    <AM_PsychicVampirism.symbolPacks.0.theme>der mentalen Kräfte</AM_PsychicVampirism.symbolPacks.0.theme>
+    <!-- EN: psychic -->
+    <AM_PsychicVampirism.symbolPacks.0.adjective>mental</AM_PsychicVampirism.symbolPacks.0.adjective>
+    <!-- EN: psychic -->
+    <AM_PsychicVampirism.symbolPacks.0.member>Psychist</AM_PsychicVampirism.symbolPacks.0.member>
+    <!-- EN: Mentalism -->
+    <AM_PsychicVampirism.symbolPacks.1.ideoName>|M|Mentalismus</AM_PsychicVampirism.symbolPacks.1.ideoName>
+    <!-- EN: mentalism -->
+    <AM_PsychicVampirism.symbolPacks.1.theme>des Mentalismus</AM_PsychicVampirism.symbolPacks.1.theme>
+    <!-- EN: mentalist -->
+    <AM_PsychicVampirism.symbolPacks.1.adjective>mentalistisch</AM_PsychicVampirism.symbolPacks.1.adjective>
+    <!-- EN: mentalist -->
+    <AM_PsychicVampirism.symbolPacks.1.member>Mentalist</AM_PsychicVampirism.symbolPacks.1.member>
+    <!-- EN: Psionics -->
+    <AM_PsychicVampirism.symbolPacks.2.ideoName>|F|Psionik</AM_PsychicVampirism.symbolPacks.2.ideoName>
+    <!-- EN: psionics -->
+    <AM_PsychicVampirism.symbolPacks.2.theme>der Psionik</AM_PsychicVampirism.symbolPacks.2.theme>
+    <!-- EN: psionic -->
+    <AM_PsychicVampirism.symbolPacks.2.adjective>psionisch</AM_PsychicVampirism.symbolPacks.2.adjective>
+    <!-- EN: psion -->
+    <AM_PsychicVampirism.symbolPacks.2.member>Psioniker</AM_PsychicVampirism.symbolPacks.2.member>
+</LanguageData>

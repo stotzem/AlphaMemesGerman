@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: required -->
+    <AM_FungusEating_Required.label>benötigt</AM_FungusEating_Required.label>
+    <!-- EN: Fungus sustains us where surface crops fail. We should eat nothing that cannot thrive in the darkness.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Eating anything different than insect meat, insect jelly or fungus will make the colonist vomit immediately. -->
+    <AM_FungusEating_Required.description>Pilze ernähren uns dort, wo die Feldfrüchte der Oberfläche versagen. Wir sollten nichts essen, was nicht im Dunkeln gedeiht.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Wer etwas anderes als Insektenfleisch, Insektengelee oder Pilze isst, erbricht sich sofort.</AM_FungusEating_Required.description>
+</LanguageData>

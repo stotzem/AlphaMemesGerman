@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: reduced -->
+    <AM_CombatProwess_Reduced.label>verringert</AM_CombatProwess_Reduced.label>
+    <!-- EN: Although we won't hesitate to defend ourselves if the situation warrants it, we have grown dependent on our dryads for our defense. -->
+    <AM_CombatProwess_Reduced.description>Wenn die Lage es erfordert, zögern wir nicht, uns zu verteidigen. Doch inzwischen verlassen wir uns dabei ganz auf unsere Dryaden.</AM_CombatProwess_Reduced.description>
+
+    <!-- EN: distance -->
+    <AM_CombatProwess_Increased.label>Fernkampf</AM_CombatProwess_Increased.label>
+    <!-- EN: Sniper rifles, carbines, revolvers, all ranged weapons are our expertise. We will master their use and defend ourselves from anyone who dares oppose us.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Any ranged weapons used by colonists receive a 20% range increase. Mortars and other artillery weapons are not counted as ranged for this purpose. -->
+    <AM_CombatProwess_Increased.description>Scharfschützengewehre, Karabiner, Revolver: Mit allen Fernkampfwaffen kennen wir uns aus. Wir werden ihren Gebrauch meistern und uns gegen jeden verteidigen, der es wagt, sich uns entgegenzustellen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Alle Fernkampfwaffen der Kolonisten erhalten 20 % mehr Reichweite. Mörser und andere Artillerie zählen dabei nicht als Fernkampfwaffen.</AM_CombatProwess_Increased.description>
+
+    <!-- EN: melee -->
+    <AM_CombatProwess_Melee.label>Nahkampf</AM_CombatProwess_Melee.label>
+    <!-- EN: Swords, maces, axes, all melee weapons are our expertise. We will master their use and defend ourselves from anyone who dares oppose us.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Any melee attacks by colonists have a 20% stun chance. -->
+    <AM_CombatProwess_Melee.description>Schwerter, Streitkolben, Äxte: Mit allen Nahkampfwaffen kennen wir uns aus. Wir werden ihren Gebrauch meistern und uns gegen jeden verteidigen, der es wagt, sich uns entgegenzustellen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Nahkampfangriffe der Kolonisten betäuben mit einer Chance von 20 %.</AM_CombatProwess_Melee.description>
+</LanguageData>

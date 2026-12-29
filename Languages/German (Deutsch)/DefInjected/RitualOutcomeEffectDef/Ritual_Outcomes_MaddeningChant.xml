@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: If the incantation ritual goes well (positive outcome) it will provide a mood bonus and cause mental breaks. A negative outcome will have no effect except a mood penalty. -->
+    <AM_MaddeningChantOutcome.description>Verläuft das Beschwörungsritual gut (positives Ergebnis), gibt es einen Stimmungsbonus und löst Nervenzusammenbrüche aus. Ein negatives Ergebnis hat außer einem Stimmungsabzug keine Wirkung.</AM_MaddeningChantOutcome.description>
+    <!-- EN: room impressiveness -->
+    <AM_MaddeningChantOutcome.comps.0.label>Raumeindruck</AM_MaddeningChantOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <AM_MaddeningChantOutcome.comps.1.label>Teilnehmerzahl</AM_MaddeningChantOutcome.comps.1.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <AM_MaddeningChantOutcome.comps.2.label>Sozialer Eindruck von {PAWN_labelShort}</AM_MaddeningChantOutcome.comps.2.label>
+    <!-- EN: speaker's social impact -->
+    <AM_MaddeningChantOutcome.comps.2.labelAbstract>Sozialer Eindruck des Redners</AM_MaddeningChantOutcome.comps.2.labelAbstract>
+    <!-- EN: Rational -->
+    <AM_MaddeningChantOutcome.outcomeChances.0.label>Vernünftig</AM_MaddeningChantOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was rational and sane! What was that? There was no shared insanity, no cackling forbidden whispers of madness. What a bore. -->
+    <AM_MaddeningChantOutcome.outcomeChances.0.description>Das Ritual '{0}' war vernünftig und normal! Was sollte das denn? Kein gemeinsamer Wahnsinn, kein gackerndes, verbotenes Flüstern des Irrsinns. Wie öde.</AM_MaddeningChantOutcome.outcomeChances.0.description>
+    <!-- EN: Deranged -->
+    <AM_MaddeningChantOutcome.outcomeChances.1.label>Verrückt</AM_MaddeningChantOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was suitably deranged. One person's craziness is another person's reality. -->
+    <AM_MaddeningChantOutcome.outcomeChances.1.description>Das Ritual '{0}' war angemessen verrückt. Was für den einen Irrsinn ist, ist für den anderen die Wirklichkeit.</AM_MaddeningChantOutcome.outcomeChances.1.description>
+    <!-- EN: Psychotic -->
+    <AM_MaddeningChantOutcome.outcomeChances.2.label>Psychotisch</AM_MaddeningChantOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was psychotic. There's a fine line between genius and insanity. We have erased this line. -->
+    <AM_MaddeningChantOutcome.outcomeChances.2.description>Das Ritual '{0}' war psychotisch. Genie und Wahnsinn trennt nur ein schmaler Grat. Wir haben ihn ausradiert.</AM_MaddeningChantOutcome.outcomeChances.2.description>
+    <!-- EN: Insane -->
+    <AM_MaddeningChantOutcome.outcomeChances.3.label>Wahnsinnig</AM_MaddeningChantOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was thoroughly insane! Sweet, crazy conversations full of half sentences, daydreams and misunderstandings more thrilling than understanding could ever be. -->
+    <AM_MaddeningChantOutcome.outcomeChances.3.description>Das Ritual '{0}' war durch und durch wahnsinnig! Süße, verrückte Gespräche voller halber Sätze, Tagträume und Missverständnisse, aufregender, als Verstehen je sein könnte.</AM_MaddeningChantOutcome.outcomeChances.3.description>
+</LanguageData>

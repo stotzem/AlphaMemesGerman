@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Note that unless you have Alpha Animals, this ritual will only produce Eyelings. A sublime quality result will always result in an Unblinking Eye. -->
+    <AM_OcularWarping.description>Beachte: Ohne Alpha Animals bringt dieses Ritual nur Äuglinge hervor. Ein erhabenes Ergebnis bringt immer ein Starrendes Auge (Unblinking Eye) hervor.</AM_OcularWarping.description>
+    <!-- EN: participant count -->
+    <AM_OcularWarping.comps.1.label>Teilnehmerzahl</AM_OcularWarping.comps.1.label>
+    <!-- EN: started at altar or ideogram -->
+    <AM_OcularWarping.comps.2.label>an Altar oder Ideogramm begonnen</AM_OcularWarping.comps.2.label>
+    <!-- EN: an altar or an ideogram -->
+    <AM_OcularWarping.comps.2.expectedThingLabelTip>ein Altar oder ein Ideogramm</AM_OcularWarping.comps.2.expectedThingLabelTip>
+    <!-- EN: Terrible -->
+    <AM_OcularWarping.outcomeChances.0.label>Schrecklich</AM_OcularWarping.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible! A very weak ocular monster has joined the colony. -->
+    <AM_OcularWarping.outcomeChances.0.description>Das Ritual '{0}' war schrecklich! Ein sehr schwaches Augenmonster hat sich der Kolonie angeschlossen.</AM_OcularWarping.outcomeChances.0.description>
+    <!-- EN: Boring -->
+    <AM_OcularWarping.outcomeChances.1.label>Langweilig</AM_OcularWarping.outcomeChances.1.label>
+    <!-- EN: The {0} was incredibly boring. A weak ocular monster has joined the colony. -->
+    <AM_OcularWarping.outcomeChances.1.description>Das Ritual '{0}' war unfassbar langweilig. Ein schwaches Augenmonster hat sich der Kolonie angeschlossen.</AM_OcularWarping.outcomeChances.1.description>
+    <!-- EN: Satisfying -->
+    <AM_OcularWarping.outcomeChances.2.label>Überzeugend</AM_OcularWarping.outcomeChances.2.label>
+    <!-- EN: The {0} was satisfying. A medium-sized ocular monster has joined the colony. -->
+    <AM_OcularWarping.outcomeChances.2.description>Das Ritual '{0}' war überzeugend. Ein mittelgroßes Augenmonster hat sich der Kolonie angeschlossen.</AM_OcularWarping.outcomeChances.2.description>
+    <!-- EN: Spectacular -->
+    <AM_OcularWarping.outcomeChances.3.label>Spektakulär</AM_OcularWarping.outcomeChances.3.label>
+    <!-- EN: The {0} was spectacular! A large ocular monster has joined the colony. -->
+    <AM_OcularWarping.outcomeChances.3.description>Das Ritual '{0}' war spektakulär! Ein großes Augenmonster hat sich der Kolonie angeschlossen.</AM_OcularWarping.outcomeChances.3.description>
+    <!-- EN: Sublime -->
+    <AM_OcularWarping.outcomeChances.4.label>Erhaben</AM_OcularWarping.outcomeChances.4.label>
+    <!-- EN: The {0} was sublime! An Unblinking Eye has pledged its servitude to the colony. -->
+    <AM_OcularWarping.outcomeChances.4.description>Das Ritual '{0}' war erhaben! Ein Starrendes Auge (Unblinking Eye) hat der Kolonie seine Dienste geschworen.</AM_OcularWarping.outcomeChances.4.description>
+</LanguageData>

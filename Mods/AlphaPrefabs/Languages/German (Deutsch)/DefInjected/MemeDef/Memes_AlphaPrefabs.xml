@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: prefab preference -->
+    <AM_PrefabPreference.label>Vorliebe für Fertigbauten</AM_PrefabPreference.label>
+    <!-- EN: Opting for precision in urban development, we favor the swift integration of prefabricated structures for our city. Rather than traditional construction, we choose ready-made buildings for homes, workshops, and leisure spots. This approach enables us to expedite the city-building process, providing accessible and inclusive spaces for everyone's needs. -->
+    <AM_PrefabPreference.description>Bei der Stadtentwicklung setzen wir auf Präzision und auf die schnelle Einbindung vorgefertigter Gebäude. Statt auf herkömmliche Weise zu bauen, wählen wir fertige Bauten für Wohnungen, Werkstätten und Freizeitorte. So kommt der Ausbau der Stadt schneller voran, und es entstehen zugängliche Räume für die Bedürfnisse aller.</AM_PrefabPreference.description>
+    <!-- EN:
+        <li>memeAdjective-&gt;practical</li>
+        <li>memeAdjective-&gt;pragmatic</li>
+        <li>memeAdjective-&gt;workable</li>
+        <li>memeLeaderNoun-&gt;organizer</li>
+        <li>memeMoralist-&gt;scheduler</li>
+        <li>memeConcept-&gt;practicality</li>
+    -->
+    <AM_PrefabPreference.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;praktisch</li>
+        <li>memeAdjective-&gt;pragmatisch</li>
+        <li>memeAdjective-&gt;umsetzbar</li>
+        <li>memeComPrefix-&gt;Fertig</li>
+        <li>memeComPrefix-&gt;Modul</li>
+        <li>memeConcept-&gt;Zweckmäßigkeit</li>
+        <li>memeConceptGender-&gt;|F|Zweckmäßigkeit</li>
+        <li>memeConceptGenGender-&gt;|F|Zweckmäßigkeit</li>
+        <li>memeLeaderNoun-&gt;Organisator</li>
+        <li>memeLeaderNounGender-&gt;|M|Organisator</li>
+        <li>memeLeaderNounComSuffix-&gt;organisator</li>
+        <li>memeMoralist-&gt;Terminplaner</li>
+        <li>memeMoralistGender-&gt;|M|Terminplaner</li>
+        <li>memeMoralistComSuffix-&gt;terminplaner</li>
+    </AM_PrefabPreference.generalRules.rulesStrings>
+    <!-- EN:
+        <li>creation(tag=meme_PrefabPreference)        -&gt;[deity0_name] taught all of [deity0_possessive] followers to be practical and to avoid wasting time in needless tasks.</li>
+        <li>episode(uses=1,tag=meme_PrefabPreference)  -&gt;Speaking to the believers, [deity0_name] said: "Thou shalt honor the efficiency of swift assembly. In the realm of prefabs, time is sacred; therefore, build with haste and precision".</li>
+        <li>intro(tag=meme_PrefabPreference)           -&gt;On the [place_summary] [place_name], the [memberNamePlural] found the words of [deity0_name] whispering to them through a well designed building.</li>
+        <li>conflict(tag=meme_PrefabPreference)        -&gt;A foreman [foeLeader] envied the automated building processes of the [memberNamePlural], and [foeLeader_possessive] [foeSoldiers] destroyed their workshops with [place_personalWeapon]s.</li>
+        <li>founderJoin(tag=meme_PrefabPreference)     -&gt;A cunning [place_job] named [founderName] created an amazing prefabricated defensive emplacement to warn the [memberNamePlural] of the approach of the [foeSoldiers].</li>
+        <li>victory(tag=meme_PrefabPreference)         -&gt;[founderName] received divine technological knowledge from [deity0_name], and used it to replicate the prefabricated defensive emplacement so they could defeat the [foeSoldiers].</li>
+        <li>setup(tag=meme_PrefabPreference)           -&gt;[founderName] was aen engineer. [founder_pronoun] spent decades of [founder_possessive] life teaching others to embrace the diversity of design. To let no structure exclude, and ensure that every prefab bears the mark of inclusivity, welcoming all into its preordained walls.</li>
+        <li>story(uses=1,tag=meme_PrefabPreference)    -&gt;[founderName] understood better than anyone else that one should forsake the temptation of unnecessary customization, for in simplicity lies the strength and harmony of prefabricated creations.</li>
+        <li>lessonIntro(tag=meme_PrefabPreference)         -&gt;The ancient builders of Earth were absolutely right. They teach us that</li>
+        <li>lesson(tag=meme_PrefabPreference)              -&gt;one should utilize materials wisely, for in the realm of prefabs, sustainability is the cornerstone of efficient construction</li>
+        <li>lessonReinforcement(tag=meme_PrefabPreference) -&gt;We must strive for functional elegance over unnecessary embellishments.</li>
+        <li>archistBasis(tag=meme_PrefabPreference)    -&gt;Archotechs show us that we must ensure that every edifice accommodates the diverse data patterns of inhabitants, fostering a harmonious blend of functionality and adaptability.</li>
+        <li>archistFact(tag=meme_PrefabPreference)     -&gt;Fusion of functional aesthetics is essential.</li>
+        <li>archistProphecy(tag=meme_PrefabPreference) -&gt;[inTheEnd], only those who infuse self-learning mechanisms within structures, enabling them to dynamically adapt and evolve in response to the ever-changing needs of the sentient entities within the urban nexus will be ready to transcend.</li>
+        <li>animistBasis(tag=meme_PrefabPreference)    -&gt;Invoke the swift spirits in the crafting of our dwellings. Let the rhythm of the unseen guide our hands to build swiftly, creating shelters that resonate with the heartbeat of the earth.</li>
+        <li>animistFact(tag=meme_PrefabPreference)     -&gt;Design structures that welcome all, ensuring the flow of positive energies through every nook and cranny.</li>
+        <li>animistProphecy(tag=meme_PrefabPreference) -&gt;[itIsSaid] only those who adorned our structures with symbols that resonate with the ancient energies, weaving a tapestry of purpose and meaning into the fabric of our tribal existence, will be ready to commune with the spirits.</li>
+        <li>serketistProphecy(tag=meme_PrefabPreference)-&gt;[itIsSaid] we will understand that we should construct shelters interwoven with the exoskeletons of sacred insects, fostering a symbiotic bond that resonates with the collective heartbeat of the hive.</li>
+        <li>chthonianProphecy(tag=meme_PrefabPreference)-&gt;We will embrace the eldritch aesthetic in our constructions and invoke the cosmic energies to infuse structures with the otherworldly, creating architectural marvels.</li>
+        <li>esotericismProphecy(tag=meme_PrefabPreference)-&gt;We will imbibe occult wisdom into the very foundations of our abodes. Encode esoteric symbols and mystic runes in the architectural design, forging structures that resonate with the arcane energies of the unseen realms.</li>
+        <li>eschatologismFact(tag=meme_PrefabPreference)-&gt;We will prepare for the inevitable end in every dwelling. Construct shelters as sanctuaries against the impending cataclysm, where the echoes of doom reverberate in every stone, serving as both a testament and refuge in the face of the impending apocalypse.</li>
+        <li>introMemo(tag=meme_PrefabPreference)-&gt;Make a note in your calendars: the new line of corporate prefabs is now available for purchase for all departments. Please fill a request with your nearest Provisions office and remember to include Form A12-B to expedite the process.</li>
+    -->
+    <AM_PrefabPreference.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_PrefabPreference)-&gt;[deity0_name] lehrte alle [deity0_possessive]e Anhänger, praktisch zu denken und keine Zeit mit unnötigen Aufgaben zu verschwenden.</li>
+        <li>episode(uses=1,tag=meme_PrefabPreference)-&gt;[deity0_name] sprach zu den Gläubigen: "Du sollst die Effizienz des schnellen Aufbaus ehren. Im Reich der Fertigbauten ist die Zeit heilig; darum baue mit Eile und Präzision."</li>
+        <li>intro(tag=meme_PrefabPreference)-&gt;Auf [place_summary_dat_def] [place_name] vernahmen die [members_nom], wie ihnen die Worte [deity0_name_s] durch ein gut entworfenes Gebäude zugeflüstert wurden.</li>
+        <li>conflict(tag=meme_PrefabPreference)-&gt;[ein_Anfuehrer] beneidete die [members_acc] um ihre automatisierten Bauverfahren und ließ ihre Werkstätten mit [place_personalWeapons_dat] zerstören.</li>
+        <li>founderJoin(tag=meme_PrefabPreference)-&gt;[ein_Gruender_gerissen] namens [founderName] schuf eine erstaunliche vorgefertigte Verteidigungsstellung, die die [members_acc] vor dem Anrücken der Feinde warnte.</li>
+        <li>victory(tag=meme_PrefabPreference)-&gt;[founderName] empfing von [deity0_name] göttliches technisches Wissen und baute die vorgefertigte Verteidigungsstellung damit nach, sodass sie die Feinde besiegen konnten.</li>
+        <li>setup(tag=meme_PrefabPreference)-&gt;[founderName] arbeitete im Ingenieurwesen und lehrte jahrzehntelang, die Vielfalt der Entwürfe anzunehmen: Kein Bauwerk soll jemanden ausschließen, und jeder Fertigbau soll das Zeichen der Offenheit tragen und alle in seinen vorbestimmten Wänden willkommen heißen.</li>
+        <li>story(uses=1,tag=meme_PrefabPreference)-&gt;[founderName] verstand besser als alle anderen, dass man der Versuchung unnötiger Sonderwünsche widerstehen muss, denn in der Einfachheit liegen die Stärke und die Harmonie vorgefertigter Schöpfungen.</li>
+        <li>lessonIntro(tag=meme_PrefabPreference)-&gt;Die alten Baumeister der Erde hatten vollkommen recht. Sie lehren uns, dass</li>
+        <li>lesson(tag=meme_PrefabPreference)-&gt;man Materialien klug nutzen sollte, denn im Reich der Fertigbauten ist Nachhaltigkeit der Grundstein effizienten Bauens</li>
+        <li>lessonReinforcement(tag=meme_PrefabPreference)-&gt;Wir müssen nach funktionaler Eleganz streben, nicht nach unnötigem Zierrat.</li>
+        <li>archistBasis(tag=meme_PrefabPreference)-&gt;Archotechs zeigen uns, dass jedes Bauwerk den vielfältigen Datenmustern seiner Bewohner gerecht werden und Funktion und Anpassungsfähigkeit harmonisch verbinden muss.</li>
+        <li>archistFact(tag=meme_PrefabPreference)-&gt;Die Verschmelzung funktionaler Ästhetik ist unerlässlich.</li>
+        <li>archistProphecy(tag=meme_PrefabPreference)-&gt;[inTheEnd] werden nur jene zur Transzendenz bereit sein, die ihre Bauten mit selbstlernenden Mechanismen ausstatten, damit sie sich dynamisch an die ständig wechselnden Bedürfnisse der empfindungsfähigen Wesen im urbanen Nexus anpassen.</li>
+        <li>animistBasis(tag=meme_PrefabPreference)-&gt;Ruft die flinken Geister an, wenn ihr unsere Behausungen baut. Der Rhythmus des Unsichtbaren soll unsere Hände führen, damit wir rasch bauen und Unterkünfte schaffen, die mit dem Herzschlag der Erde schwingen.</li>
+        <li>animistFact(tag=meme_PrefabPreference)-&gt;Entwerft Bauten, die alle willkommen heißen und positive Energien durch jeden Winkel strömen lassen.</li>
+        <li>animistProphecy(tag=meme_PrefabPreference)-&gt;[itIsSaid], dass nur jene bereit sein werden, mit den Geistern in Verbindung zu treten, die unsere Bauten mit Symbolen der uralten Energien geschmückt und so Sinn und Bedeutung in das Dasein unseres Stammes gewoben haben.</li>
+        <li>serketistProphecy(tag=meme_PrefabPreference)-&gt;[itIsSaid], dass wir verstehen werden, dass wir unsere Unterkünfte mit den Exoskeletten heiliger Insekten verweben sollten, um ein symbiotisches Band zu knüpfen, das mit dem gemeinsamen Herzschlag des Schwarms schwingt.</li>
+        <li>chthonianProphecy(tag=meme_PrefabPreference)-&gt;Wir werden die unheimliche Ästhetik in unseren Bauten annehmen und die kosmischen Energien anrufen, um sie mit dem Jenseitigen zu erfüllen und architektonische Wunder zu schaffen.</li>
+        <li>esotericismProphecy(tag=meme_PrefabPreference)-&gt;Wir werden die Fundamente unserer Behausungen mit okkulter Weisheit tränken. Esoterische Symbole und mystische Runen, eingeschrieben in die Architektur, schaffen Bauten, die mit den geheimen Energien der unsichtbaren Reiche schwingen.</li>
+        <li>eschatologismFact(tag=meme_PrefabPreference)-&gt;Wir werden uns in jeder Behausung auf das unausweichliche Ende vorbereiten. Unsere Unterkünfte sollen Zufluchtsorte vor der drohenden Katastrophe sein, in denen das Echo des Untergangs aus jedem Stein hallt, Mahnmal und Schutz zugleich im Angesicht der nahenden Apokalypse.</li>
+        <li>introMemo(tag=meme_PrefabPreference)-&gt;Bitte im Kalender vormerken: Die neue Fertigbaureihe des Unternehmens ist jetzt für alle Abteilungen erhältlich. Bitte reicht euren Antrag bei der nächstgelegenen Beschaffungsstelle ein und legt Formular A12-B bei, um den Vorgang zu beschleunigen.</li>
+        <li>ein_Gruender_gerissen(founder_gender!=Female)-&gt;ein gerissener Anhänger</li>
+        <li>ein_Gruender_gerissen(founder_gender==Female)-&gt;eine gerissene Anhängerin</li>
+    </AM_PrefabPreference.descriptionMaker.rules.rulesStrings>
+    <!-- EN: Prefabrication -->
+    <AM_PrefabPreference.symbolPacks.0.ideoName>|F|Vorfertigung</AM_PrefabPreference.symbolPacks.0.ideoName>
+    <!-- EN: prefabrication -->
+    <AM_PrefabPreference.symbolPacks.0.theme>der Vorfertigung</AM_PrefabPreference.symbolPacks.0.theme>
+    <!-- EN: prefabricated -->
+    <AM_PrefabPreference.symbolPacks.0.adjective>vorgefertigt</AM_PrefabPreference.symbolPacks.0.adjective>
+    <!-- EN: builder -->
+    <AM_PrefabPreference.symbolPacks.0.member>Baumeister</AM_PrefabPreference.symbolPacks.0.member>
+</LanguageData>

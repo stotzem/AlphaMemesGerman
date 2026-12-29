@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Carefully-cut and fit stone tiles in a Jewish style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_JewishTileRoseQuartz.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im jüdischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_JewishTileRoseQuartz.description>
+    <!-- EN: jewish rose quartz tile -->
+    <AM_JewishTileRoseQuartz.label>jüdische Fliese aus Rosenquarz</AM_JewishTileRoseQuartz.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Jewish style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_JewishTileMudstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im jüdischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_JewishTileMudstone.description>
+    <!-- EN: jewish mudstone tile -->
+    <AM_JewishTileMudstone.label>jüdische Fliese aus Schlammstein</AM_JewishTileMudstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Jewish style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_JewishTileCragstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im jüdischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_JewishTileCragstone.description>
+    <!-- EN: jewish cragstone tile -->
+    <AM_JewishTileCragstone.label>jüdische Fliese aus Klippenstein</AM_JewishTileCragstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Jewish style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_JewishTileObsidian.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im jüdischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_JewishTileObsidian.description>
+    <!-- EN: jewish onyxglass tile -->
+    <AM_JewishTileObsidian.label>jüdische Fliese aus Onyxglas</AM_JewishTileObsidian.label>
+
+    <!-- EN: Fine stone tiles in a jewish style for expressing economic status. Slow to construct. -->
+    <AM_JewishFineTileRoseQuartz.description>Feine Steinfliesen im jüdischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_JewishFineTileRoseQuartz.description>
+    <!-- EN: jewish fine rose quartz tile -->
+    <AM_JewishFineTileRoseQuartz.label>feine jüdische Fliese aus Rosenquarz</AM_JewishFineTileRoseQuartz.label>
+
+    <!-- EN: Fine stone tiles in a jewish style for expressing economic status. Slow to construct. -->
+    <AM_JewishFineTileMudstone.description>Feine Steinfliesen im jüdischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_JewishFineTileMudstone.description>
+    <!-- EN: jewish fine mudstone tile -->
+    <AM_JewishFineTileMudstone.label>feine jüdische Fliese aus Schlammstein</AM_JewishFineTileMudstone.label>
+
+    <!-- EN: Fine stone tiles in a jewish style for expressing economic status. Slow to construct. -->
+    <AM_JewishFineTileCragstone.description>Feine Steinfliesen im jüdischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_JewishFineTileCragstone.description>
+    <!-- EN: jewish fine cragstone tile -->
+    <AM_JewishFineTileCragstone.label>feine jüdische Fliese aus Klippenstein</AM_JewishFineTileCragstone.label>
+
+    <!-- EN: Fine stone tiles in a jewish style for expressing economic status. Slow to construct. -->
+    <AM_JewishFineTileObsidian.description>Feine Steinfliesen im jüdischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_JewishFineTileObsidian.description>
+    <!-- EN: jewish fine onyxglass tile -->
+    <AM_JewishFineTileObsidian.label>feine jüdische Fliese aus Onyxglas</AM_JewishFineTileObsidian.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Kemetic style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_KemeticTileRoseQuartz.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im kemetischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_KemeticTileRoseQuartz.description>
+    <!-- EN: kemetic rose quartz tile -->
+    <AM_KemeticTileRoseQuartz.label>kemetische Fliese aus Rosenquarz</AM_KemeticTileRoseQuartz.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Kemetic style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_KemeticTileMudstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im kemetischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_KemeticTileMudstone.description>
+    <!-- EN: kemetic mudstone tile -->
+    <AM_KemeticTileMudstone.label>kemetische Fliese aus Schlammstein</AM_KemeticTileMudstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Kemetic style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_KemeticTileCragstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im kemetischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_KemeticTileCragstone.description>
+    <!-- EN: kemetic cragstone tile -->
+    <AM_KemeticTileCragstone.label>kemetische Fliese aus Klippenstein</AM_KemeticTileCragstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Kemetic style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_KemeticTileObsidian.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im kemetischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_KemeticTileObsidian.description>
+    <!-- EN: kemetic onyxglass tile -->
+    <AM_KemeticTileObsidian.label>kemetische Fliese aus Onyxglas</AM_KemeticTileObsidian.label>
+
+    <!-- EN: Fine stone tiles in a kemetic style for expressing economic status. Slow to construct. -->
+    <AM_KemeticFineTileRoseQuartz.description>Feine Steinfliesen im kemetischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_KemeticFineTileRoseQuartz.description>
+    <!-- EN: kemetic fine rose quartz tile -->
+    <AM_KemeticFineTileRoseQuartz.label>feine kemetische Fliese aus Rosenquarz</AM_KemeticFineTileRoseQuartz.label>
+
+    <!-- EN: Fine stone tiles in a kemetic style for expressing economic status. Slow to construct. -->
+    <AM_KemeticFineTileMudstone.description>Feine Steinfliesen im kemetischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_KemeticFineTileMudstone.description>
+    <!-- EN: kemetic fine mudstone tile -->
+    <AM_KemeticFineTileMudstone.label>feine kemetische Fliese aus Schlammstein</AM_KemeticFineTileMudstone.label>
+
+    <!-- EN: Fine stone tiles in a kemetic style for expressing economic status. Slow to construct. -->
+    <AM_KemeticFineTileCragstone.description>Feine Steinfliesen im kemetischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_KemeticFineTileCragstone.description>
+    <!-- EN: kemetic fine cragstone tile -->
+    <AM_KemeticFineTileCragstone.label>feine kemetische Fliese aus Klippenstein</AM_KemeticFineTileCragstone.label>
+
+    <!-- EN: Fine stone tiles in a kemetic style for expressing economic status. Slow to construct. -->
+    <AM_KemeticFineTileObsidian.description>Feine Steinfliesen im kemetischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_KemeticFineTileObsidian.description>
+    <!-- EN: kemetic fine onyxglass tile -->
+    <AM_KemeticFineTileObsidian.label>feine kemetische Fliese aus Onyxglas</AM_KemeticFineTileObsidian.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Steampunk style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_SteampunkTileRoseQuartz.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im Steampunk-Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_SteampunkTileRoseQuartz.description>
+    <!-- EN: steampunk rose quartz tile -->
+    <AM_SteampunkTileRoseQuartz.label>Steampunk-Fliese aus Rosenquarz</AM_SteampunkTileRoseQuartz.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Steampunk style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_SteampunkTileMudstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im Steampunk-Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_SteampunkTileMudstone.description>
+    <!-- EN: steampunk mudstone tile -->
+    <AM_SteampunkTileMudstone.label>Steampunk-Fliese aus Schlammstein</AM_SteampunkTileMudstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Steampunk style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_SteampunkTileCragstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im Steampunk-Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_SteampunkTileCragstone.description>
+    <!-- EN: steampunk cragstone tile -->
+    <AM_SteampunkTileCragstone.label>Steampunk-Fliese aus Klippenstein</AM_SteampunkTileCragstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Steampunk style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_SteampunkTileObsidian.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im Steampunk-Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_SteampunkTileObsidian.description>
+    <!-- EN: steampunk obsidian tile -->
+    <AM_SteampunkTileObsidian.label>Steampunk-Fliese aus Obsidian</AM_SteampunkTileObsidian.label>
+
+    <!-- EN: Fine stone slabs in an ocular style. -->
+    <AB_Tile_OcularQuartz.description>Feine Steinplatten im okularen Stil.</AB_Tile_OcularQuartz.description>
+    <!-- EN: ocular red quartz floor -->
+    <AB_Tile_OcularQuartz.label>okularer Boden aus rotem Quarz</AB_Tile_OcularQuartz.label>
+
+    <!-- EN: Fine stone slabs in an ocular style. -->
+    <AB_Tile_OcularMudstone.description>Feine Steinplatten im okularen Stil.</AB_Tile_OcularMudstone.description>
+    <!-- EN: ocular mudstone floor -->
+    <AB_Tile_OcularMudstone.label>okularer Boden aus Schlammstein</AB_Tile_OcularMudstone.label>
+
+    <!-- EN: Fine stone slabs in an ocular style. -->
+    <AB_Tile_OcularCragstone.description>Feine Steinplatten im okularen Stil.</AB_Tile_OcularCragstone.description>
+    <!-- EN: ocular cragstone floor -->
+    <AB_Tile_OcularCragstone.label>okularer Boden aus Klippenstein</AB_Tile_OcularCragstone.label>
+
+    <!-- EN: Fine stone slabs in an ocular style. -->
+    <AB_Tile_OcularObsidian.description>Feine Steinplatten im okularen Stil.</AB_Tile_OcularObsidian.description>
+    <!-- EN: ocular onyxglass floor -->
+    <AB_Tile_OcularObsidian.label>okularer Boden aus Onyxglas</AB_Tile_OcularObsidian.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a mesoamerican style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_MesoamericanTileRoseQuartz.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im mesoamerikanischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_MesoamericanTileRoseQuartz.description>
+    <!-- EN: mesoamerican rose quartz tile -->
+    <AM_MesoamericanTileRoseQuartz.label>mesoamerikanische Fliese aus Rosenquarz</AM_MesoamericanTileRoseQuartz.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a mesoamerican style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_MesoamericanTileMudstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im mesoamerikanischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_MesoamericanTileMudstone.description>
+    <!-- EN: mesoamerican mudstone tile -->
+    <AM_MesoamericanTileMudstone.label>mesoamerikanische Fliese aus Schlammstein</AM_MesoamericanTileMudstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a mesoamerican style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_MesoamericanTileCragstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im mesoamerikanischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_MesoamericanTileCragstone.description>
+    <!-- EN: mesoamerican cragstone tile -->
+    <AM_MesoamericanTileCragstone.label>mesoamerikanische Fliese aus Klippenstein</AM_MesoamericanTileCragstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a mesoamerican style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_MesoamericanTileObsidian.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im mesoamerikanischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_MesoamericanTileObsidian.description>
+    <!-- EN: mesoamerican onyxglass tile -->
+    <AM_MesoamericanTileObsidian.label>mesoamerikanische Fliese aus Onyxglas</AM_MesoamericanTileObsidian.label>
+
+    <!-- EN: Fine stone tiles in a mesoamerican style for expressing economic status. Slow to construct. -->
+    <AM_MesoamericanFineTileRoseQuartz.description>Feine Steinfliesen im mesoamerikanischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_MesoamericanFineTileRoseQuartz.description>
+    <!-- EN: mesoamerican fine rose quartz tile -->
+    <AM_MesoamericanFineTileRoseQuartz.label>feine mesoamerikanische Fliese aus Rosenquarz</AM_MesoamericanFineTileRoseQuartz.label>
+
+    <!-- EN: Fine stone tiles in a mesoamerican style for expressing economic status. Slow to construct. -->
+    <AM_MesoamericanFineTileMudstone.description>Feine Steinfliesen im mesoamerikanischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_MesoamericanFineTileMudstone.description>
+    <!-- EN: mesoamerican fine mudstone tile -->
+    <AM_MesoamericanFineTileMudstone.label>feine mesoamerikanische Fliese aus Schlammstein</AM_MesoamericanFineTileMudstone.label>
+
+    <!-- EN: Fine stone tiles in a mesoamerican style for expressing economic status. Slow to construct. -->
+    <AM_MesoamericanFineTileCragstone.description>Feine Steinfliesen im mesoamerikanischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_MesoamericanFineTileCragstone.description>
+    <!-- EN: mesoamerican fine cragstone tile -->
+    <AM_MesoamericanFineTileCragstone.label>feine mesoamerikanische Fliese aus Klippenstein</AM_MesoamericanFineTileCragstone.label>
+
+    <!-- EN: Fine stone tiles in a mesoamerican style for expressing economic status. Slow to construct. -->
+    <AM_MesoamericanFineTileObsidian.description>Feine Steinfliesen im mesoamerikanischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_MesoamericanFineTileObsidian.description>
+    <!-- EN: mesoamerican fine onyxglass tile -->
+    <AM_MesoamericanFineTileObsidian.label>feine mesoamerikanische Fliese aus Onyxglas</AM_MesoamericanFineTileObsidian.label>
+</LanguageData>

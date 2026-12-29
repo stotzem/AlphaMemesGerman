@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: disfigured -->
+    <AM_Disfigurement_Preferred_Social.stages.0.label>entstellt</AM_Disfigurement_Preferred_Social.stages.0.label>
+
+    <!-- EN: disfigured -->
+    <AM_Disfigurement_Preferred.stages.0.label>entstellt</AM_Disfigurement_Preferred.stages.0.label>
+    <!-- EN: Disfigurement is beautiful. To alter the body is to improve it. -->
+    <AM_Disfigurement_Preferred.stages.0.description>Entstellung ist schön. Wer den Körper verändert, verbessert ihn.</AM_Disfigurement_Preferred.stages.0.description>
+    <!-- EN: not disfigured -->
+    <AM_Disfigurement_Preferred.stages.1.label>nicht entstellt</AM_Disfigurement_Preferred.stages.1.label>
+    <!-- EN: I want to be disfigured. An unaltered body is a wasted opportunity to become something greater. -->
+    <AM_Disfigurement_Preferred.stages.1.description>Ich will entstellt sein. Ein unveränderter Körper ist eine vertane Chance, zu etwas Größerem zu werden.</AM_Disfigurement_Preferred.stages.1.description>
+</LanguageData>

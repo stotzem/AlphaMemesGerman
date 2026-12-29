@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: baptism rhetoric -->
+    <AM_Speech_Baptism.label>Taufrede</AM_Speech_Baptism.label>
+    <!-- EN:
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+        <li>speechtopic-&gt;the [AdjectiveWater] power of a [WaterSource]</li>
+        <li>speechtopic-&gt;how a [WaterSource] represents [AdjectiveWater] renewal</li>
+        <li>speechtopic-&gt;a [WaterSymbol] as a symbol of purity and life</li>
+        <li>speechtopic-&gt;how a [WaterSymbol] connects us through shared rituals</li>
+        <li>speechtopic-&gt;how a [AdjectiveWater] [WaterSource] brings balance to all</li>
+        <li>speechtopic-&gt;the [AdjectiveWater] flow of a [WaterSource] brings peace</li>
+        <li>speechtopic-&gt;the cleansing power of a [AdjectiveWater] [WaterSource]</li>
+        <li>speechtopic-&gt;a [WaterSymbol] as a reminder of life's eternal cycle</li>
+        <li>speechtopic(p=0.25)-&gt;committing to the ideals of [IDEO_name]</li>
+        <li>speechtopic(p=0.25)-&gt;strengthening the spirit through shared tradition</li>
+        <li>speechtopic(p=0.25)-&gt;celebrating the unity of our community</li>
+        <li>speechtopic(p=0.25)-&gt;finding harmony through nature’s gifts</li>
+        <li>speechtopic(p=0.25)-&gt;the tranquil blessing of a [AdjectiveWater] [WaterSource]</li>
+        <li>AdjectiveWater-&gt;pure</li>
+        <li>AdjectiveWater-&gt;serene</li>
+        <li>AdjectiveWater-&gt;renewing</li>
+        <li>AdjectiveWater-&gt;life-giving</li>
+        <li>WaterSource-&gt;river</li>
+        <li>WaterSource-&gt;spring</li>
+        <li>WaterSource-&gt;sacred pool</li>
+        <li>WaterSymbol-&gt;wave</li>
+        <li>WaterSymbol-&gt;droplet</li>
+        <li>WaterSymbol-&gt;ripple</li>
+    -->
+    <AM_Speech_Baptism.logRulesInitiator.rulesStrings>
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof2], [speechclause].</li>
+        <li>speechtopic-&gt;die [AdjectiveWater]e Kraft [ofWaterSource]</li>
+        <li>speechclause-&gt;wie [aWaterSource] für [AdjectiveWater]e Erneuerung steht</li>
+        <li>speechtopic-&gt;[aWaterSymbolAcc] als Symbol für Reinheit und Leben</li>
+        <li>speechclause-&gt;wie [aWaterSymbol] uns durch gemeinsame Rituale verbindet</li>
+        <li>speechclause-&gt;wie [aWaterSource] allen Ausgleich bringt</li>
+        <li>speechclause-&gt;wie das [AdjectiveWater]e Fließen [ofWaterSource] Frieden bringt</li>
+        <li>speechtopic-&gt;die reinigende Kraft [ofWaterSource]</li>
+        <li>speechtopic-&gt;[aWaterSymbolAcc] als Erinnerung an den ewigen Kreislauf des Lebens</li>
+        <li>speechtopic(p=0.25)-&gt;die Hingabe an die Ideale der Ideologie [IDEO_name]</li>
+        <li>speechtopic(p=0.25)-&gt;die Stärkung des Geistes durch gemeinsame Tradition</li>
+        <li>speechtopic(p=0.25)-&gt;die Einigkeit unserer Gemeinschaft</li>
+        <li>speechtopic(p=0.25)-&gt;die Harmonie durch die Gaben der Natur</li>
+        <li>speechtopic(p=0.25)-&gt;den friedvollen Segen [ofWaterSource]</li>
+        <li>AdjectiveWater-&gt;rein</li>
+        <li>AdjectiveWater-&gt;ruhig</li>
+        <li>AdjectiveWater-&gt;erneuernd</li>
+        <li>AdjectiveWater-&gt;lebensspendend</li>
+        <li>aWaterSource-&gt;ein [AdjectiveWater]er Fluss</li>
+        <li>aWaterSource-&gt;eine [AdjectiveWater]e Quelle</li>
+        <li>aWaterSource-&gt;ein heiliges Becken</li>
+        <li>ofWaterSource-&gt;eines Flusses</li>
+        <li>ofWaterSource-&gt;einer Quelle</li>
+        <li>ofWaterSource-&gt;eines heiligen Beckens</li>
+        <li>aWaterSymbol-&gt;eine Welle</li>
+        <li>aWaterSymbol-&gt;ein Tropfen</li>
+        <li>aWaterSymbol-&gt;eine Kräuselung im Wasser</li>
+        <li>aWaterSymbolAcc-&gt;eine Welle</li>
+        <li>aWaterSymbolAcc-&gt;einen Tropfen</li>
+        <li>aWaterSymbolAcc-&gt;eine Kräuselung im Wasser</li>
+    </AM_Speech_Baptism.logRulesInitiator.rulesStrings>
+
+    <!-- EN: flagellation rhetoric -->
+    <AM_Speech_Flagellation.label>Geißelungsrede</AM_Speech_Flagellation.label>
+    <!-- EN:
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+        <li>speechtopic-&gt;the [AdjectivePain] power of suffering</li>
+        <li>speechtopic-&gt;how pain strips away the weakness of the flesh</li>
+        <li>speechtopic-&gt;the [PainSymbol] as a symbol of strength and devotion</li>
+        <li>speechtopic-&gt;how suffering reveals the truth hidden beneath comfort</li>
+        <li>speechtopic-&gt;how [AdjectivePain] pain strengthens the body and spirit</li>
+        <li>speechtopic-&gt;the cleansing power of [AdjectivePain] suffering</li>
+        <li>speechtopic-&gt;how enduring pain proves the strength of one's convictions</li>
+        <li>speechtopic-&gt;the sacred purpose of willingly enduring suffering</li>
+        <li>speechtopic(p=0.25)-&gt;committing to the ideals of [IDEO_name]</li>
+        <li>speechtopic(p=0.25)-&gt;strengthening the spirit through shared suffering</li>
+        <li>speechtopic(p=0.25)-&gt;proving one's devotion through endurance</li>
+        <li>speechtopic(p=0.25)-&gt;rejecting the weakness of comfort</li>
+        <li>speechtopic(p=0.25)-&gt;the divine lesson hidden within [AdjectivePain] pain</li>
+        <li>AdjectivePain-&gt;sacred</li>
+        <li>AdjectivePain-&gt;searing</li>
+        <li>AdjectivePain-&gt;piercing</li>
+        <li>AdjectivePain-&gt;agonizing</li>
+        <li>AdjectivePain-&gt;purifying</li>
+        <li>PainSymbol-&gt;whip</li>
+        <li>PainSymbol-&gt;scar</li>
+        <li>PainSymbol-&gt;wound</li>
+    -->
+    <AM_Speech_Flagellation.logRulesInitiator.rulesStrings>
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof2], [speechclause].</li>
+        <li>speechtopic-&gt;die [AdjectivePain]e Kraft des Leidens</li>
+        <li>speechclause-&gt;wie der Schmerz die Schwäche des Fleisches abstreift</li>
+        <li>speechtopic-&gt;[thePainSymbol] als Symbol für Stärke und Hingabe</li>
+        <li>speechclause-&gt;wie das Leiden die Wahrheit enthüllt, die sich unter der Bequemlichkeit verbirgt</li>
+        <li>speechclause-&gt;wie [AdjectivePain]er Schmerz Körper und Geist stärkt</li>
+        <li>speechtopic-&gt;die läuternde Kraft [AdjectivePain]en Leidens</li>
+        <li>speechclause-&gt;wie ertragener Schmerz die Stärke der eigenen Überzeugung beweist</li>
+        <li>speechtopic-&gt;den heiligen Sinn des freiwilligen Leidens</li>
+        <li>speechtopic(p=0.25)-&gt;die Hingabe an die Ideale der Ideologie [IDEO_name]</li>
+        <li>speechtopic(p=0.25)-&gt;die Stärkung des Geistes durch gemeinsames Leiden</li>
+        <li>speechclause(p=0.25)-&gt;wie man durch Ausdauer seine Hingabe beweist</li>
+        <li>speechtopic(p=0.25)-&gt;die Abkehr von der Schwäche der Bequemlichkeit</li>
+        <li>speechtopic(p=0.25)-&gt;die göttliche Lehre, die im Schmerz verborgen liegt</li>
+        <li>AdjectivePain-&gt;heilig</li>
+        <li>AdjectivePain-&gt;brennend</li>
+        <li>AdjectivePain-&gt;stechend</li>
+        <li>AdjectivePain-&gt;qualvoll</li>
+        <li>AdjectivePain-&gt;läuternd</li>
+        <li>thePainSymbol-&gt;die Peitsche</li>
+        <li>thePainSymbol-&gt;die Narbe</li>
+        <li>thePainSymbol-&gt;die Wunde</li>
+    </AM_Speech_Flagellation.logRulesInitiator.rulesStrings>
+
+    <!-- EN: flagellation rhetoric -->
+    <AM_Speech_Flagellation_Flagellant.label>Geißelungsrede</AM_Speech_Flagellation_Flagellant.label>
+    <!-- EN:
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic]. [argh]</li>
+        <li>speechtopic-&gt;the [AdjectivePain] pain they endure</li>
+        <li>speechtopic-&gt;how pain makes them stronger</li>
+        <li>speechtopic-&gt;how suffering proves their devotion</li>
+        <li>speechtopic-&gt;the scars they will bear after the ritual</li>
+        <li>speechtopic-&gt;how they welcome the pain</li>
+        <li>speechtopic-&gt;how comfort has no place in a faithful life</li>
+        <li>speechtopic-&gt;the strength they find in suffering</li>
+        <li>argh-&gt;"Agh!"</li>
+        <li>argh-&gt;"Ghn!"</li>
+        <li>argh-&gt;"Nngh!"</li>
+        <li>argh-&gt;"Hrrgh!"</li>
+        <li>argh-&gt;"Aaargh!"</li>
+        <li>argh-&gt;"It hurts!"</li>
+        <li>argh-&gt;"More!"</li>
+        <li>speechtopic(p=0.25)-&gt;their devotion to the ideals of [IDEO_name]</li>
+        <li>speechtopic(p=0.25)-&gt;how they will carry these scars with pride</li>
+        <li>speechtopic(p=0.25)-&gt;how they refuse to fear pain</li>
+        <li>speechtopic(p=0.25)-&gt;how they are grateful for this suffering</li>
+        <li>AdjectivePain-&gt;sacred</li>
+        <li>AdjectivePain-&gt;searing</li>
+        <li>AdjectivePain-&gt;piercing</li>
+        <li>AdjectivePain-&gt;agonizing</li>
+        <li>AdjectivePain-&gt;purifying</li>
+    -->
+    <AM_Speech_Flagellation_Flagellant.logRulesInitiator.rulesStrings>
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic]. [argh]</li>
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof2], [speechclause]. [argh]</li>
+        <li>speechtopic-&gt;den [AdjectivePain]en Schmerz</li>
+        <li>speechclause-&gt;wie Schmerz stärker macht</li>
+        <li>speechclause-&gt;wie Leiden die eigene Hingabe beweist</li>
+        <li>speechtopic-&gt;die Narben, die nach dem Ritual bleiben werden</li>
+        <li>speechclause-&gt;wie willkommen der Schmerz ist</li>
+        <li>speechclause-&gt;dass Bequemlichkeit in einem gläubigen Leben keinen Platz hat</li>
+        <li>speechtopic-&gt;die Stärke, die im Leiden liegt</li>
+        <li>argh-&gt;"Agh!"</li>
+        <li>argh-&gt;"Ghn!"</li>
+        <li>argh-&gt;"Nngh!"</li>
+        <li>argh-&gt;"Hrrgh!"</li>
+        <li>argh-&gt;"Aaargh!"</li>
+        <li>argh-&gt;"Das tut weh!"</li>
+        <li>argh-&gt;"Mehr!"</li>
+        <li>speechtopic(p=0.25)-&gt;die Hingabe an die Ideale der Ideologie [IDEO_name]</li>
+        <li>speechclause(p=0.25)-&gt;mit welchem Stolz man diese Narben tragen wird</li>
+        <li>speechclause(p=0.25)-&gt;dass man den Schmerz nicht fürchten darf</li>
+        <li>speechtopic(p=0.25)-&gt;die Dankbarkeit für dieses Leiden</li>
+        <li>AdjectivePain-&gt;heilig</li>
+        <li>AdjectivePain-&gt;brennend</li>
+        <li>AdjectivePain-&gt;stechend</li>
+        <li>AdjectivePain-&gt;qualvoll</li>
+        <li>AdjectivePain-&gt;läuternd</li>
+    </AM_Speech_Flagellation_Flagellant.logRulesInitiator.rulesStrings>
+
+    <!-- EN: heart extraction speech -->
+    <AM_Speech_HeartExtraction.label>Herzopferrede</AM_Speech_HeartExtraction.label>
+    <!-- EN:
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+        <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+        <li>speechtopic-&gt;the sacred heart and its gift to the heavens</li>
+        <li>speechtopic-&gt;the life-giving power of blood</li>
+        <li>speechtopic-&gt;the journey of the heart to the heavens</li>
+        <li>speechtopic-&gt;the hunger of the sun</li>
+        <li>speechtopic-&gt;the sacred bond between blood and life</li>
+        <li>speechtopic-&gt;the heart as the seat of life</li>
+        <li>speechtopic-&gt;the price of keeping the sun alive</li>
+        <li>speechtopic-&gt;the eternal cycle of death and renewal</li>
+        <li>speechtopic-&gt;the offering of the heart</li>
+        <li>speechtopic-&gt;the sacred path from flesh to heaven</li>
+        <li>speechtopic-&gt;the red river that sustains the world</li>
+        <li>speechtopic-&gt;the beating heart beneath the ribs</li>
+        <li>crazy-&gt;screamed a prayer towards the heavens</li>
+        <li>crazy-&gt;broke into a fevered chant</li>
+        <li>crazy-&gt;chanted wildly to the sun</li>
+        <li>crazy-&gt;pressed a hand against the sacrifice's chest</li>
+        <li>crazy-&gt;cackled as they invoked the heavens</li>
+        <li>crazy-&gt;brandished the sacrificial blade</li>
+        <li>crazy-&gt;muttered prayers over and over</li>
+    -->
+    <AM_Speech_HeartExtraction.logRulesInitiator.rulesStrings>
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+        <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+        <li>speechtopic-&gt;das heilige Herz und sein Geschenk an den Himmel</li>
+        <li>speechtopic-&gt;die lebensspendende Kraft des Blutes</li>
+        <li>speechtopic-&gt;die Reise des Herzens in den Himmel</li>
+        <li>speechtopic-&gt;den Hunger der Sonne</li>
+        <li>speechtopic-&gt;das heilige Band zwischen Blut und Leben</li>
+        <li>speechtopic-&gt;das Herz als Sitz des Lebens</li>
+        <li>speechtopic-&gt;den Preis, die Sonne am Leben zu halten</li>
+        <li>speechtopic-&gt;den ewigen Kreislauf von Tod und Erneuerung</li>
+        <li>speechtopic-&gt;die Darbringung des Herzens</li>
+        <li>speechtopic-&gt;den heiligen Weg vom Fleisch zum Himmel</li>
+        <li>speechtopic-&gt;den roten Fluss, der die Welt erhält</li>
+        <li>speechtopic-&gt;das schlagende Herz unter den Rippen</li>
+        <li>crazy-&gt;schrie ein Gebet gen Himmel</li>
+        <li>crazy-&gt;stimmte einen fiebrigen Gesang an</li>
+        <li>crazy-&gt;sang wild zur Sonne</li>
+        <li>crazy-&gt;drückte eine Hand auf die Brust des Opfers</li>
+        <li>crazy-&gt;rief gackernd den Himmel an</li>
+        <li>crazy-&gt;schwang die Opferklinge</li>
+        <li>crazy-&gt;murmelte immer wieder Gebete</li>
+    </AM_Speech_HeartExtraction.logRulesInitiator.rulesStrings>
+</LanguageData>

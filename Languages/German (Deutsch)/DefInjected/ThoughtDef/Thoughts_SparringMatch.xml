@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: embarrassing sparring match -->
+    <AM_TerribleSparring.stages.0.label>peinlicher Übungskampf</AM_TerribleSparring.stages.0.label>
+    <!-- EN: The match lacked skill, discipline, and respect. It was a shameful display that lingers in my thoughts. -->
+    <AM_TerribleSparring.stages.0.description>Dem Kampf fehlte es an Können, Disziplin und Respekt. Diese beschämende Darbietung geht mir nicht aus dem Kopf.</AM_TerribleSparring.stages.0.description>
+
+    <!-- EN: uneventful sparring match -->
+    <AM_BoringSparring.stages.0.label>ereignisloser Übungskampf</AM_BoringSparring.stages.0.label>
+    <!-- EN: The match lacked energy and intensity, leaving me feeling unimpressed. -->
+    <AM_BoringSparring.stages.0.description>Dem Kampf fehlte es an Energie und Intensität, er hat mich nicht beeindruckt.</AM_BoringSparring.stages.0.description>
+
+    <!-- EN: invigorating sparring match -->
+    <AM_FunSparring.stages.0.label>belebender Übungskampf</AM_FunSparring.stages.0.label>
+    <!-- EN: A lively match that showcased skill and spirit, leaving me feeling energized. -->
+    <AM_FunSparring.stages.0.description>Ein lebhafter Kampf voller Können und Kampfgeist, der mir neue Energie gibt.</AM_FunSparring.stages.0.description>
+
+    <!-- EN: exhilarating sparring match -->
+    <AM_UnforgettableSparring.stages.0.label>berauschender Übungskampf</AM_UnforgettableSparring.stages.0.label>
+    <!-- EN: A breathtaking display of mastery and determination, leaving a lasting impression on me. -->
+    <AM_UnforgettableSparring.stages.0.description>Eine atemberaubende Vorführung von Meisterschaft und Entschlossenheit, die bei mir bleibenden Eindruck hinterlassen hat.</AM_UnforgettableSparring.stages.0.description>
+</LanguageData>

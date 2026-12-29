@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: cubic tile -->
+    <AM_Tile_Cubic.label>kubische Fliese</AM_Tile_Cubic.label>
+    <!-- EN: Cheap gold plated steel tiles built to resemble the pristine surface of the Divine Cube. -->
+    <AM_Tile_Cubic.description>Billige vergoldete Stahlfliesen, die der makellosen Oberfläche des Göttlichen Würfels nachempfunden sind.</AM_Tile_Cubic.description>
+</LanguageData>

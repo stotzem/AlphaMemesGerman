@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: revered -->
+    <AM_Hydroagriculture_Revered.label>verehrt</AM_Hydroagriculture_Revered.label>
+    <!-- EN: The fruits of water-fed fields are gifts from the divine.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Farms near water terrains (3 tiles or less) grow faster (+20% growth rate).\n - Farms more than 3 tiles away from water grow slower (-20% growth rate).\n - This is calculated when the plant is sown. -->
+    <AM_Hydroagriculture_Revered.description>Die Früchte wasserreicher Felder sind Geschenke des Göttlichen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Felder in Wassernähe (höchstens 3 Felder entfernt) wachsen schneller (+20 % Wachstumsrate).\n - Felder, die mehr als 3 Felder vom Wasser entfernt sind, wachsen langsamer (-20 % Wachstumsrate).\n - Berechnet wird das beim Aussäen der Pflanze.</AM_Hydroagriculture_Revered.description>
+</LanguageData>

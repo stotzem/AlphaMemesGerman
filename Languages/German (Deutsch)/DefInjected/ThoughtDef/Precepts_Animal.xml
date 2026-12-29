@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: despised animal died -->
+    <AM_AnimalDespised_Died_Despised.stages.0.label>verachtetes Tier gestorben</AM_AnimalDespised_Died_Despised.stages.0.label>
+    <!-- EN: A despised animal died. The death of such a grotesque abomination is something to celebrate. -->
+    <AM_AnimalDespised_Died_Despised.stages.0.description>Ein verachtetes Tier ist gestorben. Der Tod einer so grotesken Abscheulichkeit ist ein Grund zum Feiern.</AM_AnimalDespised_Died_Despised.stages.0.description>
+
+    <!-- EN: animal died -->
+    <AM_AnimalDespised_Died_Normal.stages.0.label>Tier gestorben</AM_AnimalDespised_Died_Normal.stages.0.label>
+    <!-- EN: An animal died. The sooner we get rid of these misguided genetic creations the sooner the galaxy will be safe. -->
+    <AM_AnimalDespised_Died_Normal.stages.0.description>Ein Tier ist gestorben. Je früher wir diese fehlgeleiteten genetischen Schöpfungen loswerden, desto früher ist die Galaxie sicher.</AM_AnimalDespised_Died_Normal.stages.0.description>
+</LanguageData>

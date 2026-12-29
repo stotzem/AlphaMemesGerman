@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: no cattle -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.0.label>kein Vieh</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.0.label>
+    <!-- EN: We have no cattle at all! What kind of cowboys are we? -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.0.description>Wir haben überhaupt kein Vieh! Was sind wir bloß für Cowboys?</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.0.description>
+    <!-- EN: scarce cattle -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.1.label>kaum Vieh</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.1.label>
+    <!-- EN: Our herd is pitifully small. Without cattle, this doesn’t feel like a real ranch. -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.1.description>Unsere Herde ist erbärmlich klein. Ohne Vieh fühlt sich das nicht wie eine richtige Ranch an.</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.1.description>
+    <!-- EN: few cattle -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.2.label>wenig Vieh</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.2.label>
+    <!-- EN: We have too few cattle to call this a proper ranch. It feels wrong. -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.2.description>Wir haben zu wenig Vieh, um das hier eine ordentliche Ranch zu nennen. Es fühlt sich falsch an.</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.2.description>
+    <!-- EN: some cattle -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.3.label>etwas Vieh</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.3.label>
+    <!-- EN: It’s good to have cattle here, but the herd is far from what it could be. -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.3.description>Es ist gut, dass wir Vieh haben, aber die Herde ist noch lange nicht das, was sie sein könnte.</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.3.description>
+    <!-- EN: lots of cattle -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.4.label>viel Vieh</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.4.label>
+    <!-- EN: Our herd is growing strong. The ranch is shaping up nicely. -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.4.description>Unsere Herde wächst kräftig. Die Ranch macht sich gut.</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.4.description>
+    <!-- EN: tons of cattle -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.5.label>massenhaft Vieh</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.5.label>
+    <!-- EN: The herd is thriving, and the ranch feels alive. This is the way ranching is meant to be. -->
+    <AM_Ranching_CattleCentered_CattleMassPerCapita.stages.5.description>Die Herde gedeiht, und die Ranch fühlt sich lebendig an. So soll Viehzucht sein.</AM_Ranching_CattleCentered_CattleMassPerCapita.stages.5.description>
+
+    <!-- EN: no pen markers around -->
+    <AM_Ranching_CattleCentered_Pens.stages.0.label>keine Gehegemarkierungen in der Umgebung</AM_Ranching_CattleCentered_Pens.stages.0.label>
+    <!-- EN: There are no pens in our colony. It's peaceful, but something feels missing. -->
+    <AM_Ranching_CattleCentered_Pens.stages.0.description>In unserer Kolonie gibt es keine Gehege. Es ist friedlich, aber irgendetwas fehlt.</AM_Ranching_CattleCentered_Pens.stages.0.description>
+    <!-- EN: pen marker around -->
+    <AM_Ranching_CattleCentered_Pens.stages.1.label>Gehegemarkierung in der Umgebung</AM_Ranching_CattleCentered_Pens.stages.1.label>
+    <!-- EN: We have a pen marker set up. It's a good start to raising and caring for cattle. -->
+    <AM_Ranching_CattleCentered_Pens.stages.1.description>Wir haben eine Gehegemarkierung aufgestellt. Ein guter Anfang, um Vieh aufzuziehen und zu versorgen.</AM_Ranching_CattleCentered_Pens.stages.1.description>
+    <!-- EN: pen markers around -->
+    <AM_Ranching_CattleCentered_Pens.stages.2.label>Gehegemarkierungen in der Umgebung</AM_Ranching_CattleCentered_Pens.stages.2.label>
+    <!-- EN: Our pens are ready, and the ranch feels complete with cattle being raised properly. -->
+    <AM_Ranching_CattleCentered_Pens.stages.2.description>Unsere Gehege sind bereit. Mit Vieh, das ordentlich aufgezogen wird, fühlt sich die Ranch vollständig an.</AM_Ranching_CattleCentered_Pens.stages.2.description>
+</LanguageData>

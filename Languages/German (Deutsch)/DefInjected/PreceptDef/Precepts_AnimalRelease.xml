@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: encouraged -->
+    <AM_AnimalRelease_Encouraged.label>gefördert</AM_AnimalRelease_Encouraged.label>
+    <!-- EN: Releasing animals to the wild is a noble endeavour. By raising or rescuing animals and then freeing them to repopulate the ecosystem we are enriching the amazing biodiversity around us. -->
+    <AM_AnimalRelease_Encouraged.description>Tiere in die Wildnis zu entlassen, ist ein edles Unterfangen. Indem wir Tiere aufziehen oder retten und sie dann freilassen, damit sie das Ökosystem neu besiedeln, bereichern wir die erstaunliche Artenvielfalt um uns herum.</AM_AnimalRelease_Encouraged.description>
+
+    <!-- EN: discouraged -->
+    <AM_AnimalRelease_Discouraged.label>unerwünscht</AM_AnimalRelease_Discouraged.label>
+    <!-- EN: Releasing animals to the wild is like releasing a dangerous plague. The last thing the fragile, unnatural ecosystems around us need is yet more genetic abominations roaming around. -->
+    <AM_AnimalRelease_Discouraged.description>Tiere in die Wildnis zu entlassen, ist, als würde man eine gefährliche Seuche freisetzen. Das Letzte, was die empfindlichen, unnatürlichen Ökosysteme um uns herum brauchen, sind noch mehr umherstreifende genetische Abscheulichkeiten.</AM_AnimalRelease_Discouraged.description>
+</LanguageData>

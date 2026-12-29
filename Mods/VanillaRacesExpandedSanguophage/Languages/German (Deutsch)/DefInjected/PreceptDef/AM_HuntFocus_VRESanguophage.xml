@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: strigoi -->
+    <AM_HuntFocus_Strigoi.label>Strigoi</AM_HuntFocus_Strigoi.label>
+    <!-- EN: Our purpose is clear: to seek out the cursed sanguophages wherever they may hide.\n\nStrigoi will be the focus of this precept.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - All attacks against a Strigoi will cause extra 10 burn damage. -->
+    <AM_HuntFocus_Strigoi.description>Unser Ziel ist klar: die verfluchten Sanguophagen aufzuspüren, wo immer sie sich verstecken.\n\nDieses Gebot richtet sich gegen Strigoi.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Alle Angriffe gegen Strigoi verursachen 10 zusätzlichen Verbrennungsschaden.</AM_HuntFocus_Strigoi.description>
+
+    <!-- EN: ekkimian -->
+    <AM_HuntFocus_Ekkimian.label>Ekkimian</AM_HuntFocus_Ekkimian.label>
+    <!-- EN: Our purpose is clear: to seek out the cursed sanguophages wherever they may hide.\n\nEkkimian will be the focus of this precept.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - All attacks against an Ekkimian will cause extra 10 burn damage. -->
+    <AM_HuntFocus_Ekkimian.description>Unser Ziel ist klar: die verfluchten Sanguophagen aufzuspüren, wo immer sie sich verstecken.\n\nDieses Gebot richtet sich gegen Ekkimian.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Alle Angriffe gegen Ekkimian verursachen 10 zusätzlichen Verbrennungsschaden.</AM_HuntFocus_Ekkimian.description>
+
+    <!-- EN: bruxa -->
+    <AM_HuntFocus_Bruxa.label>Bruxa</AM_HuntFocus_Bruxa.label>
+    <!-- EN: Our purpose is clear: to seek out the cursed sanguophages wherever they may hide.\n\nBruxa will be the focus of this precept.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - All attacks against a Bruxa will cause extra 10 burn damage. -->
+    <AM_HuntFocus_Bruxa.description>Unser Ziel ist klar: die verfluchten Sanguophagen aufzuspüren, wo immer sie sich verstecken.\n\nDieses Gebot richtet sich gegen Bruxa.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Alle Angriffe gegen Bruxa verursachen 10 zusätzlichen Verbrennungsschaden.</AM_HuntFocus_Bruxa.description>
+</LanguageData>

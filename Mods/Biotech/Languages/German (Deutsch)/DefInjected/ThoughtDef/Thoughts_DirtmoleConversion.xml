@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: unconvincing embrace the deep -->
+    <AM_TerribleDirtmoleConversion.stages.0.label>Umarmung der Tiefe: nicht überzeugend</AM_TerribleDirtmoleConversion.stages.0.label>
+    <!-- EN: The moralist failed to inspire me. The ceremony did little to strengthen my devotion to the depths of the earth. -->
+    <AM_TerribleDirtmoleConversion.stages.0.description>Der Moralist konnte mich nicht begeistern. Die Zeremonie hat meine Hingabe an die Tiefen der Erde kaum gestärkt.</AM_TerribleDirtmoleConversion.stages.0.description>
+
+    <!-- EN: underwhelming embrace the deep -->
+    <AM_BoringDirtmoleConversion.stages.0.label>Umarmung der Tiefe: enttäuschend</AM_BoringDirtmoleConversion.stages.0.label>
+    <!-- EN: The moralist's words lacked passion. The ceremony left me unimpressed. -->
+    <AM_BoringDirtmoleConversion.stages.0.description>Den Worten des Moralisten fehlte die Leidenschaft. Die Zeremonie hat mich nicht beeindruckt.</AM_BoringDirtmoleConversion.stages.0.description>
+
+    <!-- EN: convincing embrace the deep -->
+    <AM_FunDirtmoleConversion.stages.0.label>Umarmung der Tiefe: überzeugend</AM_FunDirtmoleConversion.stages.0.label>
+    <!-- EN: The moralist spoke with conviction about life beneath the earth. I found the ceremony inspiring. -->
+    <AM_FunDirtmoleConversion.stages.0.description>Der Moralist sprach voller Überzeugung über das Leben unter der Erde. Ich fand die Zeremonie inspirierend.</AM_FunDirtmoleConversion.stages.0.description>
+
+    <!-- EN: inspiring embrace the deep -->
+    <AM_UnforgettableDirtmoleConversion.stages.0.label>Umarmung der Tiefe: inspirierend</AM_UnforgettableDirtmoleConversion.stages.0.label>
+    <!-- EN: The moralist's words were profoundly inspiring. I feel deeply connected to the depths of the earth. -->
+    <AM_UnforgettableDirtmoleConversion.stages.0.description>Die Worte des Moralisten waren zutiefst inspirierend. Ich fühle mich den Tiefen der Erde innig verbunden.</AM_UnforgettableDirtmoleConversion.stages.0.description>
+</LanguageData>

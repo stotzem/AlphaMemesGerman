@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN:
+        <li>physical_description_root-&gt;The Urn is engraved with a [depiction] of [image]. [desc_sentence_group]</li>
+        <li>physical_description_root-&gt;The Urn bears a [depiction] of [image]. [desc_sentence_group]</li>
+        <li>physical_description_root-&gt;The Urn is engraved with a [depiction] of [image]. [desc_sentence_group]</li>
+        <li>physical_description_root-&gt;An engraving on this Urn [depicts] [image]. [desc_sentence_group]</li>
+    -->
+    <AM_ArtDescription_Urn.rulePack.rulesStrings>
+        <li>physical_description_root-&gt;Die Urne ist mit einer [depiction] von [image] verziert. [desc_sentence_group]</li>
+        <li>physical_description_root-&gt;Die Urne trägt eine [depiction] von [image]. [desc_sentence_group]</li>
+        <li>physical_description_root-&gt;Eine [depiction] auf dieser Urne handelt von [image]. [desc_sentence_group]</li>
+    </AM_ArtDescription_Urn.rulePack.rulesStrings>
+
+    <!-- EN:
+        <li>physical_description_root-&gt;The plaque is engraved with a [depiction] of [image]. [desc_sentence_group]</li>
+        <li>physical_description_root-&gt;The plaque has a [depiction] of [image]. [desc_sentence_group]</li>
+        <li>physical_description_root-&gt;The plaque is engraved with a [depiction] of [image]. [desc_sentence_group]</li>
+        <li>physical_description_root-&gt;An engraving on the plaque [depicts] [image]. [desc_sentence_group]</li>
+    -->
+    <AM_ArtDescription_Mummy.rulePack.rulesStrings>
+        <li>physical_description_root-&gt;Die Tafel ist mit einer [depiction] von [image] verziert. [desc_sentence_group]</li>
+        <li>physical_description_root-&gt;Die Tafel trägt eine [depiction] von [image]. [desc_sentence_group]</li>
+        <li>physical_description_root-&gt;Eine [depiction] auf der Tafel handelt von [image]. [desc_sentence_group]</li>
+    </AM_ArtDescription_Mummy.rulePack.rulesStrings>
+</LanguageData>

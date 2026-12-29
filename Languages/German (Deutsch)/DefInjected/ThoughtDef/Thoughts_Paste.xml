@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: disgraceful funeral -->
+    <AM_TerriblePaste.stages.0.label>schändliche Beerdigung</AM_TerriblePaste.stages.0.label>
+    <!-- EN: That was a waste of time and precious nutrients. -->
+    <AM_TerriblePaste.stages.0.description>Das war Zeitverschwendung, und die kostbaren Nährstoffe wurden gleich mit verschwendet.</AM_TerriblePaste.stages.0.description>
+
+    <!-- EN: lackluster Funeral -->
+    <AM_LacklusterPaste.stages.0.label>mittelmäßige Beerdigung</AM_LacklusterPaste.stages.0.label>
+    <!-- EN: I'd have rather been doing something else, at least the nutrients weren't wasted -->
+    <AM_LacklusterPaste.stages.0.description>Ich hätte lieber etwas anderes gemacht, aber wenigstens wurden die Nährstoffe nicht verschwendet</AM_LacklusterPaste.stages.0.description>
+
+    <!-- EN: good Funeral -->
+    <AM_GoodPaste.stages.0.label>gute Beerdigung</AM_GoodPaste.stages.0.label>
+    <!-- EN: That was pretty good, I got a good meal out of it -->
+    <AM_GoodPaste.stages.0.description>Das war ziemlich gut, ich habe eine ordentliche Mahlzeit bekommen</AM_GoodPaste.stages.0.description>
+
+    <!-- EN: amazing Funeral -->
+    <AM_AmazingPaste.stages.0.label>fantastische Beerdigung</AM_AmazingPaste.stages.0.label>
+    <!-- EN: That was very effective, there was so much more nutrients than one could've guessed -->
+    <AM_AmazingPaste.stages.0.description>Das war sehr ergiebig, es gab so viel mehr Nährstoffe, als man hätte ahnen können</AM_AmazingPaste.stages.0.description>
+</LanguageData>

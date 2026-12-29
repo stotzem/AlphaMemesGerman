@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: stone protected fire -->
+    <AM_Neolithic_TorchLamp.overrideLabel>Feuer mit Steinschutz</AM_Neolithic_TorchLamp.overrideLabel>
+
+    <!-- EN: tribal toga -->
+    <AM_Neolithic_Toga.overrideLabel>Stammestoga</AM_Neolithic_Toga.overrideLabel>
+
+    <!-- EN: tribal shirt -->
+    <AM_Neolithic_Shirt.overrideLabel>Stammeshemd</AM_Neolithic_Shirt.overrideLabel>
+
+    <!-- EN: tribal garments -->
+    <AM_Neolithic_Jacket.overrideLabel>Stammesgewand</AM_Neolithic_Jacket.overrideLabel>
+
+    <!-- EN: tribal hat -->
+    <AM_Neolithic_Hat.overrideLabel>Stammeshut</AM_Neolithic_Hat.overrideLabel>
+
+    <!-- EN: jagged sword -->
+    <AM_Neolithic_Gladius.overrideLabel>gezacktes Schwert</AM_Neolithic_Gladius.overrideLabel>
+
+    <!-- EN: stone ax -->
+    <AM_Neolithic_Axe.overrideLabel>Steinaxt</AM_Neolithic_Axe.overrideLabel>
+
+    <!-- EN: breach antlers -->
+    <AM_Neolithic_Pickaxe.overrideLabel>Durchbruchgeweih</AM_Neolithic_Pickaxe.overrideLabel>
+
+    <!-- EN: stone spear -->
+    <AM_Neolithic_Spear.overrideLabel>Steinspeer</AM_Neolithic_Spear.overrideLabel>
+
+    <!-- EN: stone dagger -->
+    <AM_Neolithic_Knife.overrideLabel>Steindolch</AM_Neolithic_Knife.overrideLabel>
+
+    <!-- EN: sharpened stick -->
+    <AM_Neolithic_LightClub.overrideLabel>angespitzter Stock</AM_Neolithic_LightClub.overrideLabel>
+
+    <!-- EN: crude stone ax -->
+    <AM_Neolithic_TribalAxe.overrideLabel>grobe Steinaxt</AM_Neolithic_TribalAxe.overrideLabel>
+
+    <!-- EN: crude stone shiv -->
+    <AM_Neolithic_Shiv.overrideLabel>grobes Steinmesser</AM_Neolithic_Shiv.overrideLabel>
+
+    <!-- EN: slingshot -->
+    <AM_Neolithic_Slingshot.overrideLabel>Schleuder</AM_Neolithic_Slingshot.overrideLabel>
+
+    <!-- EN: stone throwing spear -->
+    <AM_Neolithic_Pila.overrideLabel>Steinwurfspeer</AM_Neolithic_Pila.overrideLabel>
+
+    <!-- EN: atlatl -->
+    <AM_Neolithic_Bow.overrideLabel>Atlatl</AM_Neolithic_Bow.overrideLabel>
+
+    <!-- EN: ceremonial atlatl -->
+    <AM_Neolithic_RecurveBow.overrideLabel>zeremonieller Atlatl</AM_Neolithic_RecurveBow.overrideLabel>
+
+    <!-- EN: reinforced atlatl -->
+    <AM_Neolithic_GreatBow.overrideLabel>verstärkter Atlatl</AM_Neolithic_GreatBow.overrideLabel>
+
+    <!-- EN: modern atlatl -->
+    <AM_Neolithic_CompoundBow.overrideLabel>moderner Atlatl</AM_Neolithic_CompoundBow.overrideLabel>
+
+    <!-- EN: ornate atlatl -->
+    <AM_Neolithic_LongBow.overrideLabel>verzierter Atlatl</AM_Neolithic_LongBow.overrideLabel>
+</LanguageData>

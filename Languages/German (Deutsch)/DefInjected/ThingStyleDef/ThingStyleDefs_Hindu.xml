@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: short sword -->
+    <AM_Hindu_Gladius.overrideLabel>Kurzschwert</AM_Hindu_Gladius.overrideLabel>
+
+    <!-- EN: tabar -->
+    <AM_Hindu_Ikwa.overrideLabel>Tabar</AM_Hindu_Ikwa.overrideLabel>
+
+    <!-- EN: katar -->
+    <AM_Hindu_Knife.overrideLabel>Katar</AM_Hindu_Knife.overrideLabel>
+
+    <!-- EN: talwar -->
+    <AM_Hindu_Sword.overrideLabel>Talwar</AM_Hindu_Sword.overrideLabel>
+
+    <!-- EN: gada -->
+    <AM_Hindu_Mace.overrideLabel>Gada</AM_Hindu_Mace.overrideLabel>
+
+    <!-- EN: trishula -->
+    <AM_Hindu_Spear.overrideLabel>Trishula</AM_Hindu_Spear.overrideLabel>
+</LanguageData>

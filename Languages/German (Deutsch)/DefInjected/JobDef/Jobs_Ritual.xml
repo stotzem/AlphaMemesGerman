@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: delivering TargetA. -->
+    <AM_DeliverCorpseToCell.reportString>liefert TargetA.</AM_DeliverCorpseToCell.reportString>
+
+    <!-- EN: delivering TargetA. -->
+    <AM_DeliverStuffToCell.reportString>liefert TargetA.</AM_DeliverStuffToCell.reportString>
+
+    <!-- EN: delivering TargetA. -->
+    <AM_LoadCorpseToThing.reportString>liefert TargetA.</AM_LoadCorpseToThing.reportString>
+
+    <!-- EN: delivering TargetB. -->
+    <AM_DeliverThingsToCell.reportString>liefert TargetB.</AM_DeliverThingsToCell.reportString>
+
+    <!-- EN: burying TargetA. -->
+    <AM_OcularBurial.reportString>begräbt TargetA.</AM_OcularBurial.reportString>
+</LanguageData>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: flesh cult -->
+    <AM_Structure_FleshCult.label>Fleischkult</AM_Structure_FleshCult.label>
+    <!-- EN: We worship the pulsating flesh and the twisted abominations it births. Our devotees revel in the putrid embrace of decaying sinew and the writhing tendrils of fleshbeasts. Let the screams of the damned be our hymns, and the stench of decay our incense, as we embrace the primordial chaos of the flesh. -->
+    <AM_Structure_FleshCult.description>Wir verehren das pulsierende Fleisch und die verdrehten Abscheulichkeiten, die es gebiert. Unsere Anhänger schwelgen in der fauligen Umarmung verwesender Sehnen und der zuckenden Tentakel der Fleischbestien. Die Schreie der Verdammten seien unsere Hymnen und der Gestank der Verwesung unser Weihrauch, während wir das urzeitliche Chaos des Fleisches umarmen.</AM_Structure_FleshCult.description>
+    <!-- EN: flesh chamber -->
+    <AM_Structure_FleshCult.worshipRoomLabel>Fleischkammer</AM_Structure_FleshCult.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;bloodsoaked</li>
+        <li>memeAdjective-&gt;visceral</li>
+        <li>memeAdjective-&gt;fleshy</li>
+        <li>memeAdjective-&gt;tumorous</li>
+        <li>memeLeaderNoun-&gt;fleshprophet</li>
+        <li>memeLeaderNoun-&gt;sanguimancer</li>
+        <li>memeMoralist-&gt;gorepriest</li>
+        <li>memeMoralist-&gt;tendrilith</li>
+        <li>memeMoralist-&gt;fleshbinder</li>
+        <li>memeMoralist-&gt;rotseer</li>
+    -->
+    <AM_Structure_FleshCult.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;blutgetränkt</li>
+        <li>memeAdjective-&gt;viszeral</li>
+        <li>memeAdjective-&gt;fleischig</li>
+        <li>memeAdjective-&gt;wuchernd</li>
+        <li>memeComPrefix-&gt;Fleisch</li>
+        <li>memeComPrefix-&gt;Blut</li>
+        <li>memeLeaderNoun-&gt;Fleischprophet</li>
+        <li>memeLeaderNoun-&gt;Sanguimant</li>
+        <li>memeLeaderNounGender-&gt;|M|Fleischprophet</li>
+        <li>memeLeaderNounGender-&gt;|M|Sanguimant</li>
+        <li>memeLeaderNounComSuffix-&gt;fleischprophet</li>
+        <li>memeLeaderNounComSuffix-&gt;sanguimant</li>
+        <li>memeMoralist-&gt;Blutpriester</li>
+        <li>memeMoralist-&gt;Tentakelith</li>
+        <li>memeMoralist-&gt;Fleischbinder</li>
+        <li>memeMoralist-&gt;Fäulnisseher</li>
+        <li>memeMoralistGender-&gt;|M|Blutpriester</li>
+        <li>memeMoralistGender-&gt;|M|Tentakelith</li>
+        <li>memeMoralistGender-&gt;|M|Fleischbinder</li>
+        <li>memeMoralistGender-&gt;|M|Fäulnisseher</li>
+        <li>memeMoralistComSuffix-&gt;blutpriester</li>
+        <li>memeMoralistComSuffix-&gt;tentakelith</li>
+        <li>memeMoralistComSuffix-&gt;fleischbinder</li>
+        <li>memeMoralistComSuffix-&gt;fäulnisseher</li>
+    </AM_Structure_FleshCult.generalRules.rulesStrings>
+    <!-- EN: flesh cult -->
+    <AM_Structure_FleshCult.symbolPacks.0.theme>des Fleisches</AM_Structure_FleshCult.symbolPacks.0.theme>
+    <!-- EN: fleshy -->
+    <AM_Structure_FleshCult.symbolPacks.0.adjective>fleischig</AM_Structure_FleshCult.symbolPacks.0.adjective>
+    <!-- EN: flesh devotee -->
+    <AM_Structure_FleshCult.symbolPacks.0.member>Fleischjünger</AM_Structure_FleshCult.symbolPacks.0.member>
+</LanguageData>

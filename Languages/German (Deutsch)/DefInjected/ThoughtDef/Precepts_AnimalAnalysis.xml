@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: no scans -->
+    <AM_AnimalAnalysis_Expected.stages.0.label>keine Scans</AM_AnimalAnalysis_Expected.stages.0.label>
+    <!-- EN: We haven't yet scanned a single animal. We are neglecting our tasks. -->
+    <AM_AnimalAnalysis_Expected.stages.0.description>Wir haben noch kein einziges Tier gescannt. Wir vernachlässigen unsere Aufgaben.</AM_AnimalAnalysis_Expected.stages.0.description>
+    <!-- EN: very few scans -->
+    <AM_AnimalAnalysis_Expected.stages.1.label>sehr wenige Scans</AM_AnimalAnalysis_Expected.stages.1.label>
+    <!-- EN: We have scanned very, very few animals. We need to focus on our tasks. -->
+    <AM_AnimalAnalysis_Expected.stages.1.description>Wir haben sehr, sehr wenige Tiere gescannt. Wir müssen uns auf unsere Aufgaben konzentrieren.</AM_AnimalAnalysis_Expected.stages.1.description>
+    <!-- EN: few scans -->
+    <AM_AnimalAnalysis_Expected.stages.2.label>wenige Scans</AM_AnimalAnalysis_Expected.stages.2.label>
+    <!-- EN: We have scanned few animals. We need to focus on our tasks. -->
+    <AM_AnimalAnalysis_Expected.stages.2.description>Wir haben wenige Tiere gescannt. Wir müssen uns auf unsere Aufgaben konzentrieren.</AM_AnimalAnalysis_Expected.stages.2.description>
+    <!-- EN: some scans -->
+    <AM_AnimalAnalysis_Expected.stages.3.label>einige Scans</AM_AnimalAnalysis_Expected.stages.3.label>
+    <!-- EN: We are starting to fill the database with creature data. -->
+    <AM_AnimalAnalysis_Expected.stages.3.description>Allmählich füllt sich die Datenbank mit Daten über Kreaturen.</AM_AnimalAnalysis_Expected.stages.3.description>
+    <!-- EN: many scans -->
+    <AM_AnimalAnalysis_Expected.stages.4.label>viele Scans</AM_AnimalAnalysis_Expected.stages.4.label>
+    <!-- EN: We have almost a quarter of the database filled! -->
+    <AM_AnimalAnalysis_Expected.stages.4.description>Fast ein Viertel der Datenbank ist gefüllt!</AM_AnimalAnalysis_Expected.stages.4.description>
+    <!-- EN: a lot of scans -->
+    <AM_AnimalAnalysis_Expected.stages.5.label>sehr viele Scans</AM_AnimalAnalysis_Expected.stages.5.label>
+    <!-- EN: We have a lot of scanned creatures in the database, it's amazing! -->
+    <AM_AnimalAnalysis_Expected.stages.5.description>Wir haben eine Menge gescannter Kreaturen in der Datenbank, das ist fantastisch!</AM_AnimalAnalysis_Expected.stages.5.description>
+    <!-- EN: database almost half full -->
+    <AM_AnimalAnalysis_Expected.stages.6.label>Datenbank fast halb voll</AM_AnimalAnalysis_Expected.stages.6.label>
+    <!-- EN: Almost halfway there! -->
+    <AM_AnimalAnalysis_Expected.stages.6.description>Fast die Hälfte ist geschafft!</AM_AnimalAnalysis_Expected.stages.6.description>
+    <!-- EN: a huge lot of scans -->
+    <AM_AnimalAnalysis_Expected.stages.7.label>unzählige Scans</AM_AnimalAnalysis_Expected.stages.7.label>
+    <!-- EN: The database is full of amazing creature details, I love it! -->
+    <AM_AnimalAnalysis_Expected.stages.7.description>Die Datenbank ist voller fantastischer Einzelheiten über Kreaturen, ich liebe es!</AM_AnimalAnalysis_Expected.stages.7.description>
+    <!-- EN: database almost filled -->
+    <AM_AnimalAnalysis_Expected.stages.8.label>Datenbank fast voll</AM_AnimalAnalysis_Expected.stages.8.label>
+    <!-- EN: We are getting there! I love perusing the wondrous animal data we have collected. -->
+    <AM_AnimalAnalysis_Expected.stages.8.description>Bald haben wir es! Ich stöbere so gern in den wunderbaren Tierdaten, die wir gesammelt haben.</AM_AnimalAnalysis_Expected.stages.8.description>
+    <!-- EN: database filled -->
+    <AM_AnimalAnalysis_Expected.stages.9.label>Datenbank voll</AM_AnimalAnalysis_Expected.stages.9.label>
+    <!-- EN: The database is above 75% filled. Perhaps this world has provided as much data as it can! -->
+    <AM_AnimalAnalysis_Expected.stages.9.description>Die Datenbank ist zu mehr als 75 % gefüllt. Vielleicht hat diese Welt uns alle Daten geliefert, die sie zu bieten hat!</AM_AnimalAnalysis_Expected.stages.9.description>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <AM_RumBurialOutcome.description>Je nach Ritualqualität erhalten Teilnehmer zwischen {MINMOOD} und {MAXMOOD} Stimmung für {MOODDAYS} Tage.</AM_RumBurialOutcome.description>
+    <!-- EN: Terrible -->
+    <AM_RumBurialOutcome.outcomeChances.0.label>Schrecklich</AM_RumBurialOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible! The speech was boring and it was disrespectful of their legacy. -->
+    <AM_RumBurialOutcome.outcomeChances.0.description>Das Ritual '{0}' war schrecklich! Die Rede war langweilig und respektlos gegenüber dem Vermächtnis des Verstorbenen.</AM_RumBurialOutcome.outcomeChances.0.description>
+    <!-- EN: Lackluster -->
+    <AM_RumBurialOutcome.outcomeChances.1.label>Mittelmäßig</AM_RumBurialOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was lackluster. The speech was long-winded and did not honour them. -->
+    <AM_RumBurialOutcome.outcomeChances.1.description>Das Ritual '{0}' war mittelmäßig. Die Rede war langatmig und wurde dem Verstorbenen nicht gerecht.</AM_RumBurialOutcome.outcomeChances.1.description>
+    <!-- EN: Good -->
+    <AM_RumBurialOutcome.outcomeChances.2.label>Gut</AM_RumBurialOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was good. The speaker's final words provided a path for everyone to move on. -->
+    <AM_RumBurialOutcome.outcomeChances.2.description>Das Ritual '{0}' war gut. Die abschließenden Worte des Redners halfen allen, nach vorn zu blicken.</AM_RumBurialOutcome.outcomeChances.2.description>
+    <!-- EN: Amazing -->
+    <AM_RumBurialOutcome.outcomeChances.3.label>Fantastisch</AM_RumBurialOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was heartwarming. The speech was captivating and heartfelt, and everyone came away focused on good memories. -->
+    <AM_RumBurialOutcome.outcomeChances.3.description>Das Ritual '{0}' war herzerwärmend. Die Rede war mitreißend und aufrichtig, und alle gingen mit guten Erinnerungen nach Hause.</AM_RumBurialOutcome.outcomeChances.3.description>
+    <!-- EN: moral guide present -->
+    <AM_RumBurialOutcome.comps.0.label>Moralischer Führer anwesend</AM_RumBurialOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <AM_RumBurialOutcome.comps.1.label>Teilnehmerzahl</AM_RumBurialOutcome.comps.1.label>
+</LanguageData>

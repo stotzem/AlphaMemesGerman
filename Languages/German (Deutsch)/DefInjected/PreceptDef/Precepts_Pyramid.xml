@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: pyramid burial funeral -->
+    <AM_PyramidBurial.label>Pyramidenbestattung</AM_PyramidBurial.label>
+    <!-- EN: A gathering to entomb our colleague within a subterranean burial chamber underneath a pyramid -->
+    <AM_PyramidBurial.description>Eine Zusammenkunft, bei der wir unseren Gefährten in einer unterirdischen Grabkammer unter einer Pyramide beisetzen</AM_PyramidBurial.description>
+    <!-- EN: {PAWN_nameDef} should be entombed so {PAWN_pronoun} can watch us all from the afterlife. -->
+    <AM_PyramidBurial.extraTextPawnDeathLetter>{PAWN_nameDef} sollte in einer Pyramide beigesetzt werden, damit {PAWN_pronoun} aus dem Jenseits über uns alle wachen kann.</AM_PyramidBurial.extraTextPawnDeathLetter>
+</LanguageData>

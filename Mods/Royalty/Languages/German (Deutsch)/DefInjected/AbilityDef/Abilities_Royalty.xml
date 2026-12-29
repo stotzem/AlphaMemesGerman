@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: psychic death knell -->
+    <AM_PsychicDeathKnell.label>mentale Totenglocke</AM_PsychicDeathKnell.label>
+    <!-- EN: Forcefully extract the latent psychic energy from a downed foe. Animals don't have enough intelligence to be of any use in this regard.\n\nIf the person casting the ability doesn't have psychic powers, they'll just receive a minor healing effect and a mood boost. If the person does have at least level 1 psychic powers this ability will recharge his or her focus, but will generate 30% of maximum psychic heat. -->
+    <AM_PsychicDeathKnell.description>Entreißt einem kampfunfähigen Feind gewaltsam die schlummernde mentale Energie. Tiere sind dafür nicht intelligent genug.\n\nHat der Anwender keine mentalen Kräfte, wird er nur leicht geheilt und erhält einen Stimmungsbonus. Hat er mentale Kräfte ab Stufe 1, lädt die Fähigkeit seinen Psyfokus auf, erzeugt aber 30 % der maximalen Neuralhitze.</AM_PsychicDeathKnell.description>
+</LanguageData>

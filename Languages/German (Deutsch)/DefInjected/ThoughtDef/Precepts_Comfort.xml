@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: uncomfortable -->
+    <AM_Comfort_DiscomfortPreferred.stages.0.label>unbequem</AM_Comfort_DiscomfortPreferred.stages.0.label>
+    <!-- EN: I've been pleasantly uncomfortable recently. This hardship reminds me that I am strong enough to endure it. -->
+    <AM_Comfort_DiscomfortPreferred.stages.0.description>Ich hatte es in letzter Zeit angenehm unbequem. Diese Not erinnert mich daran, dass ich stark genug bin, sie zu ertragen.</AM_Comfort_DiscomfortPreferred.stages.0.description>
+    <!-- EN: comfortable -->
+    <AM_Comfort_DiscomfortPreferred.stages.1.label>bequem</AM_Comfort_DiscomfortPreferred.stages.1.label>
+    <!-- EN: I've been too comfortable recently. I need some hardship in my life. -->
+    <AM_Comfort_DiscomfortPreferred.stages.1.description>Ich hatte es in letzter Zeit zu bequem. Ich brauche etwas Not in meinem Leben.</AM_Comfort_DiscomfortPreferred.stages.1.description>
+    <!-- EN: quite comfortable -->
+    <AM_Comfort_DiscomfortPreferred.stages.2.label>ziemlich bequem</AM_Comfort_DiscomfortPreferred.stages.2.label>
+    <!-- EN: I've been far too comfortable recently. All this luxury is making me soft. -->
+    <AM_Comfort_DiscomfortPreferred.stages.2.description>Ich hatte es in letzter Zeit viel zu bequem. Dieser ganze Luxus macht mich weich.</AM_Comfort_DiscomfortPreferred.stages.2.description>
+    <!-- EN: extremely comfortable -->
+    <AM_Comfort_DiscomfortPreferred.stages.3.label>extrem bequem</AM_Comfort_DiscomfortPreferred.stages.3.label>
+    <!-- EN: I've been living in disgusting luxury. I need to experience some real discomfort. -->
+    <AM_Comfort_DiscomfortPreferred.stages.3.description>Ich lebe in widerlichem Luxus. Ich muss mal wieder richtiges Unbehagen spüren.</AM_Comfort_DiscomfortPreferred.stages.3.description>
+    <!-- EN: luxuriantly comfortable -->
+    <AM_Comfort_DiscomfortPreferred.stages.4.label>luxuriös bequem</AM_Comfort_DiscomfortPreferred.stages.4.label>
+    <!-- EN: This is unbearable. I am surrounded by softness and comfort, and I can feel myself becoming weak. -->
+    <AM_Comfort_DiscomfortPreferred.stages.4.description>Das ist unerträglich. Um mich herum ist alles weich und bequem, und ich spüre, wie ich schwach werde.</AM_Comfort_DiscomfortPreferred.stages.4.description>
+</LanguageData>

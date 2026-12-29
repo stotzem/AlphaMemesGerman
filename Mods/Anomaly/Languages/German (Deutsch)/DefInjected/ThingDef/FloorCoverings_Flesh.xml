@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: flesh slab (medium) -->
+    <AM_FleshSlab_Medium.label>Fleischplatte (mittel)</AM_FleshSlab_Medium.label>
+    <!-- EN: A stone bas relief of flesh imagery for decorating a floor. -->
+    <AM_FleshSlab_Medium.description>Ein steinernes Flachrelief mit Fleischmotiven zur Verzierung des Bodens.</AM_FleshSlab_Medium.description>
+
+    <!-- EN: flesh slab (broad) -->
+    <AM_FleshSlab_Broad.label>Fleischplatte (breit)</AM_FleshSlab_Broad.label>
+    <!-- EN: A stone bas relief of flesh imagery for decorating a floor. -->
+    <AM_FleshSlab_Broad.description>Ein steinernes Flachrelief mit Fleischmotiven zur Verzierung des Bodens.</AM_FleshSlab_Broad.description>
+</LanguageData>

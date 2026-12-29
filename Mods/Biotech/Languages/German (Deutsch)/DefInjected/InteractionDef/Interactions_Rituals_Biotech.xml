@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: embrace the deep rhetoric -->
+    <AM_Speech_DirtmoleConversion.label>Rede zur Umarmung der Tiefe</AM_Speech_DirtmoleConversion.label>
+    <!-- EN:
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+        <li>speechtopic-&gt;the body being reshaped for life beneath the earth</li>
+        <li>speechtopic-&gt;the growth of powerful claws made for digging</li>
+        <li>speechtopic-&gt;the strengthening of the body to endure the deep earth</li>
+        <li>speechtopic-&gt;the thickening of the skin to withstand the harshness of the underground</li>
+        <li>speechtopic-&gt;the sharpening of the senses to navigate through darkness</li>
+        <li>speechtopic-&gt;the transformation of the limbs for burrowing through solid earth</li>
+        <li>speechtopic-&gt;the reshaping of the body into the form of a dirtmole</li>
+        <li>speechtopic-&gt;the loss of the fragile traits of the surface-dwelling body</li>
+        <li>speechtopic-&gt;the initiate's body becoming suited to life in the deep</li>
+        <li>speechtopic(p=0.25)-&gt;embracing the physical transformation into a dirtmole</li>
+        <li>speechtopic(p=0.25)-&gt;leaving the weakness of the surface behind</li>
+        <li>speechtopic(p=0.25)-&gt;becoming one with the earth below</li>
+        <li>speechtopic(p=0.25)-&gt;accepting the body that belongs beneath the earth</li>
+    -->
+    <AM_Speech_DirtmoleConversion.logRulesInitiator.rulesStrings>
+        <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+        <li>r_logentry(p=0.4)-&gt;[INITIATOR_nameDef] [spokeof2], [speechclause].</li>
+        <li>speechtopic-&gt;die Umformung des Körpers für ein Leben unter der Erde</li>
+        <li>speechtopic-&gt;das Wachstum mächtiger Grabkrallen</li>
+        <li>speechtopic-&gt;die Stärkung des Körpers für die Tiefen der Erde</li>
+        <li>speechtopic-&gt;die Verdickung der Haut gegen die Härten des Untergrunds</li>
+        <li>speechtopic-&gt;die Schärfung der Sinne für den Weg durch die Dunkelheit</li>
+        <li>speechtopic-&gt;die Verwandlung der Gliedmaßen für das Graben durch feste Erde</li>
+        <li>speechtopic-&gt;die Umformung des Körpers zum Dreckwühler</li>
+        <li>speechtopic-&gt;den Verlust der zerbrechlichen Züge des Oberflächenkörpers</li>
+        <li>speechclause-&gt;wie sich der Körper des Eingeweihten an das Leben in der Tiefe anpasst</li>
+        <li>speechtopic(p=0.25)-&gt;die körperliche Verwandlung in einen Dreckwühler</li>
+        <li>speechclause(p=0.25)-&gt;die Schwäche der Oberfläche hinter sich zu lassen</li>
+        <li>speechclause(p=0.25)-&gt;eins mit der Erde zu werden</li>
+        <li>speechclause(p=0.25)-&gt;den Körper anzunehmen, der unter die Erde gehört</li>
+    </AM_Speech_DirtmoleConversion.logRulesInitiator.rulesStrings>
+</LanguageData>

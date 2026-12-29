@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <AM_HeartExtractionOutcome.description>Je nach Ritualqualität erhalten Teilnehmer zwischen {MINMOOD} und {MAXMOOD} Stimmung für {MOODDAYS} Tage.</AM_HeartExtractionOutcome.description>
+    <!-- EN: If the {0} is satisfying, one of the participants might gain an inspiration. -->
+    <AM_HeartExtractionOutcome.extraPredictedOutcomeDescriptions.0>Ist das Ritual '{0}' überzeugend, erhält einer der Teilnehmer mit etwas Glück eine Inspiration.</AM_HeartExtractionOutcome.extraPredictedOutcomeDescriptions.0>
+    <!-- EN: moral guide present -->
+    <AM_HeartExtractionOutcome.comps.1.label>Moralischer Führer anwesend</AM_HeartExtractionOutcome.comps.1.label>
+    <!-- EN: participant count -->
+    <AM_HeartExtractionOutcome.comps.2.label>Teilnehmerzahl</AM_HeartExtractionOutcome.comps.2.label>
+    <!-- EN: started at altar -->
+    <AM_HeartExtractionOutcome.comps.3.label>an einem Altar begonnen</AM_HeartExtractionOutcome.comps.3.label>
+    <!-- EN: an altar -->
+    <AM_HeartExtractionOutcome.comps.3.expectedThingLabelTip>ein Altar</AM_HeartExtractionOutcome.comps.3.expectedThingLabelTip>
+    <!-- EN: Terrible -->
+    <AM_HeartExtractionOutcome.outcomeChances.0.label>Schrecklich</AM_HeartExtractionOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible! The speech was stuttering and incoherent, and the chest was opened clumsily. The heart was difficult to extract, leaving the victim struggling for far too long - everyone was waiting for it to end. -->
+    <AM_HeartExtractionOutcome.outcomeChances.0.description>Das Ritual '{0}' war schrecklich! Die Rede war holprig und wirr, und der Brustkorb wurde ungeschickt geöffnet. Das Herz ließ sich kaum herausholen, und das Opfer quälte sich viel zu lange. Alle sehnten das Ende herbei.</AM_HeartExtractionOutcome.outcomeChances.0.description>
+    <!-- EN: Boring -->
+    <AM_HeartExtractionOutcome.outcomeChances.1.label>Langweilig</AM_HeartExtractionOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was boring. The speech was repetitive and the heart was extracted without ceremony or grace. The whole affair felt awkward and undignified. -->
+    <AM_HeartExtractionOutcome.outcomeChances.1.description>Das Ritual '{0}' war langweilig. Die Rede wiederholte sich ständig, und das Herz wurde ohne Feierlichkeit und Anmut entnommen. Das Ganze wirkte peinlich und würdelos.</AM_HeartExtractionOutcome.outcomeChances.1.description>
+    <!-- EN: Satisfying -->
+    <AM_HeartExtractionOutcome.outcomeChances.2.label>Überzeugend</AM_HeartExtractionOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was satisfying. The speech felt meaningful, the chest was opened with precision, and the heart was extracted cleanly and presented to the heavens with dignity. -->
+    <AM_HeartExtractionOutcome.outcomeChances.2.description>Das Ritual '{0}' war überzeugend. Die Rede wirkte bedeutsam, der Brustkorb wurde präzise geöffnet, das Herz sauber entnommen und dem Himmel würdevoll dargeboten.</AM_HeartExtractionOutcome.outcomeChances.2.description>
+    <!-- EN: There's a 5% chance that a random participant gets an inspiration. -->
+    <AM_HeartExtractionOutcome.outcomeChances.2.potentialExtraOutcomeDesc>Mit einer Chance von 5 % erhält ein zufälliger Teilnehmer eine Inspiration.</AM_HeartExtractionOutcome.outcomeChances.2.potentialExtraOutcomeDesc>
+    <!-- EN: Spectacular -->
+    <AM_HeartExtractionOutcome.outcomeChances.3.label>Spektakulär</AM_HeartExtractionOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was spectacular! The speech drove the crowd to the edge of a frenzy, the chest was opened with perfect precision, and the still-beating heart was raised triumphantly toward the heavens as blood spilled upon the altar. -->
+    <AM_HeartExtractionOutcome.outcomeChances.3.description>Das Ritual '{0}' war spektakulär! Die Rede trieb die Menge an den Rand der Ekstase, der Brustkorb wurde mit vollendeter Präzision geöffnet, und das noch schlagende Herz wurde triumphierend gen Himmel gereckt, während sich das Blut über den Altar ergoss.</AM_HeartExtractionOutcome.outcomeChances.3.description>
+    <!-- EN: There's a 10% chance that a random participant gets an inspiration. -->
+    <AM_HeartExtractionOutcome.outcomeChances.3.potentialExtraOutcomeDesc>Mit einer Chance von 10 % erhält ein zufälliger Teilnehmer eine Inspiration.</AM_HeartExtractionOutcome.outcomeChances.3.potentialExtraOutcomeDesc>
+</LanguageData>

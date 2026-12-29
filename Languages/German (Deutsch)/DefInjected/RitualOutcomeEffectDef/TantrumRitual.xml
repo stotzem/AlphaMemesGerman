@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <AM_TantrumRitualOutcome.description>Je nach Ritualqualität erhalten Teilnehmer zwischen {MINMOOD} und {MAXMOOD} Stimmung für {MOODDAYS} Tage.</AM_TantrumRitualOutcome.description>
+    <!-- EN: Terrible -->
+    <AM_TantrumRitualOutcome.outcomeChances.0.label>Schrecklich</AM_TantrumRitualOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible. We hardly destroyed anything, sore fists for nothing -->
+    <AM_TantrumRitualOutcome.outcomeChances.0.description>Das Ritual '{0}' war schrecklich. Wir haben kaum etwas zerstört, wunde Fäuste für nichts</AM_TantrumRitualOutcome.outcomeChances.0.description>
+    <!-- EN: LackLuster -->
+    <AM_TantrumRitualOutcome.outcomeChances.1.label>Mittelmäßig</AM_TantrumRitualOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was mediocre. Wasn't as fun as one could've hoped to destroy all that -->
+    <AM_TantrumRitualOutcome.outcomeChances.1.description>Das Ritual '{0}' war mittelmäßig. Das ganze Zeug zu zerstören, hat nicht so viel Spaß gemacht wie erhofft</AM_TantrumRitualOutcome.outcomeChances.1.description>
+    <!-- EN: Good -->
+    <AM_TantrumRitualOutcome.outcomeChances.2.label>Gut</AM_TantrumRitualOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was good. We've left a decent pile of rubble behind and the stress has been released -->
+    <AM_TantrumRitualOutcome.outcomeChances.2.description>Das Ritual '{0}' war gut. Wir haben einen ordentlichen Trümmerhaufen hinterlassen und Druck abgelassen</AM_TantrumRitualOutcome.outcomeChances.2.description>
+    <!-- EN: Amazing -->
+    <AM_TantrumRitualOutcome.outcomeChances.3.label>Fantastisch</AM_TantrumRitualOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was invigorating. We've destroyed a great deal of what made this place horrible. A real fresh start! -->
+    <AM_TantrumRitualOutcome.outcomeChances.3.description>Das Ritual '{0}' war belebend. Wir haben vieles von dem zerstört, was diesen Ort so furchtbar machte. Ein echter Neuanfang!</AM_TantrumRitualOutcome.outcomeChances.3.description>
+    <!-- EN: wealth destroyed -->
+    <AM_TantrumRitualOutcome.comps.0.label>Zerstörtes Vermögen</AM_TantrumRitualOutcome.comps.0.label>
+</LanguageData>

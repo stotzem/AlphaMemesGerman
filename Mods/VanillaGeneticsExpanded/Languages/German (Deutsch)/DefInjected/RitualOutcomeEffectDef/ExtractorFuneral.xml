@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <GR_ExtractorFuneralOutcome.description>Je nach Ritualqualität erhalten Teilnehmer zwischen {MINMOOD} und {MAXMOOD} Stimmung für {MOODDAYS} Tage.</GR_ExtractorFuneralOutcome.description>
+    <!-- EN: Terrible -->
+    <GR_ExtractorFuneralOutcome.outcomeChances.0.label>Schrecklich</GR_ExtractorFuneralOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible! Everyone felt devastated for having to see the genomes destroyed. -->
+    <GR_ExtractorFuneralOutcome.outcomeChances.0.description>Das Ritual '{0}' war schrecklich! Alle waren am Boden zerstört, weil sie mitansehen mussten, wie die Genome vernichtet wurden.</GR_ExtractorFuneralOutcome.outcomeChances.0.description>
+    <!-- EN: Lackluster -->
+    <GR_ExtractorFuneralOutcome.outcomeChances.1.label>Mittelmäßig</GR_ExtractorFuneralOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was lackluster. The speech was long-winded and failed to invoke the imagination. -->
+    <GR_ExtractorFuneralOutcome.outcomeChances.1.description>Das Ritual '{0}' war mittelmäßig. Die Rede war langatmig und regte die Fantasie nicht an.</GR_ExtractorFuneralOutcome.outcomeChances.1.description>
+    <!-- EN: Good -->
+    <GR_ExtractorFuneralOutcome.outcomeChances.2.label>Gut</GR_ExtractorFuneralOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was good. The speaker's final words provided hope for the creations. -->
+    <GR_ExtractorFuneralOutcome.outcomeChances.2.description>Das Ritual '{0}' war gut. Die Schlussworte des Redners machten Hoffnung auf die kommenden Schöpfungen.</GR_ExtractorFuneralOutcome.outcomeChances.2.description>
+    <!-- EN: Amazing -->
+    <GR_ExtractorFuneralOutcome.outcomeChances.3.label>Fantastisch</GR_ExtractorFuneralOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was Amazing. The speech was captivating, and everyone came away focused on the creations that could be made. -->
+    <GR_ExtractorFuneralOutcome.outcomeChances.3.description>Das Ritual '{0}' war fantastisch. Die Rede war fesselnd, und alle gingen mit Gedanken an die Schöpfungen, die nun möglich sind.</GR_ExtractorFuneralOutcome.outcomeChances.3.description>
+    <!-- EN: moral guide present -->
+    <GR_ExtractorFuneralOutcome.comps.0.label>Moralischer Führer anwesend</GR_ExtractorFuneralOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <GR_ExtractorFuneralOutcome.comps.1.label>Teilnehmerzahl</GR_ExtractorFuneralOutcome.comps.1.label>
+    <!-- EN: Geneticist -->
+    <GR_ExtractorFuneralOutcome.comps.2.label>Genetiker</GR_ExtractorFuneralOutcome.comps.2.label>
+</LanguageData>

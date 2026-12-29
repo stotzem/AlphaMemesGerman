@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: no bathtubs or showers -->
+    <AM_Baths_Desired.stages.0.label>keine Badewannen oder Duschen</AM_Baths_Desired.stages.0.label>
+    <!-- EN: What is this, a pigsty? We deserve better. -->
+    <AM_Baths_Desired.stages.0.description>Was ist das hier, ein Schweinestall? Wir haben Besseres verdient.</AM_Baths_Desired.stages.0.description>
+    <!-- EN: very few bathtubs and showers -->
+    <AM_Baths_Desired.stages.1.label>sehr wenige Badewannen und Duschen</AM_Baths_Desired.stages.1.label>
+    <!-- EN: There are only a bunch of bathtubs and showers around. This isn't hygienic. -->
+    <AM_Baths_Desired.stages.1.description>Hier gibt es nur eine Handvoll Badewannen und Duschen. Das ist unhygienisch.</AM_Baths_Desired.stages.1.description>
+    <!-- EN: enough bathtubs and showers -->
+    <AM_Baths_Desired.stages.2.label>genug Badewannen und Duschen</AM_Baths_Desired.stages.2.label>
+    <!-- EN: Every colonist has a bathtub or shower. Squeaky clean! -->
+    <AM_Baths_Desired.stages.2.description>Jeder Kolonist hat eine Badewanne oder Dusche. Blitzsauber!</AM_Baths_Desired.stages.2.description>
+    <!-- EN: lots of bathtubs and showers -->
+    <AM_Baths_Desired.stages.3.label>viele Badewannen und Duschen</AM_Baths_Desired.stages.3.label>
+    <!-- EN: Dub's Amazing Hygiene! -->
+    <AM_Baths_Desired.stages.3.description>Dubs' fantastische Hygiene!</AM_Baths_Desired.stages.3.description>
+</LanguageData>

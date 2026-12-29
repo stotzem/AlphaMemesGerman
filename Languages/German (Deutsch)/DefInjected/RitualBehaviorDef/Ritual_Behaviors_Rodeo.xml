@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: speaker -->
+    <AM_RodeoBehavior.roles.0.label>Redner</AM_RodeoBehavior.roles.0.label>
+    <!-- EN: cowboy -->
+    <AM_RodeoBehavior.roles.1.label>Cowboy</AM_RodeoBehavior.roles.1.label>
+    <!-- EN: the current cowboy -->
+    <AM_RodeoBehavior.roles.1.missingDesc>der aktuelle Cowboy</AM_RodeoBehavior.roles.1.missingDesc>
+    <!-- EN: cattle -->
+    <AM_RodeoBehavior.roles.2.label>Rind</AM_RodeoBehavior.roles.2.label>
+    <!-- EN: a colony cattle -->
+    <AM_RodeoBehavior.roles.2.missingDesc>ein Vieh der Kolonie</AM_RodeoBehavior.roles.2.missingDesc>
+    <!-- EN: Spectators -->
+    <AM_RodeoBehavior.spectatorsLabel>Zuschauer</AM_RodeoBehavior.spectatorsLabel>
+    <!-- EN: participate -->
+    <AM_RodeoBehavior.spectatorGerund>teilnehmen</AM_RodeoBehavior.spectatorGerund>
+    <!-- EN: Cattle is not reachable. -->
+    <AM_RodeoBehavior.stages.1.failTriggers.0.desc>Das Vieh ist nicht erreichbar.</AM_RodeoBehavior.stages.1.failTriggers.0.desc>
+</LanguageData>

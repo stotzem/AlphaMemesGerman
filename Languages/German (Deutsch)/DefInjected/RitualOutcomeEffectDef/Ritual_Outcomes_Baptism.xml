@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: If the baptism ritual goes well (positive outcome), the baptized colonist will be instantly converted. A negative outcome will cause a mood penalty and strengthen their original beliefs.\n\nBaptism will be more effective if started near large bodies of water (20 water tiles in a 10 tile radius). -->
+    <AM_BaptismOutcome.description>Verläuft die Taufe gut (positives Ergebnis), wird der getaufte Kolonist sofort bekehrt. Ein negatives Ergebnis führt zu einem Stimmungsabzug und stärkt seinen ursprünglichen Glauben.\n\nDie Taufe wirkt besser, wenn sie in der Nähe größerer Gewässer stattfindet (20 Wasserfelder im Umkreis von 10 Feldern).</AM_BaptismOutcome.description>
+    <!-- EN: outdoors -->
+    <AM_BaptismOutcome.comps.0.label>im Freien</AM_BaptismOutcome.comps.0.label>
+    <!-- EN: not outdoors -->
+    <AM_BaptismOutcome.comps.0.labelNotMet>nicht im Freien</AM_BaptismOutcome.comps.0.labelNotMet>
+    <!-- EN: participant count -->
+    <AM_BaptismOutcome.comps.1.label>Teilnehmerzahl</AM_BaptismOutcome.comps.1.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <AM_BaptismOutcome.comps.2.label>Sozialer Eindruck von {PAWN_labelShort}</AM_BaptismOutcome.comps.2.label>
+    <!-- EN: speaker's social impact -->
+    <AM_BaptismOutcome.comps.2.labelAbstract>Sozialer Eindruck des Redners</AM_BaptismOutcome.comps.2.labelAbstract>
+    <!-- EN: 20 tiles of water nearby -->
+    <AM_BaptismOutcome.comps.3.label>20 Wasserfelder in der Nähe</AM_BaptismOutcome.comps.3.label>
+    <!-- EN: no 20 tiles of water nearby -->
+    <AM_BaptismOutcome.comps.3.labelNotMet>keine 20 Wasserfelder in der Nähe</AM_BaptismOutcome.comps.3.labelNotMet>
+    <!-- EN: Blasphemous -->
+    <AM_BaptismOutcome.outcomeChances.0.label>Lästerlich</AM_BaptismOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was blasphemous. The ritual was an affront to the holiness of water. This desecration will linger in our thoughts. -->
+    <AM_BaptismOutcome.outcomeChances.0.description>Das Ritual '{0}' war lästerlich. Es war ein Affront gegen die Heiligkeit des Wassers. Diese Schändung wird uns noch lange beschäftigen.</AM_BaptismOutcome.outcomeChances.0.description>
+    <!-- EN: Underwhelming -->
+    <AM_BaptismOutcome.outcomeChances.1.label>Enttäuschend</AM_BaptismOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was underwhelming. The ceremony lacked the spirit and grace it deserved. It felt hollow and uninspired. -->
+    <AM_BaptismOutcome.outcomeChances.1.description>Das Ritual '{0}' war enttäuschend. Der Zeremonie fehlten der Geist und die Anmut, die ihr gebührten. Sie wirkte hohl und einfallslos.</AM_BaptismOutcome.outcomeChances.1.description>
+    <!-- EN: Refreshing -->
+    <AM_BaptismOutcome.outcomeChances.2.label>Erfrischend</AM_BaptismOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was refreshing. That was a delightful moment of connection with the holy water. It left us feeling renewed. -->
+    <AM_BaptismOutcome.outcomeChances.2.description>Das Ritual '{0}' war erfrischend. Ein wunderbarer Moment der Verbundenheit mit dem heiligen Wasser. Wir fühlen uns wie neugeboren.</AM_BaptismOutcome.outcomeChances.2.description>
+    <!-- EN: Transcendent -->
+    <AM_BaptismOutcome.outcomeChances.3.label>Transzendent</AM_BaptismOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was transcendent! This ritual was a profound experience, an unforgettable communion with the sacred flow of life. -->
+    <AM_BaptismOutcome.outcomeChances.3.description>Das Ritual '{0}' war transzendent! Es war eine tiefgreifende Erfahrung, eine unvergessliche Kommunion mit dem heiligen Strom des Lebens.</AM_BaptismOutcome.outcomeChances.3.description>
+</LanguageData>

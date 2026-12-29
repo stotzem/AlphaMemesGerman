@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: drank psychite tea -->
+    <AM_TeaDrinking_Required_DrankPsychiteTea.stages.0.label>Psychittee getrunken</AM_TeaDrinking_Required_DrankPsychiteTea.stages.0.label>
+    <!-- EN: That wasn't real tea, and very simple, but it had a pleasant flavor. It hit the spot. -->
+    <AM_TeaDrinking_Required_DrankPsychiteTea.stages.0.description>Das war kein richtiger Tee und sehr schlicht, aber er schmeckte angenehm. Genau das Richtige.</AM_TeaDrinking_Required_DrankPsychiteTea.stages.0.description>
+
+    <!-- EN: drank tea -->
+    <AM_TeaDrinking_Required_DrankTea.stages.0.label>Tee getrunken</AM_TeaDrinking_Required_DrankTea.stages.0.label>
+    <!-- EN: That tea was refreshing and comforting. A nice moment of calm. -->
+    <AM_TeaDrinking_Required_DrankTea.stages.0.description>Dieser Tee war erfrischend und wohltuend. Ein schöner Moment der Ruhe.</AM_TeaDrinking_Required_DrankTea.stages.0.description>
+
+    <!-- EN: drank specialty tea -->
+    <AM_TeaDrinking_Required_DrankSpecialtyTea.stages.0.label>Teespezialität getrunken</AM_TeaDrinking_Required_DrankSpecialtyTea.stages.0.label>
+    <!-- EN: That specialty tea was exquisite—rich, fragrant, and exactly what I needed. -->
+    <AM_TeaDrinking_Required_DrankSpecialtyTea.stages.0.description>Diese Teespezialität war exquisit – vollmundig, duftend und genau das, was ich gebraucht habe.</AM_TeaDrinking_Required_DrankSpecialtyTea.stages.0.description>
+</LanguageData>

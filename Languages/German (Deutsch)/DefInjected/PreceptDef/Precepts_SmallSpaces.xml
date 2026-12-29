@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: required -->
+    <AM_Indoors_Required.label>benötigt</AM_Indoors_Required.label>
+    <!-- EN: The surface is no place for us. We were meant to live beneath the earth, sheltered from the open sky. -->
+    <AM_Indoors_Required.description>Die Oberfläche ist kein Ort für uns. Wir sind dazu bestimmt, unter der Erde zu leben, geschützt vor dem offenen Himmel.</AM_Indoors_Required.description>
+</LanguageData>

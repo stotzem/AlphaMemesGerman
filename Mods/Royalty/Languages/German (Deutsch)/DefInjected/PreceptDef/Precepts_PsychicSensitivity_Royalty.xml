@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: affinity -->
+    <AM_PsychicSensitivity_Affinity.label>Affinität</AM_PsychicSensitivity_Affinity.label>
+    <!-- EN: Our minds will be like a bulwark against the psychic powers. A labyrinth that only the most skilled will be able to navigate.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - A colony starting with this precept will start the gameplay with a free psylink neuroformer. -->
+    <AM_PsychicSensitivity_Affinity.description>Unser Geist wird wie ein Bollwerk gegen die mentalen Kräfte sein. Ein Labyrinth, durch das nur die Fähigsten finden.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Eine Kolonie, die mit diesem Gebot beginnt, erhält zum Start einen kostenlosen Psylink-Neuroformer.</AM_PsychicSensitivity_Affinity.description>
+
+    <!-- EN: increased -->
+    <AM_PsychicSensitivity_Heightened.label>erhöht</AM_PsychicSensitivity_Heightened.label>
+    <!-- EN: Our minds will stay wide open to the vast universe of possibilities we are facing. We are not afraid. -->
+    <AM_PsychicSensitivity_Heightened.description>Unser Geist bleibt weit offen für das gewaltige Universum an Möglichkeiten, das vor uns liegt. Wir haben keine Angst.</AM_PsychicSensitivity_Heightened.description>
+</LanguageData>

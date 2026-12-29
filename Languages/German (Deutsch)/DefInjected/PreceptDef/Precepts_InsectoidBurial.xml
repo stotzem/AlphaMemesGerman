@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: hive burial -->
+    <AM_InsectoidBurial.label>Schwarmbestattung</AM_InsectoidBurial.label>
+    <!-- EN: A gathering to witness our friend offered to the greater powers; Insects! -->
+    <AM_InsectoidBurial.description>Eine Zusammenkunft, bei der wir unseren Freund den höheren Mächten darbringen: Insekten!</AM_InsectoidBurial.description>
+    <!-- EN: {PAWN_nameDef} should be offered to the insectoids so {PAWN_possessive} friends and family will know they are with the superior race -->
+    <AM_InsectoidBurial.extraTextPawnDeathLetter>{PAWN_nameDef} sollte den Insektoiden dargebracht werden, damit Freunde und Familie wissen, dass die überlegene Rasse sich nun um {PAWN_objective} kümmert</AM_InsectoidBurial.extraTextPawnDeathLetter>
+</LanguageData>

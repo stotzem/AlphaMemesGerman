@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: horaxian bed -->
+    <AM_HoraxianBed.label>horaxisches Bett</AM_HoraxianBed.label>
+    <!-- EN: A spiky bed that puts spikecore style to shame. -->
+    <AM_HoraxianBed.description>Ein stachliges Bett, neben dem der gezackte Stil alt aussieht.</AM_HoraxianBed.description>
+
+    <!-- EN: double horaxian bed -->
+    <AM_DoubleHoraxianBed.label>horaxisches Doppelbett</AM_DoubleHoraxianBed.label>
+    <!-- EN: A spiky bed that puts spikecore style to shame. -->
+    <AM_DoubleHoraxianBed.description>Ein stachliges Bett, neben dem der gezackte Stil alt aussieht.</AM_DoubleHoraxianBed.description>
+
+    <!-- EN: decorative gray statue -->
+    <AM_GrayStatueDecorative.label>dekorative graue Statue</AM_GrayStatueDecorative.label>
+    <!-- EN: A strange, twisted sculpture shaped into a disturbing form. It hums gently with some strange internal energy. Merely decorative. -->
+    <AM_GrayStatueDecorative.description>Eine seltsame, verdrehte Skulptur von verstörender Form. Eine fremdartige innere Energie lässt sie leise summen. Rein dekorativ.</AM_GrayStatueDecorative.description>
+</LanguageData>

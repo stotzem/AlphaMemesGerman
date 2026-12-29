@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN:
+        <li>r_deityName-&gt;The Voidbringer</li>
+        <li>r_deityName-&gt;The Nightmare Sovereign</li>
+        <li>r_deityName-&gt;The Shadowed Monarch</li>
+        <li>r_deityName-&gt;The Umbral Tyrant</li>
+        <li>r_deityName-&gt;The Darkened Emperor</li>
+        <li>r_deityName-&gt;The Tenebrous Divinity</li>
+    -->
+    <AM_NamerDeityHoraxian.rulePack.rulesStrings>
+        <li>r_deityName-&gt;Der Leerenbringer</li>
+        <li>r_deityName-&gt;Der Herrscher der Albträume</li>
+        <li>r_deityName-&gt;Der Schattenmonarch</li>
+        <li>r_deityName-&gt;Der Umbrale Tyrann</li>
+        <li>r_deityName-&gt;Der Dunkle Kaiser</li>
+        <li>r_deityName-&gt;Die Finstere Gottheit</li>
+    </AM_NamerDeityHoraxian.rulePack.rulesStrings>
+</LanguageData>

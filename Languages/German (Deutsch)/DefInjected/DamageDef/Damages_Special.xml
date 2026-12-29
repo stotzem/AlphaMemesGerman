@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: holy burn -->
+    <AM_HolyBurn.label>heilige Verbrennung</AM_HolyBurn.label>
+    <!-- EN: {0} has burned to death. -->
+    <AM_HolyBurn.deathMessage>{0} ist verbrannt.</AM_HolyBurn.deathMessage>
+</LanguageData>

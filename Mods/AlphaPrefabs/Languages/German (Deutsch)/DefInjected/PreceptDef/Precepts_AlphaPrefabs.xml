@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: preferred -->
+    <AM_PrefabBuying_Preferred.label>bevorzugt</AM_PrefabBuying_Preferred.label>
+    <!-- EN: Acquiring prefab structures from merchants is a good use of our money.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Provides a mood bonus when acquiring prefabs from merchants. This only applies to trading them, not buying them from the prefab catalog. -->
+    <AM_PrefabBuying_Preferred.description>Fertigbauten bei Händlern zu kaufen, ist gut angelegtes Geld.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Gibt einen Stimmungsbonus, wenn Fertigbauten bei Händlern erworben werden. Das gilt nur für den Handel, nicht für den Kauf aus dem Fertigbaukatalog.</AM_PrefabBuying_Preferred.description>
+
+    <!-- EN: easy -->
+    <AM_PrefabAcquisition_Easy.label>einfach</AM_PrefabAcquisition_Easy.label>
+    <!-- EN: In a pioneering deal with orbital supply enterprises, our colony has secured lucrative contracts that extend beyond mere financial gains. Annually, as part of this groundbreaking alliance, these out-of-world companies generously provide our settlement with a supply of free prefabricated structures.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Will get a free prefab once a year, assuming the colony has the necessary research to build all its components. -->
+    <AM_PrefabAcquisition_Easy.description>In einer wegweisenden Vereinbarung mit orbitalen Versorgungsunternehmen hat sich unsere Kolonie lukrative Verträge gesichert, die über bloßen finanziellen Gewinn hinausgehen. Als Teil dieses bahnbrechenden Bündnisses schenken die Firmen aus dem Orbit unserer Siedlung jedes Jahr einen Fertigbau.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Einmal im Jahr gibt es einen kostenlosen Fertigbau, sofern die Kolonie alles Nötige erforscht hat, um seine Bestandteile zu bauen.</AM_PrefabAcquisition_Easy.description>
+</LanguageData>

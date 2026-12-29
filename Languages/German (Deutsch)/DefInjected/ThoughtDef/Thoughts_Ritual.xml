@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: disgraceful funeral -->
+    <AM_TerribleFuneral.stages.0.label>schändliche Beerdigung</AM_TerribleFuneral.stages.0.label>
+    <!-- EN: That funeral was borderline insulting to everyone involved -->
+    <AM_TerribleFuneral.stages.0.description>Diese Beerdigung war für alle Beteiligten fast schon eine Beleidigung</AM_TerribleFuneral.stages.0.description>
+
+    <!-- EN: lackluster funeral -->
+    <AM_LacklusterFuneral.stages.0.label>mittelmäßige Beerdigung</AM_LacklusterFuneral.stages.0.label>
+    <!-- EN: That funeral was really uninspired and didn't resolve anything. -->
+    <AM_LacklusterFuneral.stages.0.description>Diese Beerdigung war wirklich einfallslos und hat niemandem geholfen.</AM_LacklusterFuneral.stages.0.description>
+
+    <!-- EN: good funeral -->
+    <AM_GoodFuneral.stages.0.label>gute Beerdigung</AM_GoodFuneral.stages.0.label>
+    <!-- EN: That funeral went well - a good way to say goodbye. -->
+    <AM_GoodFuneral.stages.0.description>Diese Beerdigung lief gut – ein schöner Abschied.</AM_GoodFuneral.stages.0.description>
+
+    <!-- EN: amazing funeral -->
+    <AM_AmazingFuneral.stages.0.label>fantastische Beerdigung</AM_AmazingFuneral.stages.0.label>
+    <!-- EN: That funeral went perfectly - it brought up a lot of good memories and showed us a path forward. -->
+    <AM_AmazingFuneral.stages.0.description>Diese Beerdigung lief perfekt – sie weckte viele gute Erinnerungen und zeigte uns einen Weg nach vorn.</AM_AmazingFuneral.stages.0.description>
+
+    <!-- EN: disgraceful launch -->
+    <AM_TerribleBlastOff.stages.0.label>schändlicher Start</AM_TerribleBlastOff.stages.0.label>
+    <!-- EN: That launch was horrific, something must have been very wrong with that pod. -->
+    <AM_TerribleBlastOff.stages.0.description>Dieser Start war grauenhaft, mit der Kapsel muss etwas ganz und gar nicht gestimmt haben.</AM_TerribleBlastOff.stages.0.description>
+
+    <!-- EN: lackluster launch -->
+    <AM_LacklusterBlastOff.stages.0.label>mittelmäßiger Start</AM_LacklusterBlastOff.stages.0.label>
+    <!-- EN: That launch was quite disappointing. I doubt they even make it to the edge of the atmosphere -->
+    <AM_LacklusterBlastOff.stages.0.description>Dieser Start war ziemlich enttäuschend. Ich bezweifle, dass die Kapsel es auch nur bis an den Rand der Atmosphäre schafft</AM_LacklusterBlastOff.stages.0.description>
+
+    <!-- EN: good launch -->
+    <AM_GoodBlastOff.stages.0.label>guter Start</AM_GoodBlastOff.stages.0.label>
+    <!-- EN: The launch went well, a good sendoff. -->
+    <AM_GoodBlastOff.stages.0.description>Der Start lief gut, ein schöner Abschied.</AM_GoodBlastOff.stages.0.description>
+
+    <!-- EN: amazing launch -->
+    <AM_AmazingBlastOff.stages.0.label>fantastischer Start</AM_AmazingBlastOff.stages.0.label>
+    <!-- EN: That launch was earthshaking! I can still taste the chemfuel, the perfect way to say goodbye. -->
+    <AM_AmazingBlastOff.stages.0.description>Dieser Start ließ die Erde beben! Ich habe immer noch den Geschmack von Sprit im Mund, der perfekte Abschied.</AM_AmazingBlastOff.stages.0.description>
+
+    <!-- EN: reminiscent rum -->
+    <AM_CorpseRumThought.stages.0.label>Rum voller Erinnerungen</AM_CorpseRumThought.stages.0.label>
+    <!-- EN: The rum was so delicious, it allows me to reminisce fondly about our fallen comrades. -->
+    <AM_CorpseRumThought.stages.0.description>Der Rum war so köstlich, dass ich gern an unsere gefallenen Kameraden zurückdenke.</AM_CorpseRumThought.stages.0.description>
+</LanguageData>

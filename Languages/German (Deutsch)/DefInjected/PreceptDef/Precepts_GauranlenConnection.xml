@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: forbidden -->
+    <AM_GauranlenConnection_Forbidden.label>verboten</AM_GauranlenConnection_Forbidden.label>
+    <!-- EN: We shun any connection with Gauranlen trees. Such bonds are a wasteful indulgence, distracting from proper labor and fostering unnatural dependence. True strength lies in severing these ties.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Planting the Gauranlen seed and then cutting the tree will provide development points and a mood bonus. -->
+    <AM_GauranlenConnection_Forbidden.description>Wir lehnen jede Verbindung mit Gauralanbäumen ab. Solche Bindungen sind verschwenderisch, lenken von richtiger Arbeit ab und fördern unnatürliche Abhängigkeit. Wahre Stärke liegt darin, diese Bande zu kappen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Wer einen Gauralansamen pflanzt und den Baum dann fällt, bringt Entwicklungspunkte und einen Stimmungsbonus ein.</AM_GauranlenConnection_Forbidden.description>
+    <!-- EN: cut Gauranlen tree -->
+    <AM_GauranlenConnection_Forbidden.comps.2.eventLabel>Gauralanbaum fällen</AM_GauranlenConnection_Forbidden.comps.2.eventLabel>
+</LanguageData>

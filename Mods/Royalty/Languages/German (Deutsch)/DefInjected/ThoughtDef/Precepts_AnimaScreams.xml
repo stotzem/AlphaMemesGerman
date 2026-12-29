@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: anima scream -->
+    <AM_AnimaScreams_Delightful.stages.0.label>Animaschrei</AM_AnimaScreams_Delightful.stages.0.label>
+    <!-- EN: The reverberating mental echoes of the cursed tree's death are music to my brain. -->
+    <AM_AnimaScreams_Delightful.stages.0.description>Der nachhallende mentale Todesschrei des verfluchten Baumes ist Musik in meinen Ohren.</AM_AnimaScreams_Delightful.stages.0.description>
+
+    <!-- EN: anima tree around -->
+    <AM_AnimaScream_TreesInMap.stages.0.label>Animabaum in der Umgebung</AM_AnimaScream_TreesInMap.stages.0.label>
+    <!-- EN: That strange anima tree is whispering inside my mind, we should get rid of it! -->
+    <AM_AnimaScream_TreesInMap.stages.0.description>Dieser seltsame Animabaum flüstert in meinem Kopf, wir sollten ihn loswerden!</AM_AnimaScream_TreesInMap.stages.0.description>
+    <!-- EN: anima trees around -->
+    <AM_AnimaScream_TreesInMap.stages.1.label>Animabäume in der Umgebung</AM_AnimaScream_TreesInMap.stages.1.label>
+    <!-- EN: This is madness, those trees need to be cut down NOW. -->
+    <AM_AnimaScream_TreesInMap.stages.1.description>Das ist Wahnsinn, diese Bäume müssen SOFORT gefällt werden.</AM_AnimaScream_TreesInMap.stages.1.description>
+</LanguageData>

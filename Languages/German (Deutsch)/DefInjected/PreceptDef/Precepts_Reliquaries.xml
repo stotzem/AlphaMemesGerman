@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: forbidden -->
+    <AM_Reliquaries_Forbidden.label>verboten</AM_Reliquaries_Forbidden.label>
+    <!-- EN: Relic worship and idolatry are obscene. We refuse to have a reliquary on our colony, as the only acceptable reason to have a relic is to destroy it as soon as possible. -->
+    <AM_Reliquaries_Forbidden.description>Reliquienverehrung und Götzendienst sind obszön. Wir dulden keinen Reliquienschrein in unserer Kolonie, denn der einzige annehmbare Grund, eine Reliquie zu besitzen, ist, sie so bald wie möglich zu zerstören.</AM_Reliquaries_Forbidden.description>
+</LanguageData>

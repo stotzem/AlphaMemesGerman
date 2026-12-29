@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: funeral (no corpse) -->
+    <AM_FuneralNoCorpse.label>Beerdigung (ohne Leiche)</AM_FuneralNoCorpse.label>
+    <!-- EN: A gathering to witness the cremation of our friend. -->
+    <AM_FuneralNoCorpse.description>Eine Zusammenkunft, bei der wir die Einäscherung unseres Freundes miterleben.</AM_FuneralNoCorpse.description>
+</LanguageData>

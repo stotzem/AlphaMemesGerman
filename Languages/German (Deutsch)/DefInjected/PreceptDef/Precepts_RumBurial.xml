@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: rum burial -->
+    <AM_RumBurial.label>Rumbestattung</AM_RumBurial.label>
+    <!-- EN: A gathering to turn our friends into delicious rum. -->
+    <AM_RumBurial.description>Eine Zusammenkunft, bei der wir unsere Freunde in köstlichen Rum verwandeln.</AM_RumBurial.description>
+    <!-- EN: {PAWN_nameDef} should be placed in a rum vat so {PAWN_possessive} friends and family can enjoy their sweet rum. -->
+    <AM_RumBurial.extraTextPawnDeathLetter>{PAWN_nameDef} sollte in ein Rumfass gelegt werden, damit Freunde und Familie den süßen Rum genießen können.</AM_RumBurial.extraTextPawnDeathLetter>
+</LanguageData>

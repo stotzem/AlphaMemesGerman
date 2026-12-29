@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: awful barrack -->
+    <AM_SleptInBarracksMonastic.stages.0.label>abscheulicher Schlafsaal</AM_SleptInBarracksMonastic.stages.0.label>
+    <!-- EN: We appreciate the monastic, austere lifestyle, but this place is a PIT. -->
+    <AM_SleptInBarracksMonastic.stages.0.description>Wir schätzen das mönchische, karge Leben, aber das hier ist ein LOCH.</AM_SleptInBarracksMonastic.stages.0.description>
+    <!-- EN: dull barrack -->
+    <AM_SleptInBarracksMonastic.stages.1.label>langweiliger Schlafsaal</AM_SleptInBarracksMonastic.stages.1.label>
+    <!-- EN: We appreciate the monastic, austere lifestyle, but this place could use a little bit of cleaning and organization. -->
+    <AM_SleptInBarracksMonastic.stages.1.description>Wir schätzen das mönchische, karge Leben, aber hier könnte mal jemand putzen und aufräumen.</AM_SleptInBarracksMonastic.stages.1.description>
+    <!-- EN: austere barrack -->
+    <AM_SleptInBarracksMonastic.stages.2.label>karger Schlafsaal</AM_SleptInBarracksMonastic.stages.2.label>
+    <!-- EN: I slept in a barrack with my brothers and sisters. This pleases me. -->
+    <AM_SleptInBarracksMonastic.stages.2.description>Ich habe mit meinen Brüdern und Schwestern in einem Schlafsaal geschlafen. Das gefällt mir.</AM_SleptInBarracksMonastic.stages.2.description>
+    <!-- EN: well organized barrack -->
+    <AM_SleptInBarracksMonastic.stages.3.label>gut organisierter Schlafsaal</AM_SleptInBarracksMonastic.stages.3.label>
+    <!-- EN: I slept in a decent, well organized barrack. This is really perfect: the correct way to share a communal living space. I love it. -->
+    <AM_SleptInBarracksMonastic.stages.3.description>Ich habe in einem ordentlichen, gut organisierten Schlafsaal geschlafen. Das ist einfach perfekt: So soll man gemeinsam wohnen. Ich liebe es.</AM_SleptInBarracksMonastic.stages.3.description>
+    <!-- EN: contemplative barrack -->
+    <AM_SleptInBarracksMonastic.stages.4.label>besinnlicher Schlafsaal</AM_SleptInBarracksMonastic.stages.4.label>
+    <!-- EN: I got to sleep in a pretty nice barrack. A nice place to meditate and contemplate the reality of human condition, but I'd prefer it if it was simpler. -->
+    <AM_SleptInBarracksMonastic.stages.4.description>Ich durfte in einem ziemlich schönen Schlafsaal schlafen. Ein guter Ort, um zu meditieren und über das menschliche Dasein nachzudenken, aber etwas schlichter wäre er mir lieber.</AM_SleptInBarracksMonastic.stages.4.description>
+    <!-- EN: impressive barrack -->
+    <AM_SleptInBarracksMonastic.stages.5.label>imposanter Schlafsaal</AM_SleptInBarracksMonastic.stages.5.label>
+    <!-- EN: I got to sleep in an impressive barrack. I honestly think it is too much. I would prefer simpler accommodations. -->
+    <AM_SleptInBarracksMonastic.stages.5.description>Ich durfte in einem imposanten Schlafsaal schlafen. Ehrlich gesagt finde ich das übertrieben. Eine schlichtere Unterkunft wäre mir lieber.</AM_SleptInBarracksMonastic.stages.5.description>
+    <!-- EN: too luxurious barrack -->
+    <AM_SleptInBarracksMonastic.stages.6.label>zu luxuriöser Schlafsaal</AM_SleptInBarracksMonastic.stages.6.label>
+    <!-- EN: I slept in a quite luxurious barrack. I honestly think it is too much. I would prefer simpler accommodations. -->
+    <AM_SleptInBarracksMonastic.stages.6.description>Ich habe in einem recht luxuriösen Schlafsaal geschlafen. Ehrlich gesagt finde ich das übertrieben. Eine schlichtere Unterkunft wäre mir lieber.</AM_SleptInBarracksMonastic.stages.6.description>
+    <!-- EN: extremely impressive barrack -->
+    <AM_SleptInBarracksMonastic.stages.7.label>extrem imposanter Schlafsaal</AM_SleptInBarracksMonastic.stages.7.label>
+    <!-- EN: I slept in an extremely impressive barrack. I honestly think this is way too much. We need to tone down the obscene display of wealth. -->
+    <AM_SleptInBarracksMonastic.stages.7.description>Ich habe in einem extrem imposanten Schlafsaal geschlafen. Ehrlich gesagt ist das viel zu viel. Wir müssen diese obszöne Zurschaustellung von Reichtum zurückfahren.</AM_SleptInBarracksMonastic.stages.7.description>
+    <!-- EN: unbelievably impressive barrack -->
+    <AM_SleptInBarracksMonastic.stages.8.label>unglaublich imposanter Schlafsaal</AM_SleptInBarracksMonastic.stages.8.label>
+    <!-- EN: The barrack I slept in was too impressive. We are not princes and living in such a palace is obscene. -->
+    <AM_SleptInBarracksMonastic.stages.8.description>Der Schlafsaal, in dem ich geschlafen habe, war zu imposant. Wir sind keine Prinzen, und in so einem Palast zu leben, ist obszön.</AM_SleptInBarracksMonastic.stages.8.description>
+    <!-- EN: wondrously impressive barrack -->
+    <AM_SleptInBarracksMonastic.stages.9.label>sagenhaft imposanter Schlafsaal</AM_SleptInBarracksMonastic.stages.9.label>
+    <!-- EN: Disgusting. An obscene display of wealth and vice. -->
+    <AM_SleptInBarracksMonastic.stages.9.description>Widerlich. Eine obszöne Zurschaustellung von Reichtum und Laster.</AM_SleptInBarracksMonastic.stages.9.description>
+
+    <!-- EN: private room -->
+    <AM_SleptInPrivateRoomMonastic.stages.0.label>Privatzimmer</AM_SleptInPrivateRoomMonastic.stages.0.label>
+    <!-- EN: A private room seems like an unnecessary luxury on the Rim. I'd rather sleep in a barracks with my brothers and sisters. -->
+    <AM_SleptInPrivateRoomMonastic.stages.0.description>Ein Privatzimmer ist in den Randwelten unnötiger Luxus. Ich schlafe lieber mit meinen Brüdern und Schwestern in einem Schlafsaal.</AM_SleptInPrivateRoomMonastic.stages.0.description>
+
+    <!-- EN: awful barrack -->
+    <AM_SleptInBarracksPreferred.stages.0.label>abscheulicher Schlafsaal</AM_SleptInBarracksPreferred.stages.0.label>
+    <!-- EN: I had to sleep in a terrible, terrible room, crowded like animals. -->
+    <AM_SleptInBarracksPreferred.stages.0.description>Ich musste in einem schrecklichen, schrecklichen Raum schlafen, zusammengepfercht wie Vieh.</AM_SleptInBarracksPreferred.stages.0.description>
+    <!-- EN: dull barrack -->
+    <AM_SleptInBarracksPreferred.stages.1.label>langweiliger Schlafsaal</AM_SleptInBarracksPreferred.stages.1.label>
+    <!-- EN: We appreciate the shared barracks, but this place could use a little bit of cleaning and organization. -->
+    <AM_SleptInBarracksPreferred.stages.1.description>Wir schätzen den gemeinsamen Schlafsaal, aber hier könnte mal jemand putzen und aufräumen.</AM_SleptInBarracksPreferred.stages.1.description>
+    <!-- EN: austere barrack -->
+    <AM_SleptInBarracksPreferred.stages.2.label>karger Schlafsaal</AM_SleptInBarracksPreferred.stages.2.label>
+    <!-- EN: We slept in a shared barrack. This pleases me. -->
+    <AM_SleptInBarracksPreferred.stages.2.description>Wir haben in einem gemeinsamen Schlafsaal geschlafen. Das gefällt mir.</AM_SleptInBarracksPreferred.stages.2.description>
+    <!-- EN: well organized barrack -->
+    <AM_SleptInBarracksPreferred.stages.3.label>gut organisierter Schlafsaal</AM_SleptInBarracksPreferred.stages.3.label>
+    <!-- EN: I slept in a decent, well organized barrack. This is really perfect. I love it. -->
+    <AM_SleptInBarracksPreferred.stages.3.description>Ich habe in einem ordentlichen, gut organisierten Schlafsaal geschlafen. Das ist einfach perfekt. Ich liebe es.</AM_SleptInBarracksPreferred.stages.3.description>
+    <!-- EN: decent barrack -->
+    <AM_SleptInBarracksPreferred.stages.4.label>guter Schlafsaal</AM_SleptInBarracksPreferred.stages.4.label>
+    <!-- EN: We got to sleep in a pretty nice barrack. -->
+    <AM_SleptInBarracksPreferred.stages.4.description>Wir durften in einem ziemlich schönen Schlafsaal schlafen.</AM_SleptInBarracksPreferred.stages.4.description>
+    <!-- EN: impressive barrack -->
+    <AM_SleptInBarracksPreferred.stages.5.label>imposanter Schlafsaal</AM_SleptInBarracksPreferred.stages.5.label>
+    <!-- EN: We got to sleep in an impressive barrack. It is great. -->
+    <AM_SleptInBarracksPreferred.stages.5.description>Wir durften in einem imposanten Schlafsaal schlafen. Das ist großartig.</AM_SleptInBarracksPreferred.stages.5.description>
+    <!-- EN: very impressive barrack -->
+    <AM_SleptInBarracksPreferred.stages.6.label>sehr imposanter Schlafsaal</AM_SleptInBarracksPreferred.stages.6.label>
+    <!-- EN: I slept in a quite luxurious barrack. I love it. -->
+    <AM_SleptInBarracksPreferred.stages.6.description>Ich habe in einem recht luxuriösen Schlafsaal geschlafen. Ich liebe es.</AM_SleptInBarracksPreferred.stages.6.description>
+    <!-- EN: extremely impressive barrack -->
+    <AM_SleptInBarracksPreferred.stages.7.label>extrem imposanter Schlafsaal</AM_SleptInBarracksPreferred.stages.7.label>
+    <!-- EN: I slept in an extremely impressive barrack. It was marvelous. -->
+    <AM_SleptInBarracksPreferred.stages.7.description>Ich habe in einem extrem imposanten Schlafsaal geschlafen. Es war herrlich.</AM_SleptInBarracksPreferred.stages.7.description>
+    <!-- EN: unbelievably impressive barrack -->
+    <AM_SleptInBarracksPreferred.stages.8.label>unglaublich imposanter Schlafsaal</AM_SleptInBarracksPreferred.stages.8.label>
+    <!-- EN: The barrack I slept in was unbelievably impressive. It was truly astounding. -->
+    <AM_SleptInBarracksPreferred.stages.8.description>Der Schlafsaal, in dem ich geschlafen habe, war unglaublich imposant. Es war wirklich erstaunlich.</AM_SleptInBarracksPreferred.stages.8.description>
+    <!-- EN: wondrously impressive barrack -->
+    <AM_SleptInBarracksPreferred.stages.9.label>sagenhaft imposanter Schlafsaal</AM_SleptInBarracksPreferred.stages.9.label>
+    <!-- EN: I slept in a heavenly barrack. It was wondrous. -->
+    <AM_SleptInBarracksPreferred.stages.9.description>Ich habe in einem himmlischen Schlafsaal geschlafen. Es war sagenhaft.</AM_SleptInBarracksPreferred.stages.9.description>
+
+    <!-- EN: private room -->
+    <AM_SleptInPrivateRoomPreferred.stages.0.label>Privatzimmer</AM_SleptInPrivateRoomPreferred.stages.0.label>
+    <!-- EN: A private room seems like a dangerous prospect on the Rim. I'd rather sleep in a barracks with other people. -->
+    <AM_SleptInPrivateRoomPreferred.stages.0.description>Ein Privatzimmer ist in den Randwelten eine gefährliche Angelegenheit. Ich schlafe lieber mit anderen Leuten in einem Schlafsaal.</AM_SleptInPrivateRoomPreferred.stages.0.description>
+</LanguageData>

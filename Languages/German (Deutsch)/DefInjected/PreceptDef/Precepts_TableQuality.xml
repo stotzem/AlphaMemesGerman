@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: desired -->
+    <AM_TableQuality_Desired.label>erwünscht</AM_TableQuality_Desired.label>
+    <!-- EN: Meals are best enjoyed with dignity. A proper table elevates the experience, turning simple sustenance into a moment of refinement.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Eating on a Poor or Awful quality table will cause a mood penalty. -->
+    <AM_TableQuality_Desired.description>Mahlzeiten genießt man am besten mit Würde. Ein ordentlicher Tisch macht aus schlichter Nahrungsaufnahme einen Moment der Kultiviertheit.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Wer an einem Tisch von schlechter oder übler Qualität isst, erhält einen Stimmungsabzug.</AM_TableQuality_Desired.description>
+</LanguageData>

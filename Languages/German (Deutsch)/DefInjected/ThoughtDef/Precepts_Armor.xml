@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: naked truth -->
+    <AM_Armour_Forbidden_HappyNude.stages.0.label>nackte Wahrheit</AM_Armour_Forbidden_HappyNude.stages.0.label>
+    <!-- EN: My body is bare and the truth is clear for all to see. -->
+    <AM_Armour_Forbidden_HappyNude.stages.0.description>Mein Körper ist nackt, und die Wahrheit liegt für alle offen.</AM_Armour_Forbidden_HappyNude.stages.0.description>
+
+    <!-- EN: no metallic armor -->
+    <AM_Armour_Expected.stages.0.label>keine Metallrüstung</AM_Armour_Expected.stages.0.label>
+    <!-- EN: You call this protection? I feel naked. -->
+    <AM_Armour_Expected.stages.0.description>Das nennst du Schutz? Ich fühle mich nackt.</AM_Armour_Expected.stages.0.description>
+    <!-- EN: strong armor -->
+    <AM_Armour_Expected.stages.1.label>starke Rüstung</AM_Armour_Expected.stages.1.label>
+    <!-- EN: I feel well protected. -->
+    <AM_Armour_Expected.stages.1.description>Ich fühle mich gut geschützt.</AM_Armour_Expected.stages.1.description>
+</LanguageData>

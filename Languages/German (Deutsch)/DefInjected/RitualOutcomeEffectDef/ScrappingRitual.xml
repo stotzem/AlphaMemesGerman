@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <AM_ScrapRitualOutcome.description>Je nach Ritualqualität erhalten Teilnehmer zwischen {MINMOOD} und {MAXMOOD} Stimmung für {MOODDAYS} Tage.</AM_ScrapRitualOutcome.description>
+    <!-- EN: Terrible -->
+    <AM_ScrapRitualOutcome.outcomeChances.0.label>Schrecklich</AM_ScrapRitualOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible. We've learned almost nothing and all the tech was wasted. -->
+    <AM_ScrapRitualOutcome.outcomeChances.0.description>Das Ritual '{0}' war schrecklich. Wir haben fast nichts gelernt, und die ganze Technik wurde verschwendet.</AM_ScrapRitualOutcome.outcomeChances.0.description>
+    <!-- EN: LackLuster -->
+    <AM_ScrapRitualOutcome.outcomeChances.1.label>Mittelmäßig</AM_ScrapRitualOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was mediocre. There was a great deal of waste in the deconstruction process and little was learned. -->
+    <AM_ScrapRitualOutcome.outcomeChances.1.description>Das Ritual '{0}' war mittelmäßig. Beim Zerlegen ging sehr viel verloren, und gelernt haben wir wenig.</AM_ScrapRitualOutcome.outcomeChances.1.description>
+    <!-- EN: Good -->
+    <AM_ScrapRitualOutcome.outcomeChances.2.label>Gut</AM_ScrapRitualOutcome.outcomeChances.2.label>
+    <!-- EN: We successfully extracted both materials and a great deal of knowledge from {0}. -->
+    <AM_ScrapRitualOutcome.outcomeChances.2.description>Das Ritual '{0}' hat uns sowohl Materialien als auch eine Menge Wissen eingebracht.</AM_ScrapRitualOutcome.outcomeChances.2.description>
+    <!-- EN: Amazing -->
+    <AM_ScrapRitualOutcome.outcomeChances.3.label>Fantastisch</AM_ScrapRitualOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was spectacular. It has progressed our knowledge forward, and a great deal of useable salvage was recovered. -->
+    <AM_ScrapRitualOutcome.outcomeChances.3.description>Das Ritual '{0}' war spektakulär. Es hat unser Wissen vorangebracht, und wir haben eine Menge brauchbares Material geborgen.</AM_ScrapRitualOutcome.outcomeChances.3.description>
+    <!-- EN: participant count -->
+    <AM_ScrapRitualOutcome.comps.0.label>Teilnehmerzahl</AM_ScrapRitualOutcome.comps.0.label>
+    <!-- EN: Scrapper -->
+    <AM_ScrapRitualOutcome.comps.1.label>Verschrotter</AM_ScrapRitualOutcome.comps.1.label>
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: exuberant -->
+    <AM_LovinFrequency_Exuberant.label>überschwänglich</AM_LovinFrequency_Exuberant.label>
+    <!-- EN: Passion flows freely among us, a celebration of life and connection. -->
+    <AM_LovinFrequency_Exuberant.description>Bei uns fließt die Leidenschaft frei, ein Fest des Lebens und der Verbundenheit.</AM_LovinFrequency_Exuberant.description>
+
+    <!-- EN: increased -->
+    <AM_LovinFrequency_Increased.label>erhöht</AM_LovinFrequency_Increased.label>
+    <!-- EN: The bonds between partners are strengthened through frequent expressions of intimacy. -->
+    <AM_LovinFrequency_Increased.description>Häufige Zärtlichkeit stärkt das Band zwischen Partnern.</AM_LovinFrequency_Increased.description>
+
+    <!-- EN: normal -->
+    <AM_LovinFrequency_Normal.label>normal</AM_LovinFrequency_Normal.label>
+    <!-- EN: Intimacy is a natural part of life, best enjoyed in moderation. -->
+    <AM_LovinFrequency_Normal.description>Intimität gehört zum Leben dazu. Am schönsten ist sie in Maßen.</AM_LovinFrequency_Normal.description>
+
+    <!-- EN: decreased -->
+    <AM_LovinFrequency_Decreased.label>verringert</AM_LovinFrequency_Decreased.label>
+    <!-- EN: While intimacy is important, it need not be a constant focus. By placing our energy elsewhere, we find fulfillment in other aspects of life. -->
+    <AM_LovinFrequency_Decreased.description>Intimität ist wichtig, muss aber nicht ständig im Mittelpunkt stehen. Wenn wir unsere Energie anderswo einsetzen, finden wir in anderen Bereichen des Lebens Erfüllung.</AM_LovinFrequency_Decreased.description>
+</LanguageData>

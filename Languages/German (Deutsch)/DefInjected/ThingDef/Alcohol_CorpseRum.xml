@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Drink {0} -->
+    <AM_CorpseRumBasic.ingestible.ingestCommandString>{0} trinken</AM_CorpseRumBasic.ingestible.ingestCommandString>
+    <!-- EN: Drinking {0}. -->
+    <AM_CorpseRumBasic.ingestible.ingestReportString>trinkt {0}.</AM_CorpseRumBasic.ingestible.ingestReportString>
+    <!-- EN: suspicious rum -->
+    <AM_CorpseRumBasic.label>verdächtiger Rum</AM_CorpseRumBasic.label>
+    <!-- EN: The drink of choice of pirates everywhere. The quality and source of this rum is very dubious, but it scratches the itch. Excessive consumption can lead to alcohol blackouts and, over time, addiction. -->
+    <AM_CorpseRumBasic.description>Das Lieblingsgetränk der Piraten in aller Welt. Qualität und Herkunft dieses Rums sind äußerst zweifelhaft, aber er erfüllt seinen Zweck. Übermäßiger Konsum kann zu Filmrissen und mit der Zeit zur Abhängigkeit führen.</AM_CorpseRumBasic.description>
+
+    <!-- EN: Drink {0} -->
+    <AM_CorpseRumFine.ingestible.ingestCommandString>{0} trinken</AM_CorpseRumFine.ingestible.ingestCommandString>
+    <!-- EN: Drinking {0}. -->
+    <AM_CorpseRumFine.ingestible.ingestReportString>trinkt {0}.</AM_CorpseRumFine.ingestible.ingestReportString>
+    <!-- EN: fine rum -->
+    <AM_CorpseRumFine.label>edler Rum</AM_CorpseRumFine.label>
+    <!-- EN: Fine aged rum, with a unique divine flavour. Excessive consumption can lead to alcohol blackouts and, over time, addiction. -->
+    <AM_CorpseRumFine.description>Edler, gereifter Rum mit einem einzigartigen, göttlichen Aroma. Übermäßiger Konsum kann zu Filmrissen und mit der Zeit zur Abhängigkeit führen.</AM_CorpseRumFine.description>
+</LanguageData>

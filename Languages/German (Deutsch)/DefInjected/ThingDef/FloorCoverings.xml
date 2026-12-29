@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: jewish slab (medium) -->
+    <AM_JewishSlab_Medium.label>jüdische Platte (mittel)</AM_JewishSlab_Medium.label>
+    <!-- EN: A stone bas relief of jewish imagery for decorating a floor. -->
+    <AM_JewishSlab_Medium.description>Ein steinernes Flachrelief mit jüdischen Motiven zur Verzierung des Bodens.</AM_JewishSlab_Medium.description>
+
+    <!-- EN: jewish slab (broad) -->
+    <AM_JewishSlab_Broad.label>jüdische Platte (breit)</AM_JewishSlab_Broad.label>
+    <!-- EN: A stone bas relief of jewish imagery for decorating a floor. -->
+    <AM_JewishSlab_Broad.description>Ein steinernes Flachrelief mit jüdischen Motiven zur Verzierung des Bodens.</AM_JewishSlab_Broad.description>
+
+    <!-- EN: kemetic slab (medium) -->
+    <AM_KemeticSlab_Medium.label>kemetische Platte (mittel)</AM_KemeticSlab_Medium.label>
+    <!-- EN: A stone bas relief of kemetic imagery for decorating a floor. -->
+    <AM_KemeticSlab_Medium.description>Ein steinernes Flachrelief mit kemetischen Motiven zur Verzierung des Bodens.</AM_KemeticSlab_Medium.description>
+
+    <!-- EN: kemetic slab (broad) -->
+    <AM_KemeticSlab_Broad.label>kemetische Platte (breit)</AM_KemeticSlab_Broad.label>
+    <!-- EN: A stone bas relief of kemetic imagery for decorating a floor. -->
+    <AM_KemeticSlab_Broad.description>Ein steinernes Flachrelief mit kemetischen Motiven zur Verzierung des Bodens.</AM_KemeticSlab_Broad.description>
+
+    <!-- EN: hindu slab (medium) -->
+    <AM_HinduSlab_Medium.label>hinduistische Platte (mittel)</AM_HinduSlab_Medium.label>
+    <!-- EN: A stone bas relief of hindu imagery for decorating a floor. -->
+    <AM_HinduSlab_Medium.description>Ein steinernes Flachrelief mit hinduistischen Motiven zur Verzierung des Bodens.</AM_HinduSlab_Medium.description>
+
+    <!-- EN: hindu slab (broad) -->
+    <AM_HinduSlab_Broad.label>hinduistische Platte (breit)</AM_HinduSlab_Broad.label>
+    <!-- EN: A stone bas relief of hindu imagery for decorating a floor. -->
+    <AM_HinduSlab_Broad.description>Ein steinernes Flachrelief mit hinduistischen Motiven zur Verzierung des Bodens.</AM_HinduSlab_Broad.description>
+
+    <!-- EN: steampunk slab (medium) -->
+    <AM_SteampunkSlab_Medium.label>Steampunk-Platte (mittel)</AM_SteampunkSlab_Medium.label>
+    <!-- EN: A stone bas relief of steampunk imagery for decorating a floor. -->
+    <AM_SteampunkSlab_Medium.description>Ein steinernes Flachrelief mit Steampunk-Motiven zur Verzierung des Bodens.</AM_SteampunkSlab_Medium.description>
+
+    <!-- EN: steampunk slab (broad) -->
+    <AM_SteampunkSlab_Broad.label>Steampunk-Platte (breit)</AM_SteampunkSlab_Broad.label>
+    <!-- EN: A stone bas relief of steampunk imagery for decorating a floor. -->
+    <AM_SteampunkSlab_Broad.description>Ein steinernes Flachrelief mit Steampunk-Motiven zur Verzierung des Bodens.</AM_SteampunkSlab_Broad.description>
+
+    <!-- EN: corsair slab (medium) -->
+    <AM_CorsairSlab_Medium.label>Korsaren-Platte (mittel)</AM_CorsairSlab_Medium.label>
+    <!-- EN: A stone bas relief of corsair imagery for decorating a floor. -->
+    <AM_CorsairSlab_Medium.description>Ein steinernes Flachrelief mit Korsarenmotiven zur Verzierung des Bodens.</AM_CorsairSlab_Medium.description>
+
+    <!-- EN: corsair slab (broad) -->
+    <AM_CorsairSlab_Broad.label>Korsaren-Platte (breit)</AM_CorsairSlab_Broad.label>
+    <!-- EN: A stone bas relief of corsair imagery for decorating a floor. -->
+    <AM_CorsairSlab_Broad.description>Ein steinernes Flachrelief mit Korsarenmotiven zur Verzierung des Bodens.</AM_CorsairSlab_Broad.description>
+
+    <!-- EN: jain slab (medium) -->
+    <AM_JainSlab_Medium.label>jainistische Platte (mittel)</AM_JainSlab_Medium.label>
+    <!-- EN: A stone bas relief of jain imagery for decorating a floor. -->
+    <AM_JainSlab_Medium.description>Ein steinernes Flachrelief mit jainistischen Motiven zur Verzierung des Bodens.</AM_JainSlab_Medium.description>
+
+    <!-- EN: jain slab (broad) -->
+    <AM_JainSlab_Broad.label>jainistische Platte (breit)</AM_JainSlab_Broad.label>
+    <!-- EN: A stone bas relief of jain imagery for decorating a floor. -->
+    <AM_JainSlab_Broad.description>Ein steinernes Flachrelief mit jainistischen Motiven zur Verzierung des Bodens.</AM_JainSlab_Broad.description>
+
+    <!-- EN: sikh slab (medium) -->
+    <AM_SikhSlab_Medium.label>Sikh-Platte (mittel)</AM_SikhSlab_Medium.label>
+    <!-- EN: A stone bas relief of sikh imagery for decorating a floor. -->
+    <AM_SikhSlab_Medium.description>Ein steinernes Flachrelief mit Sikh-Motiven zur Verzierung des Bodens.</AM_SikhSlab_Medium.description>
+
+    <!-- EN: sikh slab (broad) -->
+    <AM_SikhSlab_Broad.label>Sikh-Platte (breit)</AM_SikhSlab_Broad.label>
+    <!-- EN: A stone bas relief of sikh imagery for decorating a floor. -->
+    <AM_SikhSlab_Broad.description>Ein steinernes Flachrelief mit Sikh-Motiven zur Verzierung des Bodens.</AM_SikhSlab_Broad.description>
+
+    <!-- EN: islamic slab (medium) -->
+    <AM_IslamicSlab_Medium.label>islamische Platte (mittel)</AM_IslamicSlab_Medium.label>
+    <!-- EN: A stone bas relief of islamic imagery for decorating a floor. -->
+    <AM_IslamicSlab_Medium.description>Ein steinernes Flachrelief mit islamischen Motiven zur Verzierung des Bodens.</AM_IslamicSlab_Medium.description>
+
+    <!-- EN: islamic slab (broad) -->
+    <AM_IslamicSlab_Broad.label>islamische Platte (breit)</AM_IslamicSlab_Broad.label>
+    <!-- EN: A stone bas relief of islamic imagery for decorating a floor. -->
+    <AM_IslamicSlab_Broad.description>Ein steinernes Flachrelief mit islamischen Motiven zur Verzierung des Bodens.</AM_IslamicSlab_Broad.description>
+
+    <!-- EN: christian slab (medium) -->
+    <AM_ChristianSlab_Medium.label>christliche Platte (mittel)</AM_ChristianSlab_Medium.label>
+    <!-- EN: A stone bas relief of christian imagery for decorating a floor. -->
+    <AM_ChristianSlab_Medium.description>Ein steinernes Flachrelief mit christlichen Motiven zur Verzierung des Bodens.</AM_ChristianSlab_Medium.description>
+
+    <!-- EN: christian slab (broad) -->
+    <AM_ChristianSlab_Broad.label>christliche Platte (breit)</AM_ChristianSlab_Broad.label>
+    <!-- EN: A stone bas relief of christian imagery for decorating a floor. -->
+    <AM_ChristianSlab_Broad.description>Ein steinernes Flachrelief mit christlichen Motiven zur Verzierung des Bodens.</AM_ChristianSlab_Broad.description>
+
+    <!-- EN: buddhist slab (medium) -->
+    <AM_BuddhistSlab_Medium.label>buddhistische Platte (mittel)</AM_BuddhistSlab_Medium.label>
+    <!-- EN: A stone bas relief of buddhist imagery for decorating a floor. -->
+    <AM_BuddhistSlab_Medium.description>Ein steinernes Flachrelief mit buddhistischen Motiven zur Verzierung des Bodens.</AM_BuddhistSlab_Medium.description>
+
+    <!-- EN: buddhist slab (broad) -->
+    <AM_BuddhistSlab_Broad.label>buddhistische Platte (breit)</AM_BuddhistSlab_Broad.label>
+    <!-- EN: A stone bas relief of buddhist imagery for decorating a floor. -->
+    <AM_BuddhistSlab_Broad.description>Ein steinernes Flachrelief mit buddhistischen Motiven zur Verzierung des Bodens.</AM_BuddhistSlab_Broad.description>
+
+    <!-- EN: mesoamerican slab (medium) -->
+    <AM_MesoamericanSlab_Medium.label>mesoamerikanische Platte (mittel)</AM_MesoamericanSlab_Medium.label>
+    <!-- EN: A stone bas relief of mesoamerican imagery for decorating a floor. -->
+    <AM_MesoamericanSlab_Medium.description>Ein steinernes Flachrelief mit mesoamerikanischen Motiven zur Verzierung des Bodens.</AM_MesoamericanSlab_Medium.description>
+
+    <!-- EN: mesoamerican slab (broad) -->
+    <AM_MesoamericanSlab_Broad.label>mesoamerikanische Platte (breit)</AM_MesoamericanSlab_Broad.label>
+    <!-- EN: A stone bas relief of mesoamerican imagery for decorating a floor. -->
+    <AM_MesoamericanSlab_Broad.description>Ein steinernes Flachrelief mit mesoamerikanischen Motiven zur Verzierung des Bodens.</AM_MesoamericanSlab_Broad.description>
+
+    <!-- EN: mesoamerican rug (medium) -->
+    <AM_MesoamericanRug_Medium.label>mesoamerikanischer Teppich (mittel)</AM_MesoamericanRug_Medium.label>
+    <!-- EN: A homey rug with a mesoamerican-style pattern, for decorating a floor. -->
+    <AM_MesoamericanRug_Medium.description>Ein heimeliger Teppich mit mesoamerikanischem Muster zur Verzierung des Bodens.</AM_MesoamericanRug_Medium.description>
+
+    <!-- EN: mesoamerican rug (broad) -->
+    <AM_MesoamericanRug_Broad.label>mesoamerikanischer Teppich (breit)</AM_MesoamericanRug_Broad.label>
+    <!-- EN: A homey rug with a mesoamerican-style pattern, for decorating a floor. -->
+    <AM_MesoamericanRug_Broad.description>Ein heimeliger Teppich mit mesoamerikanischem Muster zur Verzierung des Bodens.</AM_MesoamericanRug_Broad.description>
+</LanguageData>

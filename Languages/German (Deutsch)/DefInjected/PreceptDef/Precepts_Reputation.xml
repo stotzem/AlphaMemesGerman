@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: lowered -->
+    <AM_Reputation_Lowered.label>verschlechtert</AM_Reputation_Lowered.label>
+    <!-- EN: Our ruthlessness is not appreciated by other factions, who justly fear us for our power.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colony starts play receiving a one-time -50 opinion penalty with all other factions. -->
+    <AM_Reputation_Lowered.description>Unsere Skrupellosigkeit kommt bei anderen Fraktionen nicht gut an. Zu Recht fürchten sie uns für unsere Macht.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Die Kolonie beginnt das Spiel mit einem einmaligen Abzug von -50 auf den Ruf bei allen anderen Fraktionen.</AM_Reputation_Lowered.description>
+</LanguageData>

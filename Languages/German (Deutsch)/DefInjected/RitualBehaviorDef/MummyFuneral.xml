@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Spectators must be alive. -->
+    <AM_MummificationBehavior.spectatorFilter.description>Zuschauer müssen am Leben sein.</AM_MummificationBehavior.spectatorFilter.description>
+    <!-- EN: speaker -->
+    <AM_MummificationBehavior.roles.0.label>Redner</AM_MummificationBehavior.roles.0.label>
+    <!-- EN: Corpse -->
+    <AM_MummificationBehavior.roles.1.label>Leiche</AM_MummificationBehavior.roles.1.label>
+    <!-- EN: crafter -->
+    <AM_MummificationBehavior.roles.2.label>Handwerker</AM_MummificationBehavior.roles.2.label>
+    <!-- EN: Selected stuff is not reachable -->
+    <AM_MummificationBehavior.stages.0.failTriggers.0.desc>Das ausgewählte Material ist nicht erreichbar</AM_MummificationBehavior.stages.0.failTriggers.0.desc>
+    <!-- EN: {0}: The speech is over, and the embalming is beginning. -->
+    <AM_MummificationBehavior.stages.1.postAction.text>{0}: Die Rede ist vorbei, und die Einbalsamierung beginnt.</AM_MummificationBehavior.stages.1.postAction.text>
+</LanguageData>

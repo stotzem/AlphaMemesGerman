@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Spectators must be alive. -->
+    <AM_InsectoidFuneralBehavior.spectatorFilter.description>Zuschauer müssen am Leben sein.</AM_InsectoidFuneralBehavior.spectatorFilter.description>
+    <!-- EN: insectoid herder -->
+    <AM_InsectoidFuneralBehavior.roles.0.label>Insektoidenhirte</AM_InsectoidFuneralBehavior.roles.0.label>
+    <!-- EN: Corpse -->
+    <AM_InsectoidFuneralBehavior.roles.1.label>Leiche</AM_InsectoidFuneralBehavior.roles.1.label>
+    <!-- EN: {0}: The speech is over, the insects are taking the corpse -->
+    <AM_InsectoidFuneralBehavior.stages.1.postAction.text>{0}: Die Rede ist vorbei, die Insekten holen sich die Leiche</AM_InsectoidFuneralBehavior.stages.1.postAction.text>
+</LanguageData>

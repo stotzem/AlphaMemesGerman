@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <AM_RodeoOutcome.description>Je nach Ritualqualität erhalten Teilnehmer zwischen {MINMOOD} und {MAXMOOD} Stimmung für {MOODDAYS} Tage.</AM_RodeoOutcome.description>
+    <!-- EN: room impressiveness -->
+    <AM_RodeoOutcome.comps.0.label>Raumeindruck</AM_RodeoOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <AM_RodeoOutcome.comps.1.label>Teilnehmerzahl</AM_RodeoOutcome.comps.1.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <AM_RodeoOutcome.comps.2.label>Sozialer Eindruck von {PAWN_labelShort}</AM_RodeoOutcome.comps.2.label>
+    <!-- EN: speaker's social impact -->
+    <AM_RodeoOutcome.comps.2.labelAbstract>Sozialer Eindruck des Redners</AM_RodeoOutcome.comps.2.labelAbstract>
+    <!-- EN: Disastrous -->
+    <AM_RodeoOutcome.outcomeChances.0.label>Katastrophal</AM_RodeoOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was disastrous. The event was chaotic and poorly organized, leaving everyone embarrassed and disappointed. -->
+    <AM_RodeoOutcome.outcomeChances.0.description>Das Ritual '{0}' war katastrophal. Die Veranstaltung war chaotisch und schlecht organisiert. Allen war es peinlich, und alle waren enttäuscht.</AM_RodeoOutcome.outcomeChances.0.description>
+    <!-- EN: Underwhelming -->
+    <AM_RodeoOutcome.outcomeChances.1.label>Enttäuschend</AM_RodeoOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was underwhelming. The energy was low, and the performance lacked the excitement we were hoping for. -->
+    <AM_RodeoOutcome.outcomeChances.1.description>Das Ritual '{0}' war enttäuschend. Es kam kein Schwung auf, und der Vorstellung fehlte die Spannung, auf die wir gehofft hatten.</AM_RodeoOutcome.outcomeChances.1.description>
+    <!-- EN: Thrilling -->
+    <AM_RodeoOutcome.outcomeChances.2.label>Mitreißend</AM_RodeoOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was thrilling. The performances were energetic, and the crowd was roaring with excitement. A great time was had by all. -->
+    <AM_RodeoOutcome.outcomeChances.2.description>Das Ritual '{0}' war mitreißend. Die Darbietungen waren voller Energie, und die Menge tobte vor Begeisterung. Alle hatten viel Spaß.</AM_RodeoOutcome.outcomeChances.2.description>
+    <!-- EN: Legendary -->
+    <AM_RodeoOutcome.outcomeChances.3.label>Legendär</AM_RodeoOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was legendary! Every moment was electrifying, and the show will be remembered as one of the greatest events in our colony's history. -->
+    <AM_RodeoOutcome.outcomeChances.3.description>Das Ritual '{0}' war legendär! Jeder Augenblick war elektrisierend, und die Vorstellung wird als eines der größten Ereignisse in die Geschichte unserer Kolonie eingehen.</AM_RodeoOutcome.outcomeChances.3.description>
+</LanguageData>

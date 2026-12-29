@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: grog dispenser -->
+    <AM_GrogDispenser.label>Grogspender</AM_GrogDispenser.label>
+    <!-- EN: A dispenser of grog, an alcoholic liquor usually made with rum cut with water and often served hot with lemon juice and sugar, as well as other additives. May contain one or more of the following: kerosene, propylene glycol, artificial sweeteners, sulphuric acid, acetone, red dye no. 2, scumm, axle grease, battery acid, pepperoni. This barrel ferments organic feedstocks placed in adjacent hoppers. It consumes less ingredients and time than any other meal production method - but nobody likes actually drinking grog. Accepts raw food, but not rough plant matter like hay. -->
+    <AM_GrogDispenser.description>Ein Spender für Grog, ein alkoholisches Getränk, das meist aus mit Wasser verdünntem Rum besteht und oft heiß mit Zitronensaft, Zucker und anderen Zutaten serviert wird. Kann eine oder mehrere der folgenden Zutaten enthalten: Kerosin, Propylenglykol, künstliche Süßstoffe, Schwefelsäure, Aceton, roter Farbstoff Nr. 2, Scumm, Schmierfett, Batteriesäure, Peperoni. Dieses Fass vergärt organische Rohstoffe aus angrenzenden Trichtern. Es verbraucht weniger Zutaten und Zeit als jede andere Art der Mahlzeitenzubereitung – aber niemand trinkt gern Grog. Nimmt rohe Nahrungsmittel an, aber keine groben Pflanzen wie Heu.</AM_GrogDispenser.description>
+</LanguageData>

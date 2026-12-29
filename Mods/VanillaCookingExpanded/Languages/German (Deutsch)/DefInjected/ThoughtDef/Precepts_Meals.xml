@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: ate delightful meal -->
+    <AM_Meals_QualityDesired_AteLavishMeal.stages.0.label>köstliche Mahlzeit gegessen</AM_Meals_QualityDesired_AteLavishMeal.stages.0.label>
+    <!-- EN: That meal was a masterpiece—a symphony of flavors and textures. For a moment, all felt right with the world. -->
+    <AM_Meals_QualityDesired_AteLavishMeal.stages.0.description>Diese Mahlzeit war ein Meisterwerk, eine Symphonie aus Aromen und Texturen. Für einen Moment war die Welt in Ordnung.</AM_Meals_QualityDesired_AteLavishMeal.stages.0.description>
+
+    <!-- EN: ate simple meal -->
+    <AM_Meals_QualityDesired_AteSimpleMeal.stages.0.label>einfache Mahlzeit gegessen</AM_Meals_QualityDesired_AteSimpleMeal.stages.0.label>
+    <!-- EN: Really? Was that the best we can do? What a bland, simple meal. -->
+    <AM_Meals_QualityDesired_AteSimpleMeal.stages.0.description>Im Ernst? Das ist das Beste, was wir zustande bringen? Was für eine fade, einfache Mahlzeit.</AM_Meals_QualityDesired_AteSimpleMeal.stages.0.description>
+
+    <!-- EN: ate raw food -->
+    <AM_Meals_QualityDesired_AteRawFood.stages.0.label>rohe Nahrung gegessen</AM_Meals_QualityDesired_AteRawFood.stages.0.label>
+    <!-- EN: I was forced to eat raw food. It’s an utter abomination—filthy, revolting, and beneath any sense of decency. We’re not beasts scavenging in the dirt! -->
+    <AM_Meals_QualityDesired_AteRawFood.stages.0.description>Ich musste rohe Nahrung essen. Das ist abscheulich – dreckig, widerlich und unter jeder Würde. Wir sind doch keine Tiere, die im Dreck wühlen!</AM_Meals_QualityDesired_AteRawFood.stages.0.description>
+</LanguageData>

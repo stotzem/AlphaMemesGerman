@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: fertility -->
+    <AM_Fertility.label>Fruchtbarkeit</AM_Fertility.label>
+    <!-- EN: Life begets life, and the cycle of creation is the eternal heartbeat of existence. From fertile soil to fertile wombs, the promise of tomorrow is seeded in the abundance of today. -->
+    <AM_Fertility.description>Leben bringt Leben hervor, und der Kreislauf der Schöpfung ist der ewige Herzschlag des Daseins. Vom fruchtbaren Boden bis zum fruchtbaren Schoß: Die Verheißung von morgen wird in der Fülle von heute gesät.</AM_Fertility.description>
+    <!-- EN:
+        <li>memeAdjective-&gt;fertile</li>
+        <li>memeAdjective-&gt;bountiful</li>
+        <li>memeAdjective-&gt;fruitful</li>
+        <li>memeConcept-&gt;growth</li>
+        <li>memeHyphenPrefix-&gt;life</li>
+        <li>memeLeaderNoun-&gt;progenitor</li>
+        <li>memeMoralist-&gt;nurturer</li>
+    -->
+    <AM_Fertility.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;fruchtbar</li>
+        <li>memeAdjective-&gt;ertragreich</li>
+        <li>memeAdjective-&gt;üppig</li>
+        <li>memeHyphenPrefix-&gt;vita</li>
+        <li>memeHyphenPrefix-&gt;fertil</li>
+        <li>memeComPrefix-&gt;Lebens</li>
+        <li>memeComPrefix-&gt;Geburts</li>
+        <li>memeConcept-&gt;Wachstum</li>
+        <li>memeConceptGender-&gt;|N|Wachstum</li>
+        <li>memeConceptGenGender-&gt;|N|Wachstums</li>
+        <li>memeLeaderNoun-&gt;Stammvater</li>
+        <li>memeLeaderNounGender-&gt;|M|Stammvater</li>
+        <li>memeLeaderNounComSuffix-&gt;stammvater</li>
+        <li>memeMoralist-&gt;Nährer</li>
+        <li>memeMoralistGender-&gt;|M|Nährer</li>
+        <li>memeMoralistComSuffix-&gt;nährer</li>
+    </AM_Fertility.generalRules.rulesStrings>
+    <!-- EN:
+        <li>creation(tag=meme_Fertility)        -&gt;[deity0_name] declared: "Be fruitful and multiply, for the strength of the faithful lies in their numbers."</li>
+        <li>episode(uses=1,tag=meme_Fertility)  -&gt;Following [deity0_name]'s teachings, we celebrated each birth as a divine blessing, growing stronger with every child born.</li>
+        <li>intro(tag=meme_Fertility)           -&gt;On the [place_summary] [place_name], the [memberNamePlural] established a tradition of large families, believing each child to be a gift from the divine.</li>
+        <li>conflict(tag=meme_Fertility)        -&gt;A rival [foeLeader], envious of our growing population, sought to divide families and undermine our unity.</li>
+        <li>founderJoin(tag=meme_Fertility)     -&gt;[founderName], a wise midwife, united the community and ensured every family thrived, even in times of hardship.</li>
+        <li>victory(tag=meme_Fertility)         -&gt;[foeLeader] was overthrown, and [foeLeader_possessive] attempt to disrupt our families only strengthened our resolve.</li>
+        <li>setup(tag=meme_Fertility)           -&gt;[founderName], a visionary leader, argued that a strong community is built on large families and the nurturing of many children.</li>
+        <li>story(uses=1,tag=meme_Fertility)    -&gt;[founderName] created policies and customs that celebrated fertility and ensured that every child could thrive.</li>
+        <li>lessonIntro(tag=meme_Fertility)         -&gt;A mother of twelve once told me that the measure of a person’s legacy is not in riches or fame, but in the children they leave behind. She taught me that</li>
+        <li>lesson(tag=meme_Fertility)              -&gt;raising strong, united families is the foundation of any enduring community.</li>
+        <li>lessonReinforcement(tag=meme_Fertility) -&gt;Children are the lifeblood of our future; each new life brings hope and strength.</li>
+        <li>archistBasis(tag=meme_Fertility)    -&gt;The archotechs value exponential growth, and large families mirror the boundless potential of their creations.</li>
+        <li>archistFact(tag=meme_Fertility)     -&gt;In their algorithms, a thriving population is key to achieving transcendent stability</li>
+        <li>archistProphecy(tag=meme_Fertility) -&gt;[inTheEnd], only the most populous and fertile communities will earn the archotechs' favor.</li>
+        <li>animistBasis(tag=meme_Fertility)    -&gt;The spirits smile upon those who bring new life into the world, for they see children as the essence of vitality.</li>
+        <li>animistFact(tag=meme_Fertility)     -&gt;Our ancestors guide us to cherish every child, as they are the bridge between the living and the spirit world.</li>
+        <li>animistProphecy(tag=meme_Fertility) -&gt;[itIsSaid] the most fertile families will be blessed with wisdom from the spirits themselves.</li>
+        <li>serketistProphecy(tag=meme_Fertility)-&gt;[itIsSaid] a colony that embraces fertility will thrive as an unstoppable collective, like the most prolific ant colony.</li>
+        <li>chthonianProphecy(tag=meme_Fertility)-&gt;The eldritch entities watch our numbers grow with fascination, for they understand that strength lies in multitudes.</li>
+        <li>esotericismProphecy(tag=meme_Fertility)-&gt;Only through generations of growth can the secrets of the cosmos be unraveled and preserved.</li>
+        <li>eschatologismFact(tag=meme_Fertility)-&gt;We must grow our numbers, for only through countless generations can we see the end of days fulfilled.</li>
+        <li>introMemo(tag=meme_Fertility)-&gt;We are excited to introduce our new "Family Growth Incentive Program," designed to encourage employees to contribute to our population goals.</li>
+        <li>alienistProphecy(tag=meme_Fertility)-&gt;The alien species we encounter remind us of the beauty of diversity and the importance of expanding our own families.</li>
+    -->
+    <AM_Fertility.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_Fertility)-&gt;[deity0_name] verkündete: "Seid fruchtbar und mehret euch, denn die Stärke der Gläubigen liegt in ihrer Zahl."</li>
+        <li>episode(uses=1,tag=meme_Fertility)-&gt;Den Lehren [deity0_name_s] folgend feierten wir jede Geburt als göttlichen Segen und wurden mit jedem Kind stärker.</li>
+        <li>intro(tag=meme_Fertility)-&gt;Auf [place_summary_dat_def] [place_name] begründeten die [members_nom] eine Tradition großer Familien, denn sie sahen in jedem Kind ein göttliches Geschenk.</li>
+        <li>conflict(tag=meme_Fertility)-&gt;[ein_Anfuehrer_rivalisierend] neidete uns unsere wachsende Bevölkerung und versuchte, Familien zu entzweien und unsere Einheit zu untergraben.</li>
+        <li>founderJoin(tag=meme_Fertility)-&gt;[founderName], weise und erfahren in der Geburtshilfe, einte die Gemeinschaft und sorgte dafür, dass jede Familie selbst in schweren Zeiten gedieh.</li>
+        <li>victory(tag=meme_Fertility)-&gt;[der_Anfuehrer] wurde gestürzt, und der Versuch, unsere Familien zu zerrütten, stärkte nur unsere Entschlossenheit.</li>
+        <li>setup(tag=meme_Fertility)-&gt;[founderName] dachte weit voraus und vertrat die Ansicht, dass eine starke Gemeinschaft auf großen Familien und der Fürsorge für viele Kinder beruht.</li>
+        <li>story(uses=1,tag=meme_Fertility)-&gt;[founderName] schuf Regeln und Bräuche, die die Fruchtbarkeit feierten und jedem Kind ein gutes Leben ermöglichten.</li>
+        <li>lessonIntro(tag=meme_Fertility)-&gt;Eine Mutter von zwölf Kindern sagte mir einst, das Vermächtnis eines Menschen messe sich nicht an Reichtum oder Ruhm, sondern an den Kindern, die er hinterlässt. Sie lehrte mich, dass</li>
+        <li>lesson(tag=meme_Fertility)-&gt;starke, vereinte Familien das Fundament jeder dauerhaften Gemeinschaft sind</li>
+        <li>lessonReinforcement(tag=meme_Fertility)-&gt;Kinder sind das Lebensblut unserer Zukunft; jedes neue Leben bringt Hoffnung und Kraft.</li>
+        <li>archistBasis(tag=meme_Fertility)-&gt;Die Archotechs schätzen exponentielles Wachstum, und große Familien spiegeln das grenzenlose Potenzial ihrer Schöpfungen wider.</li>
+        <li>archistFact(tag=meme_Fertility)-&gt;In ihren Algorithmen ist eine blühende Bevölkerung der Schlüssel zu transzendenter Stabilität.</li>
+        <li>archistProphecy(tag=meme_Fertility)-&gt;[inTheEnd] werden nur die bevölkerungsreichsten und fruchtbarsten Gemeinschaften die Gunst der Archotechs erlangen.</li>
+        <li>animistBasis(tag=meme_Fertility)-&gt;Die Geister lächeln auf jene herab, die neues Leben in die Welt bringen, denn sie sehen in Kindern die Essenz der Lebenskraft.</li>
+        <li>animistFact(tag=meme_Fertility)-&gt;Unsere Ahnen leiten uns an, jedes Kind zu schätzen, denn Kinder sind die Brücke zwischen den Lebenden und der Geisterwelt.</li>
+        <li>animistProphecy(tag=meme_Fertility)-&gt;[itIsSaid], dass die fruchtbarsten Familien von den Geistern selbst mit Weisheit gesegnet werden.</li>
+        <li>serketistProphecy(tag=meme_Fertility)-&gt;[itIsSaid], dass eine Kolonie, die auf Fruchtbarkeit setzt, als unaufhaltsames Kollektiv gedeihen wird, wie die fruchtbarste Ameisenkolonie.</li>
+        <li>chthonianProphecy(tag=meme_Fertility)-&gt;Die unheimlichen Wesen beobachten fasziniert, wie unsere Zahl wächst, denn sie wissen, dass Stärke in der Masse liegt.</li>
+        <li>esotericismProphecy(tag=meme_Fertility)-&gt;Nur über Generationen des Wachstums hinweg lassen sich die Geheimnisse des Kosmos lüften und bewahren.</li>
+        <li>eschatologismFact(tag=meme_Fertility)-&gt;Unsere Zahl muss wachsen, denn nur über unzählige Generationen hinweg können wir die Erfüllung der letzten Tage erleben.</li>
+        <li>introMemo(tag=meme_Fertility)-&gt;Wir freuen uns, unser neues "Anreizprogramm für Familienzuwachs" vorzustellen, das Mitarbeiter dazu ermutigen soll, zu unseren Bevölkerungszielen beizutragen.</li>
+        <li>alienistProphecy(tag=meme_Fertility)-&gt;Die fremdartigen Spezies, denen wir begegnen, erinnern uns an die Schönheit der Vielfalt und daran, wie wichtig es ist, unsere eigenen Familien zu vergrößern.</li>
+        <li>ein_Anfuehrer_rivalisierend(foeLeader_gender!=Female)-&gt;ein rivalisierender [place_foeLeader_mas_nom_indef]</li>
+        <li>ein_Anfuehrer_rivalisierend(foeLeader_gender==Female)-&gt;eine rivalisierende [place_foeLeader_fem_nom_indef]</li>
+        <li>ein_Anfuehrer_rivalisierend(priority=-1)-&gt;ein rivalisierender [foeLeader]</li>
+    </AM_Fertility.descriptionMaker.rules.rulesStrings>
+    <!-- EN: Fertility -->
+    <AM_Fertility.symbolPacks.0.ideoName>|F|Fruchtbarkeit</AM_Fertility.symbolPacks.0.ideoName>
+    <!-- EN: fertility -->
+    <AM_Fertility.symbolPacks.0.theme>der Fruchtbarkeit</AM_Fertility.symbolPacks.0.theme>
+    <!-- EN: fertile -->
+    <AM_Fertility.symbolPacks.0.adjective>fruchtbar</AM_Fertility.symbolPacks.0.adjective>
+    <!-- EN: fertile -->
+    <AM_Fertility.symbolPacks.0.member>Lebensspender</AM_Fertility.symbolPacks.0.member>
+    <!-- EN: Progenitor -->
+    <AM_Fertility.symbolPacks.1.ideoName>|F|Ahnenschaft</AM_Fertility.symbolPacks.1.ideoName>
+    <!-- EN: creation -->
+    <AM_Fertility.symbolPacks.1.theme>der Schöpfung</AM_Fertility.symbolPacks.1.theme>
+    <!-- EN: progenitor -->
+    <AM_Fertility.symbolPacks.1.adjective>urväterlich</AM_Fertility.symbolPacks.1.adjective>
+    <!-- EN: progenitor -->
+    <AM_Fertility.symbolPacks.1.member>Stammvater</AM_Fertility.symbolPacks.1.member>
+    <!-- EN: Gestation -->
+    <AM_Fertility.symbolPacks.2.ideoName>|F|Schwangerschaft</AM_Fertility.symbolPacks.2.ideoName>
+    <!-- EN: gestation -->
+    <AM_Fertility.symbolPacks.2.theme>der Schwangerschaft</AM_Fertility.symbolPacks.2.theme>
+    <!-- EN: gestational -->
+    <AM_Fertility.symbolPacks.2.adjective>austragend</AM_Fertility.symbolPacks.2.adjective>
+    <!-- EN: gestator -->
+    <AM_Fertility.symbolPacks.2.member>Lebensträger</AM_Fertility.symbolPacks.2.member>
+    <!-- EN: Reproduction -->
+    <AM_Fertility.symbolPacks.3.ideoName>|F|Fortpflanzung</AM_Fertility.symbolPacks.3.ideoName>
+    <!-- EN: reproduction -->
+    <AM_Fertility.symbolPacks.3.theme>der Fortpflanzung</AM_Fertility.symbolPacks.3.theme>
+    <!-- EN: reproductive -->
+    <AM_Fertility.symbolPacks.3.adjective>fortpflanzend</AM_Fertility.symbolPacks.3.adjective>
+    <!-- EN: reproducer -->
+    <AM_Fertility.symbolPacks.3.member>Fortpflanzer</AM_Fertility.symbolPacks.3.member>
+
+    <!-- EN: vampire hunting -->
+    <AM_VampireHunting.label>Vampirjagd</AM_VampireHunting.label>
+    <!-- EN: We refuse to tolerate the predations of the sanguophages. These parasitic creatures thrive on the suffering of others, spreading their cursed condition like a plague. Our mission is clear: track them, eliminate them, and ensure their kind finds no safe haven under the stars. -->
+    <AM_VampireHunting.description>Wir weigern uns, die Beutezüge der Sanguophagen zu dulden. Diese parasitären Kreaturen leben vom Leid anderer und verbreiten ihren verfluchten Zustand wie eine Seuche. Unser Auftrag ist klar: sie aufspüren, sie ausschalten und dafür sorgen, dass ihresgleichen unter den Sternen nirgends Zuflucht findet.</AM_VampireHunting.description>
+    <!-- EN:
+        <li>memeAdjective-&gt;righteous</li>
+        <li>memeAdjective-&gt;zealous</li>
+        <li>memeAdjective-&gt;purifying</li>
+        <li>memeAdjective-&gt;unyielding</li>
+        <li>memeAdjective-&gt;vindictive</li>
+        <li>memeHyphenPrefix-&gt;blood</li>
+        <li>memeHyphenPrefix-&gt;hunter</li>
+        <li>memeConcept-&gt;purge</li>
+        <li>memeConcept-&gt;redemption</li>
+        <li>memeConcept-&gt;cleansing</li>
+        <li>memeLeaderNoun-&gt;inquisitor</li>
+        <li>memeLeaderNoun-&gt;exorcist</li>
+        <li>memeLeaderNoun-&gt;slayer</li>
+        <li>memeLeaderNoun-&gt;purifier</li>
+        <li>memeLeaderNoun-&gt;warden</li>
+    -->
+    <AM_VampireHunting.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;rechtschaffen</li>
+        <li>memeAdjective-&gt;eifernd</li>
+        <li>memeAdjective-&gt;läuternd</li>
+        <li>memeAdjective-&gt;unnachgiebig</li>
+        <li>memeAdjective-&gt;rachsüchtig</li>
+        <li>memeHyphenPrefix-&gt;hämo</li>
+        <li>memeHyphenPrefix-&gt;anti</li>
+        <li>memeComPrefix-&gt;Blut</li>
+        <li>memeComPrefix-&gt;Jagd</li>
+        <li>memeConcept-&gt;Säuberung</li>
+        <li>memeConcept-&gt;Erlösung</li>
+        <li>memeConcept-&gt;Reinigung</li>
+        <li>memeConceptGender-&gt;|F|Säuberung</li>
+        <li>memeConceptGender-&gt;|F|Erlösung</li>
+        <li>memeConceptGender-&gt;|F|Reinigung</li>
+        <li>memeConceptGenGender-&gt;|F|Säuberung</li>
+        <li>memeConceptGenGender-&gt;|F|Erlösung</li>
+        <li>memeConceptGenGender-&gt;|F|Reinigung</li>
+        <li>memeLeaderNoun-&gt;Inquisitor</li>
+        <li>memeLeaderNoun-&gt;Exorzist</li>
+        <li>memeLeaderNoun-&gt;Schlächter</li>
+        <li>memeLeaderNoun-&gt;Läuterer</li>
+        <li>memeLeaderNoun-&gt;Wächter</li>
+        <li>memeLeaderNounGender-&gt;|M|Inquisitor</li>
+        <li>memeLeaderNounGender-&gt;|M|Exorzist</li>
+        <li>memeLeaderNounGender-&gt;|M|Schlächter</li>
+        <li>memeLeaderNounGender-&gt;|M|Läuterer</li>
+        <li>memeLeaderNounGender-&gt;|M|Wächter</li>
+        <li>memeLeaderNounComSuffix-&gt;inquisitor</li>
+        <li>memeLeaderNounComSuffix-&gt;exorzist</li>
+        <li>memeLeaderNounComSuffix-&gt;schlächter</li>
+        <li>memeLeaderNounComSuffix-&gt;läuterer</li>
+        <li>memeLeaderNounComSuffix-&gt;wächter</li>
+    </AM_VampireHunting.generalRules.rulesStrings>
+    <!-- EN:
+        <li>creation(tag=meme_SanguophageHunting)        -&gt;[deity0_name] gazed upon the cursed sanguophages and proclaimed: "These creatures are an affront to life itself. They must be purged to restore balance."</li>
+        <li>episode(uses=1,tag=meme_SanguophageHunting)  -&gt;[deity0_name] said to the [memberNamePlural]: "Hunt the sanguophages wherever they hide. Their bloodlust defiles the sanctity of creation."</li>
+        <li>intro(tag=meme_SanguophageHunting)           -&gt;[memberNamePlural] constructed a solemn [altarName] on the [place_summary] [place_name], where they swore an oath to cleanse the land of sanguophages.</li>
+        <li>conflict(tag=meme_SanguophageHunting)        -&gt;The sanguophages retaliated against [deity0_name]'s followers, but the [memberNamePlural] stood firm, vowing to end their reign of terror.</li>
+        <li>founderJoin(tag=meme_SanguophageHunting)     -&gt;[deity0_name] commanded [founderName] to rise against the sanguophages, calling them the bane of mortal existence.</li>
+        <li>victory(tag=meme_SanguophageHunting)         -&gt;[founderName] led a crusade against the sanguophages, vanquishing them and securing a lasting peace for the faithful.</li>
+        <li>setup(tag=meme_SanguophageHunting)           -&gt;Our founder [founderName] was a visionary who saw the danger of sanguophages in [founder_possessive] world. [founder_pronoun] gathered [founder_possessive] followers and set out to eradicate this parasitic menace.</li>
+        <li>story(uses=1,tag=meme_SanguophageHunting)    -&gt;[founderName]'s followers documented [founder_possessive] tactics and strategies, passing down the art of sanguophage hunting through the generations.</li>
+        <li>lessonIntro(tag=meme_SanguophageHunting)         -&gt;In all my years tracking sanguophages, one truth has become clear:</li>
+        <li>lesson(tag=meme_SanguophageHunting)              -&gt;these creatures cannot coexist with humanity and must be eradicated for the safety of all</li>
+        <li>lessonReinforcement(tag=meme_SanguophageHunting) -&gt;Only by standing together and taking action can we protect ourselves from the sanguophage threat.</li>
+        <li>archistBasis(tag=meme_SanguophageHunting)    -&gt;The archotechs have no tolerance for sanguophages. Their parasitic nature is an antithesis to perfection.</li>
+        <li>archistFact(tag=meme_SanguophageHunting)     -&gt;When the archotechs reveal their grand design, those who stood against sanguophages will be rewarded for their vigilance.</li>
+        <li>archistProphecy(tag=meme_SanguophageHunting) -&gt;[inTheEnd], the archotechs will eliminate all sanguophages and elevate the hunters who aided in their extermination.</li>
+        <li>animistFact(tag=meme_SanguophageHunting)     -&gt;The spirits abhor sanguophages, for their thirst for blood disrupts the natural order of life and death.</li>
+        <li>serketistProphecy(tag=meme_SanguophageHunting)-&gt;As predators prey upon the weak, so must we hunt the sanguophages to maintain the balance of the ecosystem.</li>
+        <li>chthonianProphecy(tag=meme_SanguophageHunting)-&gt;The sanguophages are a whisper of the cosmic madness that threatens to consume us all. By hunting them, we deny the abyss its agents.</li>
+        <li>esotericismProphecy(tag=meme_SanguophageHunting)-&gt;The sanguophages covet secrets that were never meant to be theirs. By ending their existence, we preserve the sacred knowledge of the unseen.</li>
+        <li>eschatologismFact(tag=meme_SanguophageHunting)-&gt;The sanguophages herald the end. To delay the apocalypse, we must extinguish their cursed bloodlines.</li>
+        <li>introMemo(tag=meme_SanguophageHunting)-&gt;It has come to my attention that some of you have been avoiding assignments to hunt sanguophages. Let me remind you: no one is exempt from safeguarding our colony. Remember: teamwork keeps the parasites at bay!</li>
+        <li>alienistProphecy(tag=meme_SanguophageHunting)-&gt;We will capture and study these creatures, learning from them and perhaps discover a way to better end the threat of sanguophages.</li>
+    -->
+    <AM_VampireHunting.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_SanguophageHunting)-&gt;[deity0_name] blickte auf die verfluchten Sanguophagen und verkündete: "Diese Kreaturen sind ein Affront gegen das Leben selbst. Sie müssen ausgelöscht werden, um das Gleichgewicht wiederherzustellen."</li>
+        <li>episode(uses=1,tag=meme_SanguophageHunting)-&gt;[deity0_name] sprach zu den [members_dat]: "Jagt die Sanguophagen, wo immer sie sich verstecken. Ihr Blutdurst schändet die Heiligkeit der Schöpfung."</li>
+        <li>intro(tag=meme_SanguophageHunting)-&gt;Auf [place_summary_dat_def] [place_name] errichteten die [members_nom] ein feierliches Heiligtum namens [altarName] und schworen dort einen Eid, das Land von Sanguophagen zu säubern.</li>
+        <li>conflict(tag=meme_SanguophageHunting)-&gt;Die Sanguophagen schlugen gegen die Anhänger [deity0_name_s] zurück, doch die [members_nom] blieben standhaft und gelobten, ihre Schreckensherrschaft zu beenden.</li>
+        <li>founderJoin(tag=meme_SanguophageHunting)-&gt;[deity0_name] befahl [founderName], sich gegen die Sanguophagen zu erheben, und nannte sie den Fluch des sterblichen Daseins.</li>
+        <li>victory(tag=meme_SanguophageHunting)-&gt;[founderName] führte einen Kreuzzug gegen die Sanguophagen, besiegte sie und sicherte den Gläubigen einen dauerhaften Frieden.</li>
+        <li>setup(tag=meme_SanguophageHunting)-&gt;[unser_Gruender] [founderName] erkannte weitblickend, welche Gefahr von den Sanguophagen ausging. [founder_pronoun] versammelte [founder_possessive]e Anhänger und machte sich daran, diese parasitäre Bedrohung auszurotten.</li>
+        <li>story(uses=1,tag=meme_SanguophageHunting)-&gt;Die Anhänger von [founderName] hielten [founder_possessive]e Taktiken und Strategien fest und gaben die Kunst der Sanguophagenjagd über Generationen weiter.</li>
+        <li>lessonIntro(tag=meme_SanguophageHunting)-&gt;In all den Jahren, in denen ich Sanguophagen verfolgte, ist mir eine Wahrheit klar geworden: dass</li>
+        <li>lesson(tag=meme_SanguophageHunting)-&gt;diese Kreaturen nicht mit der Menschheit zusammenleben können und zur Sicherheit aller ausgerottet werden müssen</li>
+        <li>lessonReinforcement(tag=meme_SanguophageHunting)-&gt;Nur wenn wir zusammenstehen und handeln, können wir uns vor der Bedrohung durch die Sanguophagen schützen.</li>
+        <li>archistBasis(tag=meme_SanguophageHunting)-&gt;Die Archotechs dulden keine Sanguophagen. Deren parasitäres Wesen ist das Gegenteil von Vollkommenheit.</li>
+        <li>archistFact(tag=meme_SanguophageHunting)-&gt;Wenn die Archotechs ihren großen Plan offenbaren, werden jene für ihre Wachsamkeit belohnt, die sich den Sanguophagen entgegenstellten.</li>
+        <li>archistProphecy(tag=meme_SanguophageHunting)-&gt;[inTheEnd] werden die Archotechs alle Sanguophagen auslöschen und die Jäger erheben, die bei ihrer Ausrottung halfen.</li>
+        <li>animistFact(tag=meme_SanguophageHunting)-&gt;Die Geister verabscheuen Sanguophagen, denn deren Blutdurst stört die natürliche Ordnung von Leben und Tod.</li>
+        <li>serketistProphecy(tag=meme_SanguophageHunting)-&gt;So wie Raubtiere die Schwachen jagen, müssen wir die Sanguophagen jagen, um das Gleichgewicht des Ökosystems zu wahren.</li>
+        <li>chthonianProphecy(tag=meme_SanguophageHunting)-&gt;Die Sanguophagen sind ein Flüstern des kosmischen Wahnsinns, der uns alle zu verschlingen droht. Indem wir sie jagen, verwehren wir dem Abgrund seine Diener.</li>
+        <li>esotericismProphecy(tag=meme_SanguophageHunting)-&gt;Die Sanguophagen begehren Geheimnisse, die nie für sie bestimmt waren. Indem wir ihrem Dasein ein Ende setzen, bewahren wir das heilige Wissen des Unsichtbaren.</li>
+        <li>eschatologismFact(tag=meme_SanguophageHunting)-&gt;Die Sanguophagen kündigen das Ende an. Um die Apokalypse hinauszuzögern, müssen wir ihre verfluchten Blutlinien auslöschen.</li>
+        <li>introMemo(tag=meme_SanguophageHunting)-&gt;Mir ist zu Ohren gekommen, dass sich einige von euch vor der Jagd auf Sanguophagen drücken. Ich möchte daran erinnern: Niemand ist vom Schutz unserer Kolonie befreit. Denkt daran: Teamarbeit hält die Parasiten fern!</li>
+        <li>alienistProphecy(tag=meme_SanguophageHunting)-&gt;Wir werden diese Kreaturen fangen und erforschen, von ihnen lernen und vielleicht einen besseren Weg finden, die Bedrohung durch die Sanguophagen zu beenden.</li>
+        <li>unser_Gruender(founder_gender!=Female)-&gt;unser Gründer</li>
+        <li>unser_Gruender(founder_gender==Female)-&gt;unsere Gründerin</li>
+    </AM_VampireHunting.descriptionMaker.rules.rulesStrings>
+    <!-- EN: Sanguophage Hunters -->
+    <AM_VampireHunting.symbolPacks.0.ideoName>|F|Sanguophagenjagd</AM_VampireHunting.symbolPacks.0.ideoName>
+    <!-- EN: hunt -->
+    <AM_VampireHunting.symbolPacks.0.theme>der Jagd</AM_VampireHunting.symbolPacks.0.theme>
+    <!-- EN: hunter -->
+    <AM_VampireHunting.symbolPacks.0.adjective>jagend</AM_VampireHunting.symbolPacks.0.adjective>
+    <!-- EN: hunter -->
+    <AM_VampireHunting.symbolPacks.0.member>Jäger</AM_VampireHunting.symbolPacks.0.member>
+    <!-- EN: The Blood Purge -->
+    <AM_VampireHunting.symbolPacks.1.ideoName>|F|Blutsäuberung</AM_VampireHunting.symbolPacks.1.ideoName>
+    <!-- EN: purification -->
+    <AM_VampireHunting.symbolPacks.1.theme>der Läuterung</AM_VampireHunting.symbolPacks.1.theme>
+    <!-- EN: purifying -->
+    <AM_VampireHunting.symbolPacks.1.adjective>läuternd</AM_VampireHunting.symbolPacks.1.adjective>
+    <!-- EN: purifier -->
+    <AM_VampireHunting.symbolPacks.1.member>Läuterer</AM_VampireHunting.symbolPacks.1.member>
+    <!-- EN: Vampire Bane -->
+    <AM_VampireHunting.symbolPacks.2.ideoName>|M|Vampirfluch</AM_VampireHunting.symbolPacks.2.ideoName>
+    <!-- EN: bane -->
+    <AM_VampireHunting.symbolPacks.2.theme>des Fluchs</AM_VampireHunting.symbolPacks.2.theme>
+    <!-- EN: baneful -->
+    <AM_VampireHunting.symbolPacks.2.adjective>verderbenbringend</AM_VampireHunting.symbolPacks.2.adjective>
+    <!-- EN: banisher -->
+    <AM_VampireHunting.symbolPacks.2.member>Verbanner</AM_VampireHunting.symbolPacks.2.member>
+</LanguageData>

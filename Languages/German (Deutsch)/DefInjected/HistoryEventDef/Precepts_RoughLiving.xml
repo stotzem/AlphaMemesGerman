@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: slept in wooden bed -->
+    <AM_SleptInWoodenBed.label>in Holzbett geschlafen</AM_SleptInWoodenBed.label>
+
+    <!-- EN: ate in wooden table -->
+    <AM_AteInWoodenTable.label>an Holztisch gegessen</AM_AteInWoodenTable.label>
+
+    <!-- EN: ate without a table -->
+    <AM_AteWithoutATable.label>ohne Tisch gegessen</AM_AteWithoutATable.label>
+</LanguageData>

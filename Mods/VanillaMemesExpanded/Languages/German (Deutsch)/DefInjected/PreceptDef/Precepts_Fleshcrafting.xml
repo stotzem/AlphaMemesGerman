@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: fleshcrafting funeral -->
+    <AM_FleshCraftingFuneral.label>Fleischformungsbeerdigung</AM_FleshCraftingFuneral.label>
+    <!-- EN: A gathering to butcher our colleague's corpse for spare parts -->
+    <AM_FleshCraftingFuneral.description>Eine Zusammenkunft, bei der wir die Leiche unseres Kollegen für Ersatzteile ausschlachten</AM_FleshCraftingFuneral.description>
+    <!-- EN: {PAWN_nameDef} should be butchered so {PAWN_possessive} parts can be repurposed. -->
+    <AM_FleshCraftingFuneral.extraTextPawnDeathLetter>{PAWN_nameDef} sollte ausgeschlachtet werden, damit die Körperteile weiterverwendet werden können.</AM_FleshCraftingFuneral.extraTextPawnDeathLetter>
+</LanguageData>

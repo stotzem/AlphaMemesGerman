@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: jewish stone tiles -->
+    <AM_Floor_JewishTiles.label>jüdische Steinfliesen</AM_Floor_JewishTiles.label>
+
+    <!-- EN: jewish fine stone tiles -->
+    <AM_Floor_JewishFineTiles.label>feine jüdische Steinfliesen</AM_Floor_JewishFineTiles.label>
+
+    <!-- EN: kemetic stone tiles -->
+    <AM_Floor_KemeticTiles.label>kemetische Steinfliesen</AM_Floor_KemeticTiles.label>
+
+    <!-- EN: kemetic fine stone tiles -->
+    <AM_Floor_KemeticFineTiles.label>feine kemetische Steinfliesen</AM_Floor_KemeticFineTiles.label>
+
+    <!-- EN: steampunk stone tiles -->
+    <AM_Floor_SteampunkTiles.label>Steampunk-Steinfliesen</AM_Floor_SteampunkTiles.label>
+
+    <!-- EN: neolithic dirt floors -->
+    <AM_Floor_NeolithicTiles.label>neolithische Erdböden</AM_Floor_NeolithicTiles.label>
+
+    <!-- EN: ocular stone -->
+    <AM_Floor_Ocular_Stone.label>okularer Steinboden</AM_Floor_Ocular_Stone.label>
+
+    <!-- EN: mesoamerican stone tiles -->
+    <AM_Floor_MesoamericanTiles.label>mesoamerikanische Steinfliesen</AM_Floor_MesoamericanTiles.label>
+
+    <!-- EN: mesoamerican fine stone tiles -->
+    <AM_Floor_MesoamericanFineTiles.label>feine mesoamerikanische Steinfliesen</AM_Floor_MesoamericanFineTiles.label>
+</LanguageData>

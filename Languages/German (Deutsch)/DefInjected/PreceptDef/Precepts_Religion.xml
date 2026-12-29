@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: despised -->
+    <AM_Religion_Despised.label>verachtet</AM_Religion_Despised.label>
+    <!-- EN: We call religion the one great curse, the one great intrinsic depravity, the one great instinct of revenge, for which no means are venomous enough, or secret, subterranean and small enough – we call it the one immortal blemish upon the human race.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists get a considerable opinion penalty on other colonists with religious beliefs. This covers all religious structures from this mod, VE Memes and Structures as well as vanilla Ideology, plus God Emperor meme in VE. -->
+    <AM_Religion_Despised.description>Wir nennen die Religion den einen großen Fluch, die eine große innerlichste Verdorbenheit, den einen großen Instinkt der Rache, dem kein Mittel giftig, heimlich, unterirdisch, klein genug ist – wir nennen sie den einen unsterblichen Schandfleck der Menschheit.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten haben eine deutlich schlechtere Meinung von anderen Kolonisten mit religiösem Glauben. Das umfasst alle religiösen Strukturen dieser Mod, von VE Memes and Structures und der Ideology-Erweiterung sowie die Glaubensgrundlage "Gottkaiser" aus VE.</AM_Religion_Despised.description>
+
+    <!-- EN: disliked -->
+    <AM_Religion_Disliked.label>unbeliebt</AM_Religion_Disliked.label>
+    <!-- EN: What millions believe is often just fairy tales for children. Glory lies in searching for the truth not in believing the irrational legends.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists get an opinion penalty on other colonists with religious beliefs. This covers all religious structures from this mod, VE Memes and Structures as well as vanilla Ideology, plus God Emperor meme in VE. -->
+    <AM_Religion_Disliked.description>Was Millionen glauben, sind oft nur Märchen für Kinder. Ruhm liegt darin, die Wahrheit zu suchen, nicht darin, an unvernünftige Legenden zu glauben.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten haben eine schlechtere Meinung von anderen Kolonisten mit religiösem Glauben. Das umfasst alle religiösen Strukturen dieser Mod, von VE Memes and Structures und der Ideology-Erweiterung sowie die Glaubensgrundlage "Gottkaiser" aus VE.</AM_Religion_Disliked.description>
+
+    <!-- EN: proselytism disliked -->
+    <AM_Religion_ProselytismDisliked.label>Missionieren unbeliebt</AM_Religion_ProselytismDisliked.label>
+    <!-- EN: Everyone is entitled to their own beliefs. Forcing such beliefs upon others, however, is not right.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists get an opinion penalty on other colonists with Proselytizer or Violent Conversion on their ideos. -->
+    <AM_Religion_ProselytismDisliked.description>Jeder hat ein Recht auf seinen eigenen Glauben. Ihn anderen aufzuzwingen, ist jedoch nicht richtig.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten haben eine schlechtere Meinung von anderen Kolonisten, deren Ideologie die Glaubensgrundlage "Bekehrer" oder "gewaltsame Bekehrung" enthält.</AM_Religion_ProselytismDisliked.description>
+
+    <!-- EN: loved -->
+    <AM_Religion_Loved.label>geliebt</AM_Religion_Loved.label>
+    <!-- EN: Religion is an amazing human concept that brings everyone together.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists get an opinion bonus on other colonists with religious beliefs. This covers all religious structures from this mod, VE Memes and Structures as well as vanilla Ideology, plus God Emperor meme in VE. -->
+    <AM_Religion_Loved.description>Religion ist eine fantastische Idee der Menschen, die alle zusammenbringt.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten haben eine bessere Meinung von anderen Kolonisten mit religiösem Glauben. Das umfasst alle religiösen Strukturen dieser Mod, von VE Memes and Structures und der Ideology-Erweiterung sowie die Glaubensgrundlage "Gottkaiser" aus VE.</AM_Religion_Loved.description>
+</LanguageData>

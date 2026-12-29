@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: no art nearby -->
+    <AM_Art_Desired.stages.0.label>keine Kunst in der Nähe</AM_Art_Desired.stages.0.label>
+    <!-- EN: This colony is barren of fine art. A disgrace. -->
+    <AM_Art_Desired.stages.0.description>In dieser Kolonie gibt es keine schönen Künste. Eine Schande.</AM_Art_Desired.stages.0.description>
+    <!-- EN: very little art around -->
+    <AM_Art_Desired.stages.1.label>sehr wenig Kunst in der Umgebung</AM_Art_Desired.stages.1.label>
+    <!-- EN: There are only a bunch of art pieces around: where the spirit does not work with the hand, there is no art. -->
+    <AM_Art_Desired.stages.1.description>Hier stehen nur eine Handvoll Kunstwerke herum: Wo der Geist nicht mit der Hand arbeitet, da gibt es keine Kunst.</AM_Art_Desired.stages.1.description>
+    <!-- EN: a few art pieces around -->
+    <AM_Art_Desired.stages.2.label>ein paar Kunstwerke in der Umgebung</AM_Art_Desired.stages.2.label>
+    <!-- EN: This colony is starting to look like a proper art gallery. Life beats down and crushes the soul and art reminds you that you have one. -->
+    <AM_Art_Desired.stages.2.description>Diese Kolonie sieht langsam wie eine richtige Kunstgalerie aus. Das Leben drückt die Seele nieder, und die Kunst erinnert dich daran, dass du eine hast.</AM_Art_Desired.stages.2.description>
+    <!-- EN: several art pieces around -->
+    <AM_Art_Desired.stages.3.label>mehrere Kunstwerke in der Umgebung</AM_Art_Desired.stages.3.label>
+    <!-- EN: The colony is adorned with several art pieces. Human life is full of chaos and suffering and the name of the remedy is ‘beauty’. -->
+    <AM_Art_Desired.stages.3.description>Mehrere Kunstwerke schmücken die Kolonie. Das menschliche Leben ist voller Chaos und Leid, und das Heilmittel heißt 'Schönheit'.</AM_Art_Desired.stages.3.description>
+    <!-- EN: lots of art pieces around -->
+    <AM_Art_Desired.stages.4.label>viele Kunstwerke in der Umgebung</AM_Art_Desired.stages.4.label>
+    <!-- EN: There are a lot of art pieces in this colony. This warms my soul. -->
+    <AM_Art_Desired.stages.4.description>In dieser Kolonie gibt es viele Kunstwerke. Das wärmt mir die Seele.</AM_Art_Desired.stages.4.description>
+    <!-- EN: surrounded by art -->
+    <AM_Art_Desired.stages.5.label>von Kunst umgeben</AM_Art_Desired.stages.5.label>
+    <!-- EN: Art washes away from the soul the dust of everyday life. -->
+    <AM_Art_Desired.stages.5.description>Die Kunst wäscht den Staub des Alltags von der Seele.</AM_Art_Desired.stages.5.description>
+</LanguageData>

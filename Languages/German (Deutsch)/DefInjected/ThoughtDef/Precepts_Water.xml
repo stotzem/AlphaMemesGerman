@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: in a watery biome -->
+    <AM_Water_Desired.stages.0.label>in einem wasserreichen Biom</AM_Water_Desired.stages.0.label>
+    <!-- EN: Being near water fills me with peace and purpose. Its presence is a gift we must honor. -->
+    <AM_Water_Desired.stages.0.description>Die Nähe des Wassers erfüllt mich mit Frieden und Sinn. Es ist ein Geschenk, das wir ehren müssen.</AM_Water_Desired.stages.0.description>
+    <!-- EN: in a non-watery biome -->
+    <AM_Water_Desired.stages.1.label>in einem wasserarmen Biom</AM_Water_Desired.stages.1.label>
+    <!-- EN: The absence of water weighs on my soul. This land feels barren and lifeless. -->
+    <AM_Water_Desired.stages.1.description>Der Mangel an Wasser lastet auf meiner Seele. Dieses Land wirkt öde und leblos.</AM_Water_Desired.stages.1.description>
+</LanguageData>

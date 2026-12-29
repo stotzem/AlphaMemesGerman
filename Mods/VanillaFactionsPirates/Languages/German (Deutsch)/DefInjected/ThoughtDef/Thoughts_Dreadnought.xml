@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: disgraceful entombing -->
+    <AM_TerribleDreadnought.stages.0.label>schändliche Einschließung</AM_TerribleDreadnought.stages.0.label>
+    <!-- EN: That entombing was a complete failure. I hope that doesn't happen to me when it's my time. -->
+    <AM_TerribleDreadnought.stages.0.description>Diese Einschließung war ein völliger Fehlschlag. Hoffentlich passiert mir das nicht, wenn meine Zeit gekommen ist.</AM_TerribleDreadnought.stages.0.description>
+
+    <!-- EN: lackluster entombing -->
+    <AM_LacklusterDreadnought.stages.0.label>mittelmäßige Einschließung</AM_LacklusterDreadnought.stages.0.label>
+    <!-- EN: That entombing was messy and dangerous. I hope they make it through. -->
+    <AM_LacklusterDreadnought.stages.0.description>Diese Einschließung war stümperhaft und gefährlich. Hoffentlich geht es gut aus.</AM_LacklusterDreadnought.stages.0.description>
+
+    <!-- EN: good entombing -->
+    <AM_GoodDreadnought.stages.0.label>gute Einschließung</AM_GoodDreadnought.stages.0.label>
+    <!-- EN: That entombing went well, I'm sure they'll be walking shortly. -->
+    <AM_GoodDreadnought.stages.0.description>Diese Einschließung lief gut, unser Freund läuft bestimmt bald wieder herum.</AM_GoodDreadnought.stages.0.description>
+
+    <!-- EN: amazing entombing -->
+    <AM_AmazingDreadnought.stages.0.label>fantastische Einschließung</AM_AmazingDreadnought.stages.0.label>
+    <!-- EN: That entombing was amazing. I hope when it's my turn I have no side effects like that. -->
+    <AM_AmazingDreadnought.stages.0.description>Diese Einschließung war fantastisch. Hoffentlich komme ich auch so ohne Nebenwirkungen davon, wenn ich an der Reihe bin.</AM_AmazingDreadnought.stages.0.description>
+</LanguageData>

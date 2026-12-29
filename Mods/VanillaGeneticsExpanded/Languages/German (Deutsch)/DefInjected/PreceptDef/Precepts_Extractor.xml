@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: extraction funeral -->
+    <GR_ExtractorFuneral.label>Extraktionsbeerdigung</GR_ExtractorFuneral.label>
+    <!-- EN: A gathering to witness the extraction of our friends' genomes so they can remain with us. -->
+    <GR_ExtractorFuneral.description>Eine Zusammenkunft, bei der wir miterleben, wie die Genome unserer Freunde extrahiert werden, damit sie bei uns bleiben können.</GR_ExtractorFuneral.description>
+    <!-- EN: {PAWN_nameDef} should be extracted and turned into a glorious creation so {PAWN_possessive} friends and family need not say farewell. -->
+    <GR_ExtractorFuneral.extraTextPawnDeathLetter>{PAWN_nameDef} sollte extrahiert und in eine glorreiche Schöpfung verwandelt werden, damit Freunde und Familie nicht Abschied nehmen müssen.</GR_ExtractorFuneral.extraTextPawnDeathLetter>
+</LanguageData>

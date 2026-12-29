@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: awful art -->
+    <AM_ArtQuality_Expected.stages.0.label>üble Kunst</AM_ArtQuality_Expected.stages.0.label>
+    <!-- EN: They say that art is not useless as long as it provokes any emotional response. The problem comes when that response is disgust... -->
+    <AM_ArtQuality_Expected.stages.0.description>Man sagt, Kunst sei nicht nutzlos, solange sie irgendein Gefühl auslöst. Schwierig wird es nur, wenn dieses Gefühl Ekel ist ...</AM_ArtQuality_Expected.stages.0.description>
+    <!-- EN: poor art -->
+    <AM_ArtQuality_Expected.stages.1.label>schlechte Kunst</AM_ArtQuality_Expected.stages.1.label>
+    <!-- EN: I'm not gonna lie... this art is VERY poorly done. -->
+    <AM_ArtQuality_Expected.stages.1.description>Ich will ehrlich sein ... diese Kunst ist SEHR schlecht gemacht.</AM_ArtQuality_Expected.stages.1.description>
+    <!-- EN: normal art -->
+    <AM_ArtQuality_Expected.stages.2.label>normale Kunst</AM_ArtQuality_Expected.stages.2.label>
+    <!-- EN: The colony has some significant art pieces. -->
+    <AM_ArtQuality_Expected.stages.2.description>Die Kolonie hat ein paar bedeutende Kunstwerke.</AM_ArtQuality_Expected.stages.2.description>
+    <!-- EN: good art -->
+    <AM_ArtQuality_Expected.stages.3.label>gute Kunst</AM_ArtQuality_Expected.stages.3.label>
+    <!-- EN: There are some art pieces in this colony that are very high quality, I'm impressed. -->
+    <AM_ArtQuality_Expected.stages.3.description>Einige Kunstwerke in dieser Kolonie sind von sehr hoher Qualität, ich bin beeindruckt.</AM_ArtQuality_Expected.stages.3.description>
+    <!-- EN: excellent art -->
+    <AM_ArtQuality_Expected.stages.4.label>exzellente Kunst</AM_ArtQuality_Expected.stages.4.label>
+    <!-- EN: Wow! Some of the art pieces in this colony are incredible examples of fine art! Amazing! -->
+    <AM_ArtQuality_Expected.stages.4.description>Wow! Einige Kunstwerke in dieser Kolonie sind unglaubliche Beispiele der schönen Künste! Fantastisch!</AM_ArtQuality_Expected.stages.4.description>
+    <!-- EN: masterwork art -->
+    <AM_ArtQuality_Expected.stages.5.label>meisterliche Kunst</AM_ArtQuality_Expected.stages.5.label>
+    <!-- EN: Some of these pieces of art are going to be considered a masterwork in the future, like the famed Mona Lisa or Michelangelo's David. -->
+    <AM_ArtQuality_Expected.stages.5.description>Einige dieser Kunstwerke werden in Zukunft als Meisterwerke gelten, wie die berühmte Mona Lisa oder Michelangelos David.</AM_ArtQuality_Expected.stages.5.description>
+    <!-- EN: legendary art -->
+    <AM_ArtQuality_Expected.stages.6.label>legendäre Kunst</AM_ArtQuality_Expected.stages.6.label>
+    <!-- EN: Our colony is renowned the world over for its incredible collection of fine art. No museum of old Earth could even compare. -->
+    <AM_ArtQuality_Expected.stages.6.description>Unsere Kolonie ist auf der ganzen Welt für ihre unglaubliche Kunstsammlung bekannt. Kein Museum der alten Erde könnte da mithalten.</AM_ArtQuality_Expected.stages.6.description>
+</LanguageData>

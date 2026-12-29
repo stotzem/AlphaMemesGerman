@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: blessed -->
+    <AM_Rain_Blessed.label>gesegnet</AM_Rain_Blessed.label>
+    <!-- EN: Rain is a gift from the heavens, a sign of life’s renewal and the divine’s favor. Each droplet is a blessing, nurturing the land and cleansing the spirit.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Nullifies "Soaking wet" thought. -->
+    <AM_Rain_Blessed.description>Regen ist ein Geschenk des Himmels, ein Zeichen für die Erneuerung des Lebens und die Gunst des Göttlichen. Jeder Tropfen ist ein Segen, der das Land nährt und den Geist reinigt.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Hebt den Gedanken "durchnässt" auf.</AM_Rain_Blessed.description>
+
+    <!-- EN: disliked -->
+    <AM_Rain_Disliked.label>unbeliebt</AM_Rain_Disliked.label>
+    <!-- EN: The rain is a burden upon our minds, heavy and relentless. It clutters our thoughts with discomfort, and we long for its end. How we wish the sun would return and lift this oppressive gloom. -->
+    <AM_Rain_Disliked.description>Der Regen lastet schwer und unerbittlich auf unseren Gemütern. Er erfüllt unsere Gedanken mit Unbehagen, und wir sehnen sein Ende herbei. Käme doch nur die Sonne zurück und vertriebe diese drückende Finsternis.</AM_Rain_Disliked.description>
+</LanguageData>

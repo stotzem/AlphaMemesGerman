@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: no pain -->
+    <AM_Pain_Required.stages.0.label>kein Schmerz</AM_Pain_Required.stages.0.label>
+    <!-- EN: There is no life without pain. We can't experience life to its fullest while being tainted by comfort. -->
+    <AM_Pain_Required.stages.0.description>Ohne Schmerz kein Leben. Solange uns Bequemlichkeit verdirbt, können wir das Leben nicht voll auskosten.</AM_Pain_Required.stages.0.description>
+    <!-- EN: minor pain -->
+    <AM_Pain_Required.stages.1.label>leichter Schmerz</AM_Pain_Required.stages.1.label>
+    <!-- EN: The pain grounds me. I appreciate it. -->
+    <AM_Pain_Required.stages.1.description>Der Schmerz erdet mich. Ich weiß ihn zu schätzen.</AM_Pain_Required.stages.1.description>
+    <!-- EN: serious pain -->
+    <AM_Pain_Required.stages.2.label>starker Schmerz</AM_Pain_Required.stages.2.label>
+    <!-- EN: The pain cleanses me. I like it. -->
+    <AM_Pain_Required.stages.2.description>Der Schmerz reinigt mich. Ich mag ihn.</AM_Pain_Required.stages.2.description>
+    <!-- EN: intense pain -->
+    <AM_Pain_Required.stages.3.label>heftiger Schmerz</AM_Pain_Required.stages.3.label>
+    <!-- EN: The pain purifies me. I need it! -->
+    <AM_Pain_Required.stages.3.description>Der Schmerz läutert mich. Ich brauche ihn!</AM_Pain_Required.stages.3.description>
+    <!-- EN: mind-shattering pain -->
+    <AM_Pain_Required.stages.4.label>unerträglicher Schmerz</AM_Pain_Required.stages.4.label>
+    <!-- EN: The pain makes me sublime! I wish to become it! -->
+    <AM_Pain_Required.stages.4.description>Der Schmerz macht mich erhaben! Ich will zu ihm werden!</AM_Pain_Required.stages.4.description>
+
+    <!-- EN: no pain -->
+    <AM_Pain_Required_Masochist.stages.0.label>kein Schmerz</AM_Pain_Required_Masochist.stages.0.label>
+    <!-- EN: Why does nothing hurt?! I feel hollow, numb, incomplete. I need pain. I need it so badly. -->
+    <AM_Pain_Required_Masochist.stages.0.description>Warum tut nichts weh?! Ich fühle mich hohl, taub, unvollständig. Ich brauche Schmerz. Ich brauche ihn so sehr.</AM_Pain_Required_Masochist.stages.0.description>
+</LanguageData>

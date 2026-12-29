@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: speaker -->
+    <AM_CoffeeRoastingBehavior.roles.0.label>Redner</AM_CoffeeRoastingBehavior.roles.0.label>
+    <!-- EN: Participants -->
+    <AM_CoffeeRoastingBehavior.spectatorsLabel>Teilnehmer</AM_CoffeeRoastingBehavior.spectatorsLabel>
+    <!-- EN: participate -->
+    <AM_CoffeeRoastingBehavior.spectatorGerund>teilnehmen</AM_CoffeeRoastingBehavior.spectatorGerund>
+</LanguageData>

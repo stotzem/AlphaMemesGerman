@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: sky burial spot -->
+    <AM_SkyBurialSpot.label>Himmelsbestattungsplatz</AM_SkyBurialSpot.label>
+    <!-- EN: A place to leave the last remains of a colonist for them to be consumed by nature -->
+    <AM_SkyBurialSpot.description>Ein Ort, an dem man die sterblichen Überreste eines Kolonisten zurücklässt, damit die Natur sie sich holt</AM_SkyBurialSpot.description>
+</LanguageData>

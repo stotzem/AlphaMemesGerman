@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: disgraceful burial -->
+    <AM_TerribleAnimaBurial.stages.0.label>schändliche Bestattung</AM_TerribleAnimaBurial.stages.0.label>
+    <!-- EN: That anima burial was devastating, I hope the tree spirit will forgive us some day. -->
+    <AM_TerribleAnimaBurial.stages.0.description>Diese Animabestattung war erschütternd. Ich hoffe, der Baumgeist wird uns eines Tages vergeben.</AM_TerribleAnimaBurial.stages.0.description>
+
+    <!-- EN: lackluster burial -->
+    <AM_LacklusterAnimaBurial.stages.0.label>mittelmäßige Bestattung</AM_LacklusterAnimaBurial.stages.0.label>
+    <!-- EN: That anima burial was quite disappointing. The tree spirit seemed displeased. -->
+    <AM_LacklusterAnimaBurial.stages.0.description>Diese Animabestattung war ziemlich enttäuschend. Der Baumgeist wirkte verärgert.</AM_LacklusterAnimaBurial.stages.0.description>
+
+    <!-- EN: good burial -->
+    <AM_GoodAnimaBurial.stages.0.label>gute Bestattung</AM_GoodAnimaBurial.stages.0.label>
+    <!-- EN: The burial went well, a good sendoff and I believe my friend is with the tree's spirit now. -->
+    <AM_GoodAnimaBurial.stages.0.description>Die Bestattung lief gut, ein schöner Abschied. Ich glaube, mein Freund ist jetzt beim Geist des Baumes.</AM_GoodAnimaBurial.stages.0.description>
+
+    <!-- EN: amazing burial -->
+    <AM_AmazingAnimaBurial.stages.0.label>fantastische Bestattung</AM_AmazingAnimaBurial.stages.0.label>
+    <!-- EN: The burial was amazing. I could feel the tree spirit embracing our friend. -->
+    <AM_AmazingAnimaBurial.stages.0.description>Die Bestattung war fantastisch. Ich konnte spüren, wie der Baumgeist unseren Freund umarmte.</AM_AmazingAnimaBurial.stages.0.description>
+
+    <!-- EN: incredible burial -->
+    <AM_IncredibleAnimaBurial.stages.0.label>unglaubliche Bestattung</AM_IncredibleAnimaBurial.stages.0.label>
+    <!-- EN: That burial was enlightening, the tree spirit graced us with some of its power. -->
+    <AM_IncredibleAnimaBurial.stages.0.description>Diese Bestattung war erleuchtend, der Baumgeist hat uns etwas von seiner Kraft geschenkt.</AM_IncredibleAnimaBurial.stages.0.description>
+
+    <!-- EN: anima scream -->
+    <AM_AnimaScreamLesser.stages.0.label>Animaschrei</AM_AnimaScreamLesser.stages.0.label>
+    <!-- EN: Such a pain in my head. We shouldn't have angered the tree. -->
+    <AM_AnimaScreamLesser.stages.0.description>Solche Schmerzen in meinem Kopf. Wir hätten den Baum nicht erzürnen sollen.</AM_AnimaScreamLesser.stages.0.description>
+</LanguageData>

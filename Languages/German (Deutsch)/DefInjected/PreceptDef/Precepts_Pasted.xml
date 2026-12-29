@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: nutrient paste funeral -->
+    <AM_PastedFuneral.label>Nährpastenbestattung</AM_PastedFuneral.label>
+    <!-- EN: A gathering to ensure nothing goes to waste -->
+    <AM_PastedFuneral.description>Eine Zusammenkunft, damit nichts verschwendet wird</AM_PastedFuneral.description>
+    <!-- EN: {PAWN_nameDef} should be turned into paste. It's what they'd want. -->
+    <AM_PastedFuneral.extraTextPawnDeathLetter>{PAWN_nameDef} sollte zu Paste verarbeitet werden. Das wäre ganz im Sinne des Verstorbenen.</AM_PastedFuneral.extraTextPawnDeathLetter>
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+    <packageId>keitetsu.AlphaMemes.german</packageId>
+    <name>Alpha Memes German / Deutsch (1.7)</name>
+    <author>keitetsu (stotzem)</author>
+    <modVersion>1.7.0</modVersion>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>Sarg.AlphaMemes</packageId>
+            <displayName>Alpha Memes</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>Sarg.AlphaMemes</li>
+    </loadAfter>
+    <description>German translation for Alpha Memes by Sarg Bjornson.
+
+Deutsche Übersetzung für Alpha Memes von Sarg Bjornson.</description>
+</ModMetaData>

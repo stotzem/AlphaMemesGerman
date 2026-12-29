@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: sowed plants outside -->
+    <AM_PlantSowing_Inside_SowedPlantOutside.stages.0.label>hat im Freien gesät</AM_PlantSowing_Inside_SowedPlantOutside.stages.0.label>
+    <!-- EN: I sowed a plant outside. We should grow our crops safely beneath the earth. -->
+    <AM_PlantSowing_Inside_SowedPlantOutside.stages.0.description>Ich habe eine Pflanze im Freien gesät. Wir sollten unsere Pflanzen sicher unter der Erde anbauen.</AM_PlantSowing_Inside_SowedPlantOutside.stages.0.description>
+</LanguageData>

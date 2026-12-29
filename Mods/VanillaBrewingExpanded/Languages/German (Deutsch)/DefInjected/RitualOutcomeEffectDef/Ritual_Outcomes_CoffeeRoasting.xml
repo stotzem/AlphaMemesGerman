@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: If the coffee roasting doesn't go terribly bad, the moralist will brew some coffee for the colony without needing harvested coffee beans. Better outcomes will produce more coffee. A spectacular coffee roasting might produce some specialty coffee if VE Brewing - Coffees and Teas is installed. -->
+    <AM_CoffeeRoastingOutcome.description>Wenn das Kaffeerösten nicht furchtbar danebengeht, brüht der Moralist Kaffee für die Kolonie auf, ohne dass geerntete Kaffeebohnen nötig sind. Bessere Ergebnisse bringen mehr Kaffee. Ein spektakuläres Kaffeerösten kann Kaffeespezialitäten hervorbringen, falls VE Brewing - Coffees and Teas installiert ist.</AM_CoffeeRoastingOutcome.description>
+    <!-- EN: room impressiveness -->
+    <AM_CoffeeRoastingOutcome.comps.0.label>Raumeindruck</AM_CoffeeRoastingOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <AM_CoffeeRoastingOutcome.comps.1.label>Teilnehmerzahl</AM_CoffeeRoastingOutcome.comps.1.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <AM_CoffeeRoastingOutcome.comps.2.label>Sozialer Eindruck von {PAWN_labelShort}</AM_CoffeeRoastingOutcome.comps.2.label>
+    <!-- EN: speaker's social impact -->
+    <AM_CoffeeRoastingOutcome.comps.2.labelAbstract>Sozialer Eindruck des Redners</AM_CoffeeRoastingOutcome.comps.2.labelAbstract>
+    <!-- EN: Burnt -->
+    <AM_CoffeeRoastingOutcome.outcomeChances.0.label>Verbrannt</AM_CoffeeRoastingOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was burnt. The beans were ruined, and the ceremony was an insult to the sacred art of coffee roasting. -->
+    <AM_CoffeeRoastingOutcome.outcomeChances.0.description>Das Ritual '{0}' ging in Rauch auf. Die Bohnen waren ruiniert, und die Zeremonie war eine Beleidigung für die heilige Kunst des Kaffeeröstens.</AM_CoffeeRoastingOutcome.outcomeChances.0.description>
+    <!-- EN: Underwhelming -->
+    <AM_CoffeeRoastingOutcome.outcomeChances.1.label>Enttäuschend</AM_CoffeeRoastingOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was underwhelming. The roasting lacked the care and skill it deserved, leaving the coffee dull and uninspired. -->
+    <AM_CoffeeRoastingOutcome.outcomeChances.1.description>Das Ritual '{0}' war enttäuschend. Der Röstung fehlten die Sorgfalt und das Können, die sie verdient hätte, und der Kaffee blieb fade und einfallslos.</AM_CoffeeRoastingOutcome.outcomeChances.1.description>
+    <!-- EN: Rich -->
+    <AM_CoffeeRoastingOutcome.outcomeChances.2.label>Aromatisch</AM_CoffeeRoastingOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was delightful. The beans were roasted beautifully, filling the air with a rich aroma and leaving us feeling renewed. -->
+    <AM_CoffeeRoastingOutcome.outcomeChances.2.description>Das Ritual '{0}' war wunderbar. Die Bohnen wurden herrlich geröstet, erfüllten die Luft mit vollem Aroma und ließen uns wie neugeboren zurück.</AM_CoffeeRoastingOutcome.outcomeChances.2.description>
+    <!-- EN: Masterful -->
+    <AM_CoffeeRoastingOutcome.outcomeChances.3.label>Meisterhaft</AM_CoffeeRoastingOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was masterful! The beans were roasted to perfection, creating an unforgettable communion with the sacred art of coffee. -->
+    <AM_CoffeeRoastingOutcome.outcomeChances.3.description>Das Ritual '{0}' war meisterhaft! Die Bohnen wurden perfekt geröstet, eine unvergessliche Kommunion mit der heiligen Kunst des Kaffees.</AM_CoffeeRoastingOutcome.outcomeChances.3.description>
+</LanguageData>

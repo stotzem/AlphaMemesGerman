@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: flat cap -->
+    <AM_SteampunkRevival_Tuque.overrideLabel>Schiebermütze</AM_SteampunkRevival_Tuque.overrideLabel>
+
+    <!-- EN: steampunk goggles -->
+    <AM_SteampunkRevival_Goggles.overrideLabel>Steampunk-Brille</AM_SteampunkRevival_Goggles.overrideLabel>
+
+    <!-- EN: aviator hat -->
+    <AM_SteampunkRevival_AviatorHat.overrideLabel>Fliegermütze</AM_SteampunkRevival_AviatorHat.overrideLabel>
+
+    <!-- EN: rapier -->
+    <AM_SteampunkRevival_Gladius.overrideLabel>Rapier</AM_SteampunkRevival_Gladius.overrideLabel>
+</LanguageData>

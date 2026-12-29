@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: disgraceful extraction -->
+    <GR_TerribleExtraction.stages.0.label>schändliche Extraktion</GR_TerribleExtraction.stages.0.label>
+    <!-- EN: That extraction was devastating, now I have to say goodbye. -->
+    <GR_TerribleExtraction.stages.0.description>Diese Extraktion war erschütternd, jetzt muss ich doch Abschied nehmen.</GR_TerribleExtraction.stages.0.description>
+
+    <!-- EN: lackluster extraction -->
+    <GR_LacklusterExtraction.stages.0.label>mittelmäßige Extraktion</GR_LacklusterExtraction.stages.0.label>
+    <!-- EN: That extraction was really uninspired and I fear they will be wasted on that creation. -->
+    <GR_LacklusterExtraction.stages.0.description>Diese Extraktion war wirklich einfallslos, und ich fürchte, für diese Schöpfung sind die Genome verschwendet.</GR_LacklusterExtraction.stages.0.description>
+
+    <!-- EN: good extraction -->
+    <GR_GoodExtraction.stages.0.label>gute Extraktion</GR_GoodExtraction.stages.0.label>
+    <!-- EN: That extraction went well, they'll be repurposed well. -->
+    <GR_GoodExtraction.stages.0.description>Diese Extraktion lief gut, die Genome werden sinnvoll weiterverwendet.</GR_GoodExtraction.stages.0.description>
+
+    <!-- EN: amazing extraction -->
+    <GR_AmazingExtraction.stages.0.label>fantastische Extraktion</GR_AmazingExtraction.stages.0.label>
+    <!-- EN: That extraction was amazing. I can't wait to see the final creation. -->
+    <GR_AmazingExtraction.stages.0.description>Diese Extraktion war fantastisch. Ich kann es kaum erwarten, die fertige Schöpfung zu sehen.</GR_AmazingExtraction.stages.0.description>
+</LanguageData>

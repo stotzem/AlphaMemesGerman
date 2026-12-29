@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: craving tea -->
+    <AM_TeaNeed.stages.0.label>giert nach Tee</AM_TeaNeed.stages.0.label>
+    <!-- EN: I need tea, badly... My head feels foggy, my nerves are frayed... I’d brew shoe leather if it smelled remotely like tea right now. -->
+    <AM_TeaNeed.stages.0.description>Ich brauche Tee, dringend ... Mein Kopf ist benebelt, meine Nerven liegen blank ... Ich würde Schuhleder aufbrühen, wenn es auch nur entfernt nach Tee röche.</AM_TeaNeed.stages.0.description>
+    <!-- EN: desiring tea -->
+    <AM_TeaNeed.stages.1.label>sehnt sich nach Tee</AM_TeaNeed.stages.1.label>
+    <!-- EN: It's been too long since I had a proper cup of tea. The day just doesn't feel right without it. -->
+    <AM_TeaNeed.stages.1.description>Es ist zu lange her, dass ich eine anständige Tasse Tee hatte. Ohne sie fühlt sich der Tag einfach nicht richtig an.</AM_TeaNeed.stages.1.description>
+    <!-- EN: wanting tea -->
+    <AM_TeaNeed.stages.2.label>möchte Tee</AM_TeaNeed.stages.2.label>
+    <!-- EN: A cup of tea would be nice. Just something warm to hold and sip for a moment of peace. -->
+    <AM_TeaNeed.stages.2.description>Eine Tasse Tee wäre schön. Einfach etwas Warmes zum Festhalten und Schlürfen, für einen Moment der Ruhe.</AM_TeaNeed.stages.2.description>
+    <!-- EN: content -->
+    <AM_TeaNeed.stages.3.label>zufrieden</AM_TeaNeed.stages.3.label>
+    <!-- EN: Ahh, I’ve had my tea. The world seems a little brighter now. -->
+    <AM_TeaNeed.stages.3.description>Ahh, ich hatte meinen Tee. Die Welt wirkt jetzt ein wenig heller.</AM_TeaNeed.stages.3.description>
+    <!-- EN: perfectly steeped -->
+    <AM_TeaNeed.stages.4.label>perfekt gezogen</AM_TeaNeed.stages.4.label>
+    <!-- EN: This was divine. Perfectly brewed tea, warming my soul and calming my mind. -->
+    <AM_TeaNeed.stages.4.description>Das war göttlich. Perfekt gebrühter Tee, der meine Seele wärmt und meinen Geist beruhigt.</AM_TeaNeed.stages.4.description>
+</LanguageData>

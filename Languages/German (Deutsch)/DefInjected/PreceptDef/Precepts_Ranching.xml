@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: cattle centered -->
+    <AM_Ranching_CattleCentered.label>viehzentriert</AM_Ranching_CattleCentered.label>
+    <!-- EN: The heart of a ranch beats in time with the herd. Cattle are more than livestock; they are the lifeblood of the community.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - "Cattle" is defined as any animal that is milkable, plus muffalo and bison. Yes, this includes modded animals. Yes, you can have a Frostbound Behemoth ranch. -->
+    <AM_Ranching_CattleCentered.description>Das Herz einer Ranch schlägt im Takt der Herde. Das Vieh ist mehr als bloßer Nutztierbestand, es ist das Lebensblut der Gemeinschaft.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Als "Vieh" gelten alle Tiere, die Milch geben, sowie Muffalos und Bisons. Ja, auch Tiere aus Mods. Ja, du kannst eine Ranch mit Frostbehemoths (Frostbound Behemoth) haben.</AM_Ranching_CattleCentered.description>
+    <!-- EN: No cattle -->
+    <AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.0>Kein Vieh</AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Scarce cattle {STAGE1} -->
+    <AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.1>Kaum Vieh {STAGE1}</AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Few cattle {STAGE2} -->
+    <AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.2>Wenig Vieh {STAGE2}</AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Some cattle {STAGE4} -->
+    <AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.3>Etwas Vieh {STAGE4}</AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: Lots of cattle {STAGE5} -->
+    <AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.4>Viel Vieh {STAGE5}</AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.4>
+    <!-- EN: Tons of cattle -->
+    <AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.5>Massenhaft Vieh</AM_Ranching_CattleCentered.comps.0.thoughtStageDescriptions.5>
+    <!-- EN: No enclosed pen markers around -->
+    <AM_Ranching_CattleCentered.comps.1.thoughtStageDescriptions.0>Keine umzäunten Gehegemarkierungen in der Umgebung</AM_Ranching_CattleCentered.comps.1.thoughtStageDescriptions.0>
+    <!-- EN: Enclosed pen marker around -->
+    <AM_Ranching_CattleCentered.comps.1.thoughtStageDescriptions.1>Umzäunte Gehegemarkierung in der Umgebung</AM_Ranching_CattleCentered.comps.1.thoughtStageDescriptions.1>
+    <!-- EN: Enclosed pen markers around (2 or more) -->
+    <AM_Ranching_CattleCentered.comps.1.thoughtStageDescriptions.2>Umzäunte Gehegemarkierungen in der Umgebung (2 oder mehr)</AM_Ranching_CattleCentered.comps.1.thoughtStageDescriptions.2>
+</LanguageData>

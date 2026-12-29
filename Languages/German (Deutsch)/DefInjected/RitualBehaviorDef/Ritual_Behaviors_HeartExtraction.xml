@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: cutter -->
+    <AM_HeartExtractionBehavior.roles.0.label>Opferpriester</AM_HeartExtractionBehavior.roles.0.label>
+    <!-- EN: sacrifice -->
+    <AM_HeartExtractionBehavior.roles.1.label>Opfer</AM_HeartExtractionBehavior.roles.1.label>
+    <!-- EN: a prisoner -->
+    <AM_HeartExtractionBehavior.roles.1.missingDesc>ein Gefangener</AM_HeartExtractionBehavior.roles.1.missingDesc>
+    <!-- EN: Participants -->
+    <AM_HeartExtractionBehavior.spectatorsLabel>Teilnehmer</AM_HeartExtractionBehavior.spectatorsLabel>
+    <!-- EN: participate -->
+    <AM_HeartExtractionBehavior.spectatorGerund>teilnehmen</AM_HeartExtractionBehavior.spectatorGerund>
+    <!-- EN: Prisoner is not reachable. -->
+    <AM_HeartExtractionBehavior.stages.0.failTriggers.0.desc>Der Gefangene ist nicht erreichbar.</AM_HeartExtractionBehavior.stages.0.failTriggers.0.desc>
+    <!-- EN: escort asleep -->
+    <AM_HeartExtractionBehavior.stages.0.failTriggers.1.desc>der Begleiter schläft</AM_HeartExtractionBehavior.stages.0.failTriggers.1.desc>
+    <!-- EN: sacrifice no longer dead -->
+    <AM_HeartExtractionBehavior.stages.3.failTriggers.0.desc>das Opfer ist nicht mehr tot</AM_HeartExtractionBehavior.stages.3.failTriggers.0.desc>
+</LanguageData>

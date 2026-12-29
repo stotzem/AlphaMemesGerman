@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: abhorrent (strict) -->
+    <AM_Violence_Abhorrent_Strict.label>verhasst (streng)</AM_Violence_Abhorrent_Strict.label>
+    <!-- EN: Strive for peace within yourself. Refuse to retaliate in the face of provocation and violence. Persevere in nonviolence of tongue and heart.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - All persons joining this ideoligion will take a solemn nonviolence vow.\n - The only mental break allowed is psychotic wander.\n - Colonists will receive negative mood if ANY human casualties take place on the colony. -->
+    <AM_Violence_Abhorrent_Strict.description>Strebe nach innerem Frieden. Weigere dich, auf Provokation und Gewalt mit Vergeltung zu antworten. Bleibe gewaltlos in Wort und Herz.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Alle Personen, die sich dieser Ideologie anschließen, legen ein feierliches Gelübde der Gewaltlosigkeit ab.\n - Der einzig mögliche Nervenzusammenbruch ist psychotisches Umherirren.\n - Kolonisten erhalten einen Stimmungsabzug, wenn es in der Kolonie IRGENDWELCHE menschlichen Todesopfer gibt.</AM_Violence_Abhorrent_Strict.description>
+</LanguageData>

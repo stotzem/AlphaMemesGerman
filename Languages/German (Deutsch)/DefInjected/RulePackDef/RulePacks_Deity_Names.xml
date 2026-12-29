@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN:
+        <li>r_deityName(p=3)-&gt;Yahweh</li>
+        <li>r_deityName-&gt;Elohim</li>
+        <li>r_deityName-&gt;YHWH</li>
+        <li>r_deityName-&gt;El</li>
+        <li>r_deityName-&gt;Eloah</li>
+        <li>r_deityName-&gt;Shaddai</li>
+        <li>r_deityName-&gt;Ehyeh</li>
+        <li>r_deityName-&gt;Tzevaot</li>
+    -->
+    <AM_NamerDeityJewish.rulePack.rulesStrings>
+        <li>r_deityName(p=3)-&gt;Jahwe</li>
+        <li>r_deityName-&gt;Elohim</li>
+        <li>r_deityName-&gt;JHWH</li>
+        <li>r_deityName-&gt;El</li>
+        <li>r_deityName-&gt;Eloah</li>
+        <li>r_deityName-&gt;Schaddai</li>
+        <li>r_deityName-&gt;Ehjeh</li>
+        <li>r_deityName-&gt;Zebaoth</li>
+    </AM_NamerDeityJewish.rulePack.rulesStrings>
+
+    <!-- EN:
+        <li>r_deityName-&gt;Akal Purakh</li>
+        <li>r_deityName-&gt;Ek Onkar</li>
+        <li>r_deityName-&gt;Satnam</li>
+        <li>r_deityName-&gt;Waheguru</li>
+        <li>r_deityName-&gt;Bhao Khandan</li>
+        <li>r_deityName-&gt;Dukh Bhanjno</li>
+        <li>r_deityName-&gt;Bhagat Vachhal</li>
+        <li>r_deityName-&gt;Hari</li>
+        <li>r_deityName-&gt;Govinda</li>
+        <li>r_deityName-&gt;Bhagavan</li>
+        <li>r_deityName-&gt;Rabh</li>
+        <li>r_deityName-&gt;Uppar Valah</li>
+    -->
+    <AM_NamerDeitySikh.rulePack.rulesStrings>
+        <li>r_deityName-&gt;Akal Purakh</li>
+        <li>r_deityName-&gt;Ek Onkar</li>
+        <li>r_deityName-&gt;Satnam</li>
+        <li>r_deityName-&gt;Waheguru</li>
+        <li>r_deityName-&gt;Bhao Khandan</li>
+        <li>r_deityName-&gt;Dukh Bhanjno</li>
+        <li>r_deityName-&gt;Bhagat Vachhal</li>
+        <li>r_deityName-&gt;Hari</li>
+        <li>r_deityName-&gt;Govinda</li>
+        <li>r_deityName-&gt;Bhagavan</li>
+        <li>r_deityName-&gt;Rabh</li>
+        <li>r_deityName-&gt;Uppar Valah</li>
+    </AM_NamerDeitySikh.rulePack.rulesStrings>
+
+    <!-- EN:
+        <li>r_deityType-&gt;Timeless Primal Being</li>
+        <li>r_deityType-&gt;One Creator</li>
+        <li>r_deityType-&gt;True Name</li>
+        <li>r_deityType-&gt;Wonderful Teacher</li>
+        <li>r_deityType-&gt;Destroyer of Fear</li>
+        <li>r_deityType-&gt;Dispeller of Pain</li>
+        <li>r_deityType-&gt;Lover of His Saints</li>
+        <li>r_deityType-&gt;Preserver of the World</li>
+        <li>r_deityType-&gt;Supreme being</li>
+    -->
+    <AM_DeityTypeMakerSikh.rulePack.rulesStrings>
+        <li>r_deityType-&gt;zeitloses Urwesen</li>
+        <li>r_deityType-&gt;einziger Schöpfer</li>
+        <li>r_deityType-&gt;Wahrer Name</li>
+        <li>r_deityType-&gt;wunderbarer Lehrer</li>
+        <li>r_deityType-&gt;Vernichter der Furcht</li>
+        <li>r_deityType-&gt;Vertreiber des Schmerzes</li>
+        <li>r_deityType-&gt;Freund seiner Heiligen</li>
+        <li>r_deityType-&gt;Bewahrer der Welt</li>
+        <li>r_deityType-&gt;höchstes Wesen</li>
+    </AM_DeityTypeMakerSikh.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: raided a sanguophage camp together -->
+    <AM_SanguophageCamps_RaidingDesired_Know.stages.0.label>gemeinsam ein Sanguophagenlager überfallen</AM_SanguophageCamps_RaidingDesired_Know.stages.0.label>
+
+    <!-- EN: raided a sanguophage camp -->
+    <AM_SanguophageCamps_RaidingDesired.stages.0.label>Sanguophagenlager überfallen</AM_SanguophageCamps_RaidingDesired.stages.0.label>
+    <!-- EN: I raided a camp full of disgusting Sanguophages! -->
+    <AM_SanguophageCamps_RaidingDesired.stages.0.description>Ich habe ein Lager voller widerlicher Sanguophagen überfallen!</AM_SanguophageCamps_RaidingDesired.stages.0.description>
+
+    <!-- EN: too long without killing a sanguophage -->
+    <AM_SanguophageCamps_BloodfeederDied_Desire.stages.0.label>schon zu lange keinen Sanguophagen getötet</AM_SanguophageCamps_BloodfeederDied_Desire.stages.0.label>
+    <!-- EN: It's been more than three quadrums since our colony has killed a Sanguophage... What kind of hunters are we? -->
+    <AM_SanguophageCamps_BloodfeederDied_Desire.stages.0.description>Seit mehr als drei Quadren hat unsere Kolonie keinen Sanguophagen getötet ... Was sind wir bloß für Jäger?</AM_SanguophageCamps_BloodfeederDied_Desire.stages.0.description>
+</LanguageData>

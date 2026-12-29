@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: exalted -->
+    <AM_Madness_Exalted.label>verherrlicht</AM_Madness_Exalted.label>
+    <!-- EN: A twisted mind is a sign of holiness. Distrust those who call themselves "sane", for they are just fools.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - The catharsis status will have an increased effect of +60 mood.\n - Upon recovering from a mental break colonists will receive a huge stat bonus to most categories that lasts for a whole day. -->
+    <AM_Madness_Exalted.description>Ein verdrehter Geist ist ein Zeichen von Heiligkeit. Misstraue denen, die sich selbst "normal" nennen, denn sie sind nur Narren.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Die Katharsis wirkt stärker und gibt +60 Stimmung.\n - Wer sich von einem Nervenzusammenbruch erholt, erhält einen ganzen Tag lang einen riesigen Bonus auf die meisten Werte.</AM_Madness_Exalted.description>
+</LanguageData>

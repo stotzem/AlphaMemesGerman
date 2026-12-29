@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: epicurean -->
+    <AM_Epicurean.label>Epikureer</AM_Epicurean.label>
+    <!-- EN: Life is too short for bland meals. We savor every bite, celebrating food as art and joy. A good feast is our highest expression of life’s beauty. -->
+    <AM_Epicurean.description>Das Leben ist zu kurz für fade Mahlzeiten. Wir genießen jeden Bissen und feiern Essen als Kunst und Freude. Ein gutes Festmahl ist unser höchster Ausdruck der Schönheit des Lebens.</AM_Epicurean.description>
+    <!-- EN:
+        <li>memeCreed-&gt;feast</li>
+        <li>memeCreed-&gt;indulgence</li>
+        <li>memeCreed-&gt;banquet</li>
+        <li>memeCreed-&gt;gourmet</li>
+        <li>memeCreed-&gt;savor</li>
+        <li>memeConcept-&gt;flavor</li>
+        <li>memeConcept-&gt;culinary</li>
+        <li>memeAdjective-&gt;lavish</li>
+        <li>memeAdjective-&gt;decadent</li>
+        <li>memeAdjective-&gt;refined</li>
+        <li>memeHyphenPrefix-&gt;taste</li>
+        <li>memeHyphenPrefix-&gt;feast</li>
+        <li>memeHyphenPrefix-&gt;flavor</li>
+        <li>memeLeaderNoun-&gt;gourmand</li>
+        <li>memeLeaderNoun-&gt;epicure</li>
+        <li>memeLeaderNoun-&gt;foodie</li>
+        <li>memeLeaderAdjective-&gt;savory</li>
+        <li>memeLeaderAdjective-&gt;indulgent</li>
+        <li>memeLeaderAdjective-&gt;refined</li>
+        <li>memeMoralist-&gt;chef</li>
+    -->
+    <AM_Epicurean.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;üppig</li>
+        <li>memeAdjective-&gt;dekadent</li>
+        <li>memeAdjective-&gt;verfeinert</li>
+        <li>memeHyphenPrefix-&gt;gastro</li>
+        <li>memeComPrefix-&gt;Schlemmer</li>
+        <li>memeComPrefix-&gt;Fest</li>
+        <li>memeComPrefix-&gt;Geschmacks</li>
+        <li>memeConcept-&gt;Geschmack</li>
+        <li>memeConcept-&gt;Kochkunst</li>
+        <li>memeConceptGender-&gt;|M|Geschmack</li>
+        <li>memeConceptGender-&gt;|F|Kochkunst</li>
+        <li>memeConceptGenGender-&gt;|M|Geschmacks</li>
+        <li>memeConceptGenGender-&gt;|F|Kochkunst</li>
+        <li>memeLeaderNoun-&gt;Gourmand</li>
+        <li>memeLeaderNoun-&gt;Epikureer</li>
+        <li>memeLeaderNoun-&gt;Feinschmecker</li>
+        <li>memeLeaderNounGender-&gt;|M|Gourmand</li>
+        <li>memeLeaderNounGender-&gt;|M|Epikureer</li>
+        <li>memeLeaderNounGender-&gt;|M|Feinschmecker</li>
+        <li>memeLeaderNounComSuffix-&gt;gourmand</li>
+        <li>memeLeaderNounComSuffix-&gt;epikureer</li>
+        <li>memeLeaderNounComSuffix-&gt;feinschmecker</li>
+        <li>memeLeaderAdjective-&gt;würzig</li>
+        <li>memeLeaderAdjective-&gt;genussfreudig</li>
+        <li>memeLeaderAdjective-&gt;verfeinert</li>
+        <li>memeMoralist-&gt;Küchenchef</li>
+        <li>memeMoralistGender-&gt;|M|Küchenchef</li>
+        <li>memeMoralistComSuffix-&gt;küchenchef</li>
+        <li>memeCreed-&gt;Bankett</li>
+        <li>memeCreed-&gt;Festmahl</li>
+        <li>memeCreed-&gt;Tafelrunde</li>
+        <li>memeCreed-&gt;Küche</li>
+        <li>memeCreedGender-&gt;|N|Bankett</li>
+        <li>memeCreedGender-&gt;|N|Festmahl</li>
+        <li>memeCreedGender-&gt;|F|Tafelrunde</li>
+        <li>memeCreedGender-&gt;|F|Küche</li>
+        <li>memeCreedComSuffix-&gt;bankett</li>
+        <li>memeCreedComSuffix-&gt;festmahl</li>
+        <li>memeCreedComSuffix-&gt;tafelrunde</li>
+        <li>memeCreedComSuffix-&gt;küche</li>
+        <li>memeCreedGenderComSuffix-&gt;|N|bankett</li>
+        <li>memeCreedGenderComSuffix-&gt;|N|festmahl</li>
+        <li>memeCreedGenderComSuffix-&gt;|F|tafelrunde</li>
+        <li>memeCreedGenderComSuffix-&gt;|F|küche</li>
+    </AM_Epicurean.generalRules.rulesStrings>
+    <!-- EN:
+        <li>creation(tag=meme_Epicurean)        -&gt;[deity0_name] blessed the world with an abundance of flavors and delicacies, declaring that savoring life’s pleasures was [deity0_possessive] divine purpose for humanity. This is [deity0_name]'s first gift to the Epicureans.</li>
+        <li>episode(uses=1,tag=meme_Epicurean)  -&gt;[deity0_name] taught [deity0_possessive] people the secrets of spices and wine, ensuring their feasts were as eternal as their devotion.</li>
+        <li>intro(tag=meme_Epicurean)           -&gt;When the first Epicureans gathered in the [place_summary] [place_name], they shared a meal of unparalleled richness, raising their glasses to the [deity0_type] [deity0_name] for blessing their table.</li>
+        <li>conflict(tag=meme_Epicurean)        -&gt;A rival [foeLeader] sought to hoard the finest ingredients, but the [memberNamePlural] prepared a feast that won the hearts of all, reclaiming their rightful bounty.</li>
+        <li>founderJoin(tag=meme_Epicurean)     -&gt;The culinary genius [founderName] was said to have crafted the first true banquet in [place_name], inspiring a movement devoted to the art of indulgence.</li>
+        <li>victory(tag=meme_Epicurean)         -&gt;[founderName] outshone [foeLeader] at the [place_powerCenter], crafting a dish so sublime that it united their followers in celebration.</li>
+        <li>setup(tag=meme_Epicurean)           -&gt;In a time of scarcity, [founderName] dreamed of a world where flavor and nourishment were celebrated as the highest form of art.</li>
+        <li>story(uses=1,tag=meme_Epicurean)    -&gt;[founderName] gathered the hungry and hopeless, teaching them to cook, savor, and celebrate, creating a society built on the joys of the table.</li>
+        <li>lessonIntro(tag=meme_Epicurean)         -&gt;You might overlook this, but as I savored my meal, I realized this truth: through every flavor,</li>
+        <li>lesson(tag=meme_Epicurean)              -&gt;we celebrate life’s bounty and find joy in its smallest moments</li>
+        <li>lessonReinforcement(tag=meme_Epicurean) -&gt;Remember this truth, as every meal is a gift and every taste a fleeting connection to the divine.</li>
+        <li>archistBasis(tag=meme_Epicurean)    -&gt;The archotechs value balance and satisfaction, and nothing satisfies like a perfectly crafted dish.</li>
+        <li>archistFact(tag=meme_Epicurean)     -&gt;The archotechs engineered the finest ingredients, ensuring humanity could always savor perfection.</li>
+        <li>archistFact(tag=meme_Epicurean)     -&gt;The archotechs see indulgence as a necessary reward for efficient living, fostering happiness through culinary excellence.</li>
+        <li>archistProphecy(tag=meme_Epicurean) -&gt;[inTheEnd], the archotechs will craft the ultimate feast, uniting all under a table of endless delights.</li>
+        <li>animistFact(tag=meme_Epicurean)     -&gt;Every herb and spice holds a spirit of its own, granting life and wisdom to those who use them with care.</li>
+        <li>animistFact(tag=meme_Epicurean)     -&gt;The essence of the feast lies in harmony with the land, where the spirits of food and cook align.</li>
+        <li>animistFact(tag=meme_Epicurean)     -&gt;When a cook listens, the spirits of the ingredients whisper, guiding them to create something truly divine.</li>
+        <li>serketistProphecy(tag=meme_Epicurean)-&gt;[itIsSaid] that sacred insects cultivate the most exquisite flavors, their labor a hidden gift to the culinary world.</li>
+        <li>chthonianProphecy(tag=meme_Epicurean)-&gt;The ancient gods of the earth delight in decadence, their power flowing through the rich bounty of the feast.</li>
+        <li>esotericismProphecy(tag=meme_Epicurean)-&gt;The secrets of the universe lie in the perfect pairing of flavors, where each bite reveals a cosmic truth.</li>
+        <li>eschatologismFact(tag=meme_Epicurean)-&gt;At the end of days, tables will stretch endlessly, and all will feast together in an eternal celebration.</li>
+        <li>introMemo(tag=meme_Epicurean)-&gt;There have been conflicting reports that someone is stealing other employees' lunch from the common freezer. To address this and promote a culture of culinary respect, we are launching our new initiative to celebrate and share the joys of good food. Together, we can savor prosperity and ensure everyone's meals remain safe and satisfying.</li>
+        <li>alienistProphecy(tag=meme_Epicurean)-&gt;The diverse creations of the galaxy are like flavors, and the harmony of all beings begins with the joy of the table.</li>
+    -->
+    <AM_Epicurean.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_Epicurean)-&gt;[deity0_name] segnete die Welt mit einer Fülle von Aromen und Köstlichkeiten und verkündete, die Freuden des Lebens zu genießen sei die göttliche Bestimmung der Menschheit. Das ist das erste Geschenk [deity0_name_s] an die Epikureer.</li>
+        <li>episode(uses=1,tag=meme_Epicurean)-&gt;[deity0_name] lehrte [deity0_possessive] Volk die Geheimnisse der Gewürze und des Weins, damit seine Festmahle so ewig währten wie seine Hingabe.</li>
+        <li>intro(tag=meme_Epicurean)-&gt;Als sich die ersten Epikureer auf [place_summary_dat_def] [place_name] versammelten, teilten sie eine Mahlzeit von unvergleichlicher Fülle und erhoben ihre Gläser auf [deity0_name], um für die gesegnete Tafel zu danken.</li>
+        <li>conflict(tag=meme_Epicurean)-&gt;[ein_Anfuehrer_rivalisierend] wollte die feinsten Zutaten horten, doch die [members_nom] bereiteten ein Festmahl zu, das alle Herzen gewann, und holten sich zurück, was ihnen zustand.</li>
+        <li>founderJoin(tag=meme_Epicurean)-&gt;[founderName], ein kulinarisches Genie, soll das erste wahre Bankett in [place_name] ausgerichtet und so eine Bewegung inspiriert haben, die sich der Kunst des Genusses widmet.</li>
+        <li>victory(tag=meme_Epicurean)-&gt;[founderName] stellte [den_Anfuehrer] vor [place_powerCenter_dat_def] in den Schatten, mit einem Gericht, das so erhaben war, dass die Anhänger beider Seiten gemeinsam feierten.</li>
+        <li>setup(tag=meme_Epicurean)-&gt;In einer Zeit des Mangels träumte [founderName] von einer Welt, in der Geschmack und Nahrung als höchste Form der Kunst gefeiert werden.</li>
+        <li>story(uses=1,tag=meme_Epicurean)-&gt;[founderName] versammelte die Hungrigen und Hoffnungslosen, lehrte sie kochen, genießen und feiern und schuf eine Gesellschaft, die auf den Freuden der Tafel gründet.</li>
+        <li>lessonIntro(tag=meme_Epicurean)-&gt;Du übersiehst es vielleicht, aber als ich meine Mahlzeit genoss, erkannte ich, dass</li>
+        <li>lesson(tag=meme_Epicurean)-&gt;wir mit jedem Aroma die Fülle des Lebens feiern und Freude in seinen kleinsten Momenten finden</li>
+        <li>lessonReinforcement(tag=meme_Epicurean)-&gt;Denk an diese Wahrheit, denn jede Mahlzeit ist ein Geschenk und jeder Geschmack eine flüchtige Verbindung zum Göttlichen.</li>
+        <li>archistBasis(tag=meme_Epicurean)-&gt;Die Archotechs schätzen Ausgewogenheit und Zufriedenheit, und nichts macht so zufrieden wie ein perfekt zubereitetes Gericht.</li>
+        <li>archistFact(tag=meme_Epicurean)-&gt;Die Archotechs erschufen die feinsten Zutaten, damit die Menschheit stets Vollkommenheit genießen kann.</li>
+        <li>archistFact(tag=meme_Epicurean)-&gt;Die Archotechs sehen im Genuss eine notwendige Belohnung für ein effizientes Leben, denn kulinarische Meisterschaft macht glücklich.</li>
+        <li>archistProphecy(tag=meme_Epicurean)-&gt;[inTheEnd] werden die Archotechs das ultimative Festmahl zubereiten und alle an einer Tafel endloser Köstlichkeiten vereinen.</li>
+        <li>animistFact(tag=meme_Epicurean)-&gt;Jedes Kraut und jedes Gewürz trägt einen eigenen Geist in sich und schenkt jenen Leben und Weisheit, die es mit Sorgfalt verwenden.</li>
+        <li>animistFact(tag=meme_Epicurean)-&gt;Das Wesen des Festmahls liegt in der Harmonie mit dem Land, wo die Geister der Speisen und der Köche im Einklang sind.</li>
+        <li>animistFact(tag=meme_Epicurean)-&gt;Wenn ein Koch hinhört, flüstern die Geister der Zutaten und leiten ihn an, etwas wahrhaft Göttliches zu schaffen.</li>
+        <li>serketistProphecy(tag=meme_Epicurean)-&gt;[itIsSaid], dass heilige Insekten die erlesensten Aromen hervorbringen und dass ihre Arbeit ein verborgenes Geschenk an die Welt der Kochkunst ist.</li>
+        <li>chthonianProphecy(tag=meme_Epicurean)-&gt;Die alten Götter der Erde erfreuen sich an der Dekadenz, und ihre Macht strömt durch die reiche Fülle des Festmahls.</li>
+        <li>esotericismProphecy(tag=meme_Epicurean)-&gt;Die Geheimnisse des Universums liegen in der perfekten Kombination von Aromen, wo jeder Bissen eine kosmische Wahrheit offenbart.</li>
+        <li>eschatologismFact(tag=meme_Epicurean)-&gt;Am Ende aller Tage werden sich die Tafeln endlos erstrecken, und alle werden gemeinsam in ewiger Feier schlemmen.</li>
+        <li>introMemo(tag=meme_Epicurean)-&gt;Es gibt widersprüchliche Berichte, wonach jemand das Mittagessen anderer Mitarbeiter aus dem gemeinsamen Gefrierschrank stiehlt. Um dem zu begegnen und eine Kultur des kulinarischen Respekts zu fördern, starten wir eine neue Initiative, die die Freude an gutem Essen feiert. Gemeinsam genießen wir den Wohlstand und sorgen dafür, dass die Mahlzeiten aller sicher und sättigend bleiben.</li>
+        <li>alienistProphecy(tag=meme_Epicurean)-&gt;Die vielfältigen Schöpfungen der Galaxie sind wie Aromen, und die Harmonie aller Wesen beginnt mit der Freude an der Tafel.</li>
+        <li>ein_Anfuehrer_rivalisierend(foeLeader_gender!=Female)-&gt;ein rivalisierender [place_foeLeader_mas_nom_indef]</li>
+        <li>ein_Anfuehrer_rivalisierend(foeLeader_gender==Female)-&gt;eine rivalisierende [place_foeLeader_fem_nom_indef]</li>
+        <li>ein_Anfuehrer_rivalisierend(priority=-1)-&gt;ein rivalisierender [foeLeader]</li>
+    </AM_Epicurean.descriptionMaker.rules.rulesStrings>
+    <!-- EN: Savorists -->
+    <AM_Epicurean.symbolPacks.0.ideoName>|N|Genießertum</AM_Epicurean.symbolPacks.0.ideoName>
+    <!-- EN: gourmet -->
+    <AM_Epicurean.symbolPacks.0.theme>der Feinkost</AM_Epicurean.symbolPacks.0.theme>
+    <!-- EN: savored -->
+    <AM_Epicurean.symbolPacks.0.adjective>ausgekostet</AM_Epicurean.symbolPacks.0.adjective>
+    <!-- EN: taster -->
+    <AM_Epicurean.symbolPacks.0.member>Verkoster</AM_Epicurean.symbolPacks.0.member>
+    <!-- EN: Flavorguardians -->
+    <AM_Epicurean.symbolPacks.1.ideoName>|F|Geschmackswacht</AM_Epicurean.symbolPacks.1.ideoName>
+    <!-- EN: flavor -->
+    <AM_Epicurean.symbolPacks.1.theme>des Geschmacks</AM_Epicurean.symbolPacks.1.theme>
+    <!-- EN: flavorful -->
+    <AM_Epicurean.symbolPacks.1.adjective>geschmackvoll</AM_Epicurean.symbolPacks.1.adjective>
+    <!-- EN: chef -->
+    <AM_Epicurean.symbolPacks.1.member>Küchenchef</AM_Epicurean.symbolPacks.1.member>
+    <!-- EN: Ambrosians -->
+    <AM_Epicurean.symbolPacks.2.ideoName>|M|Ambrosianismus</AM_Epicurean.symbolPacks.2.ideoName>
+    <!-- EN: feast -->
+    <AM_Epicurean.symbolPacks.2.theme>des Festmahls</AM_Epicurean.symbolPacks.2.theme>
+    <!-- EN: feastbound -->
+    <AM_Epicurean.symbolPacks.2.adjective>festlich</AM_Epicurean.symbolPacks.2.adjective>
+    <!-- EN: culinarian -->
+    <AM_Epicurean.symbolPacks.2.member>Kochkünstler</AM_Epicurean.symbolPacks.2.member>
+    <!-- EN: Gastronomes -->
+    <AM_Epicurean.symbolPacks.3.ideoName>|F|Gastronomie</AM_Epicurean.symbolPacks.3.ideoName>
+    <!-- EN: cuisine -->
+    <AM_Epicurean.symbolPacks.3.theme>der Küche</AM_Epicurean.symbolPacks.3.theme>
+    <!-- EN: gastronomic -->
+    <AM_Epicurean.symbolPacks.3.adjective>gastronomisch</AM_Epicurean.symbolPacks.3.adjective>
+    <!-- EN: foodie -->
+    <AM_Epicurean.symbolPacks.3.member>Feinschmecker</AM_Epicurean.symbolPacks.3.member>
+    <!-- EN: Epicures -->
+    <AM_Epicurean.symbolPacks.4.ideoName>|M|Epikureismus</AM_Epicurean.symbolPacks.4.ideoName>
+    <!-- EN: indulgence -->
+    <AM_Epicurean.symbolPacks.4.theme>des Genusses</AM_Epicurean.symbolPacks.4.theme>
+    <!-- EN: epicurean -->
+    <AM_Epicurean.symbolPacks.4.adjective>epikureisch</AM_Epicurean.symbolPacks.4.adjective>
+    <!-- EN: connoisseur -->
+    <AM_Epicurean.symbolPacks.4.member>Kenner</AM_Epicurean.symbolPacks.4.member>
+</LanguageData>

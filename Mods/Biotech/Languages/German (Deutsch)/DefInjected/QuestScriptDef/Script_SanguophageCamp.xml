@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN:
+        <li>questName(priority=1)-&gt;[camp] [discovered]</li>
+        <li>camp-&gt;Sanguophage camp</li>
+        <li>camp-&gt;Sanguophage den</li>
+        <li>camp-&gt;Sanguophage lair</li>
+        <li>camp-&gt;Sanguophage mausoleum</li>
+        <li>discovered-&gt;discovered</li>
+        <li>discovered-&gt;found</li>
+        <li>discovered-&gt;located</li>
+        <li>discovered-&gt;brought to light</li>
+        <li>discovered-&gt;tracked down</li>
+        <li>discovered-&gt;unearthed</li>
+    -->
+    <AM_OpportunitySite_SanguophageCamp.questNameRules.rulesStrings>
+        <li>questName(priority=1)-&gt;[camp] [discovered]</li>
+        <li>camp-&gt;Sanguophagenlager</li>
+        <li>camp-&gt;Sanguophagenhöhle</li>
+        <li>camp-&gt;Sanguophagenunterschlupf</li>
+        <li>camp-&gt;Sanguophagenmausoleum</li>
+        <li>discovered-&gt;entdeckt</li>
+        <li>discovered-&gt;gefunden</li>
+        <li>discovered-&gt;geortet</li>
+        <li>discovered-&gt;ans Licht gebracht</li>
+        <li>discovered-&gt;aufgespürt</li>
+        <li>discovered-&gt;freigelegt</li>
+    </AM_OpportunitySite_SanguophageCamp.questNameRules.rulesStrings>
+    <!-- EN:
+        <li>questDescription(askerIsNull==true)-&gt;Our trackers have discovered footprints that seem to lead to a Sanguophage camp nestled near [map_definite]. The area shows signs of recent activity, and it seems the camp may be built around an old crypt. These creatures are a danger to all, and their lair might hold valuable relics or technology worth recovering. Be prepared for resistance, as the Sanguophages will not give up their stronghold without a fight.</li>
+    -->
+    <AM_OpportunitySite_SanguophageCamp.questDescriptionRules.rulesStrings>
+        <li>questDescription(askerIsNull==true)-&gt;Unsere Fährtenleser haben Fußspuren entdeckt, die offenbar zu einem Sanguophagenlager in der Nähe führen: [map_definite]. Dort gibt es Anzeichen dafür, dass vor Kurzem jemand da war, und das Lager scheint rund um eine alte Krypta errichtet zu sein. Diese Kreaturen sind eine Gefahr für alle, und in ihrem Unterschlupf könnten wertvolle Reliquien oder Technik liegen, deren Bergung sich lohnt. Rechne mit Widerstand: Kampflos geben die Sanguophagen ihre Festung nicht auf.</li>
+    </AM_OpportunitySite_SanguophageCamp.questDescriptionRules.rulesStrings>
+</LanguageData>

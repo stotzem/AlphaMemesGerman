@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: profane tea ceremony -->
+    <AM_TeaCeremonyBlasphemous.stages.0.label>lästerliche Teezeremonie</AM_TeaCeremonyBlasphemous.stages.0.label>
+    <!-- EN: The ceremony was an affront to the sacred art of tea. This desecration will linger in my thoughts. -->
+    <AM_TeaCeremonyBlasphemous.stages.0.description>Die Zeremonie war ein Affront gegen die heilige Kunst des Tees. Diese Schändung geht mir nicht aus dem Kopf.</AM_TeaCeremonyBlasphemous.stages.0.description>
+
+    <!-- EN: disappointing tea ceremony -->
+    <AM_TeaCeremonyUnderwhelming.stages.0.label>enttäuschende Teezeremonie</AM_TeaCeremonyUnderwhelming.stages.0.label>
+    <!-- EN: The ceremony lacked the spirit and grace it deserved. It felt hollow and uninspired. -->
+    <AM_TeaCeremonyUnderwhelming.stages.0.description>Der Zeremonie fehlten der Geist und die Anmut, die ihr gebührten. Sie wirkte hohl und einfallslos.</AM_TeaCeremonyUnderwhelming.stages.0.description>
+
+    <!-- EN: soothing tea ceremony -->
+    <AM_TeaCeremonyRefreshing.stages.0.label>wohltuende Teezeremonie</AM_TeaCeremonyRefreshing.stages.0.label>
+    <!-- EN: That was a delightful moment of connection with the essence of tea. It left me feeling renewed. -->
+    <AM_TeaCeremonyRefreshing.stages.0.description>Das war ein wunderbarer Moment der Verbundenheit mit dem Wesen des Tees. Ich fühle mich wie neugeboren.</AM_TeaCeremonyRefreshing.stages.0.description>
+
+    <!-- EN: enlightening tea ceremony -->
+    <AM_TeaCeremonyTranscendent.stages.0.label>erleuchtende Teezeremonie</AM_TeaCeremonyTranscendent.stages.0.label>
+    <!-- EN: This ceremony was a profound experience, an unforgettable communion with the sacred tea. -->
+    <AM_TeaCeremonyTranscendent.stages.0.description>Diese Zeremonie war eine tiefgreifende Erfahrung, eine unvergessliche Kommunion mit dem heiligen Tee.</AM_TeaCeremonyTranscendent.stages.0.description>
+</LanguageData>

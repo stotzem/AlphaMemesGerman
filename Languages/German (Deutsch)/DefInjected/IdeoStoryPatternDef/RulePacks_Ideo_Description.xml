@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_atheismlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_atheismlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s [book] on [concept]</li>
+        <li>book-&gt;lecture</li>
+        <li>book-&gt;letter</li>
+        <li>book-&gt;conference</li>
+        <li>book-&gt;address</li>
+        <li>book-&gt;discourse</li>
+        <li>concept-&gt;the Death of God</li>
+        <li>concept-&gt;Non-belief</li>
+        <li>concept-&gt;Scepticism</li>
+        <li>concept-&gt;Irreligion</li>
+        <li>concept-&gt;Godlessness</li>
+        <li>concept-&gt;the Rejection of Magical Thinking</li>
+        <li>concept-&gt;Enlightened Humanism</li>
+        <li>atheismlessonIntro-&gt;... thus what is wanted are blindness and intoxication and an eternal song over the waves in which reason has drowned. The objective of religion is clear, hiding to us that</li>
+        <li>atheismlessonIntro-&gt;Human decency is not derived from religion. It precedes it. Once you understand that it becomes clear:</li>
+        <li>atheismlessonIntro-&gt;Atheism is more than just the knowledge that gods do not exist, and that religion is either a mistake or a fraud. Atheism is an attitude. It teaches us one thing:</li>
+        <li>atheismlessonIntro-&gt;Religion is excellent stuff for keeping common people quiet. The more controlled they are the longer it takes them to realize that</li>
+        <li>atheismlessonIntro-&gt;There is something infantile in the presumption that somebody else has a responsibility to give your life meaning and point. Only you can realize that</li>
+        <li>atheismlessonIntro-&gt;Being a Humanist means trying to behave decently without expectation of rewards or punishment after you are dead. You will show everyone that</li>
+        <li>atheismlessonIntro-&gt;When one person suffers from a delusion, it is called insanity. When many people suffer from a delusion it is called a Religion. Only those who are free from magical thinking can see that</li>
+        <li>atheismlessonIntro-&gt;I believe the simplest explanation is, there is no God. No one created the universe and no one directs our fate. This leads me to a profound realization that</li>
+        <li>atheismlessonReinforcement-&gt;We can judge our progress by the courage of our questions and the depth of our answers, our willingness to embrace what is true rather than what feels good.</li>
+        <li>atheismlessonReinforcement-&gt;The more I learn about the universe, the less convinced I am that there's any sort of benevolent force that has anything to do with it, at all.</li>
+        <li>atheismlessonReinforcement-&gt;After coming into contact with a religious man I always feel I must wash my hands.</li>
+        <li>atheismlessonReinforcement-&gt;I don't want to believe. I want to know.</li>
+        <li>atheismlessonReinforcement-&gt;With or without religion, good people can behave well and bad people can do evil; but for good people to do evil - that takes religion.</li>
+        <li>atheismlessonReinforcement-&gt;Civilization will not attain to its perfection until the last stone from the last church falls on the last priest.</li>
+        <li>atheismlessonReinforcement-&gt;We must question the story logic of having an all-knowing all-powerful God, who creates faulty Humans, and then blames them for his own mistakes.</li>
+        <li>atheismlessonReinforcement-&gt;If there is a God, atheism must seem to Him as less of an insult than religion.</li>
+        <li>atheismlessonReinforcement-&gt;When people ask me if a god created the universe, I tell them that the question itself makes no sense.</li>
+        <li>lessonReinforcement-&gt;No one can argue with that.</li>
+    -->
+    <AM_AtheismDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_atheismlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_atheismlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], [book] über [concept]</li>
+        <li>book-&gt;Vorlesung</li>
+        <li>book-&gt;Brief</li>
+        <li>book-&gt;Vortrag</li>
+        <li>book-&gt;Ansprache</li>
+        <li>book-&gt;Abhandlung</li>
+        <li>concept-&gt;den Tod Gottes</li>
+        <li>concept-&gt;den Unglauben</li>
+        <li>concept-&gt;den Skeptizismus</li>
+        <li>concept-&gt;die Religionslosigkeit</li>
+        <li>concept-&gt;die Gottlosigkeit</li>
+        <li>concept-&gt;die Ablehnung magischen Denkens</li>
+        <li>concept-&gt;den aufgeklärten Humanismus</li>
+        <li>atheismlessonIntro-&gt;... gewollt sind also Blindheit und Rausch und ein ewiger Gesang über den Wellen, in denen die Vernunft ertrunken ist. Das Ziel der Religion ist klar: Sie will uns verheimlichen, dass</li>
+        <li>atheismlessonIntro-&gt;Menschlicher Anstand entspringt nicht der Religion. Er geht ihr voraus. Wer das verstanden hat, dem wird klar, dass</li>
+        <li>atheismlessonIntro-&gt;Atheismus ist mehr als nur das Wissen, dass es keine Götter gibt und dass Religion entweder ein Irrtum oder ein Betrug ist. Atheismus ist eine Haltung. Er lehrt uns, dass</li>
+        <li>atheismlessonIntro-&gt;Religion eignet sich hervorragend, um das einfache Volk ruhigzustellen. Je mehr es kontrolliert wird, desto länger braucht es, um zu erkennen, dass</li>
+        <li>atheismlessonIntro-&gt;Es hat etwas Kindliches zu glauben, jemand anderes sei dafür verantwortlich, deinem Leben Sinn und Zweck zu geben. Nur du selbst kannst erkennen, dass</li>
+        <li>atheismlessonIntro-&gt;Humanist zu sein heißt, sich anständig zu benehmen, ohne nach dem Tod Lohn oder Strafe zu erwarten. Du wirst allen zeigen, dass</li>
+        <li>atheismlessonIntro-&gt;Leidet ein Mensch an einer Wahnvorstellung, nennt man es Wahnsinn. Leiden viele Menschen an einer Wahnvorstellung, nennt man es Religion. Nur wer frei von magischem Denken ist, erkennt, dass</li>
+        <li>atheismlessonIntro-&gt;Ich glaube, die einfachste Erklärung ist: Es gibt keinen Gott. Niemand hat das Universum erschaffen, und niemand lenkt unser Schicksal. Das führt mich zu der tiefen Erkenntnis, dass</li>
+        <li>atheismlessonReinforcement-&gt;Unseren Fortschritt können wir am Mut unserer Fragen und an der Tiefe unserer Antworten messen, an unserer Bereitschaft, das Wahre anzunehmen statt das, was sich gut anfühlt.</li>
+        <li>atheismlessonReinforcement-&gt;Je mehr ich über das Universum lerne, desto weniger bin ich überzeugt, dass irgendeine wohlwollende Macht überhaupt etwas damit zu tun hat.</li>
+        <li>atheismlessonReinforcement-&gt;Nach der Begegnung mit einem religiösen Menschen habe ich immer das Gefühl, mir die Hände waschen zu müssen.</li>
+        <li>atheismlessonReinforcement-&gt;Ich will nicht glauben. Ich will wissen.</li>
+        <li>atheismlessonReinforcement-&gt;Ob mit oder ohne Religion, gute Menschen können Gutes tun und böse Menschen Böses; doch damit gute Menschen Böses tun, braucht es Religion.</li>
+        <li>atheismlessonReinforcement-&gt;Die Zivilisation wird erst vollkommen sein, wenn der letzte Stein der letzten Kirche auf den letzten Priester fällt.</li>
+        <li>atheismlessonReinforcement-&gt;Wir müssen die Logik einer Geschichte hinterfragen, in der ein allwissender, allmächtiger Gott fehlerhafte Menschen erschafft und ihnen dann seine eigenen Fehler vorwirft.</li>
+        <li>atheismlessonReinforcement-&gt;Wenn es einen Gott gibt, muss Ihm der Atheismus als geringere Beleidigung erscheinen als die Religion.</li>
+        <li>atheismlessonReinforcement-&gt;Wenn man mich fragt, ob ein Gott das Universum erschaffen hat, sage ich, dass schon die Frage keinen Sinn ergibt.</li>
+        <li>lessonReinforcement-&gt;Dem kann niemand widersprechen.</li>
+    </AM_AtheismDescription.rules.rulesStrings>
+
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_jewishlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_jewlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s [revision] of the [book]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s [revision] of the [book], [edition]</li>
+        <li>revision-&gt;revision</li>
+        <li>revision-&gt;emendation</li>
+        <li>revision-&gt;edition</li>
+        <li>revision-&gt;correction</li>
+        <li>revision-&gt;alteration</li>
+        <li>book-&gt;Tanakh</li>
+        <li>book-&gt;Torah</li>
+        <li>book-&gt;Pentateuch</li>
+        <li>book-&gt;Nevi'im</li>
+        <li>book-&gt;Ketuvim</li>
+        <li>book-&gt;Talmud</li>
+        <li>edition-&gt;25th Edition</li>
+        <li>edition-&gt;3rd Edition</li>
+        <li>edition-&gt;12nd Edition</li>
+        <li>edition-&gt;37th Edition</li>
+        <li>jewishlessonIntro-&gt;Do not seek revenge or bear a grudge against anyone among your people, but love your neighbor as yourself. I am the LORD. I want you to understand:</li>
+        <li>jewishlessonIntro-&gt;Then Moses said, 'Now show me your glory.' And the Lord said, 'I will cause all my goodness to pass in front of you, and I will proclaim my name, the Lord, in your presence. I will have mercy on whom I will have mercy, and I will have compassion on whom I will have compassion.' This teaches us that</li>
+        <li>jewishlessonIntro-&gt;The LORD bless you and keep you; the LORD make his face shine upon you and be gracious to you; the LORD turn his face toward you and give you peace. The LORD did teach me one thing:</li>
+        <li>jewishlessonIntro-&gt;By teaching the Torah on the [place_summary] [place_name], I realized that</li>
+        <li>jewishlessonIntro-&gt;God is not a human, that he should lie, not a human being, that he should change his mind. Does he speak and then not act? Does he promise and not fulfill? You will realize that</li>
+        <li>jewishlessonIntro-&gt;And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth. He was teaching that</li>
+        <li>jewishlessonIntro-&gt;For the life of a creature is in the blood, and I have given it to you to make atonement for yourselves on the altar; it is the blood that makes atonement for one's life. One thing will become increasingly clear then: that</li>
+        <li>jewishlessonIntro-&gt;Any man or woman who wrongs another in any way and so is unfaithful to the Lord is guilty and must confess the sin they have committed. Then they'll see that</li>
+        <li>jewishlessonIntro-&gt;In your unfailing love, you will lead the people you have redeemed. In your strength, you will guide them to your holy dwelling. Once that is achieved you will see that</li>
+        <li>jewlessonReinforcement-&gt;A righteous man falls down seven times and gets up.</li>
+        <li>jewlessonReinforcement-&gt;If you don't know what you're living for, you haven't yet lived.</li>
+        <li>jewlessonReinforcement-&gt;Gam zu l'tova. This too is for the good.</li>
+        <li>jewlessonReinforcement-&gt;I don't speak because I have the power to speak; I speak because I don't have the power to remain silent.</li>
+        <li>jewlessonReinforcement-&gt;There are no problems, only opportunities for growth.</li>
+        <li>jewlessonReinforcement-&gt;The salvation of God is like the blink of an eye.</li>
+        <li>jewlessonReinforcement-&gt;L’fum tzara agra, according to the effort is the reward.</li>
+        <li>jewlessonReinforcement-&gt;L’Chaim!</li>
+        <li>lessonReinforcement-&gt;No one can argue with that.</li>
+    -->
+    <AM_JewishDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_jewishlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_jewlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], [revision] [book]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], [revision] [book], [edition]</li>
+        <li>revision-&gt;Überarbeitung</li>
+        <li>revision-&gt;Emendation</li>
+        <li>revision-&gt;Ausgabe</li>
+        <li>revision-&gt;Korrektur</li>
+        <li>revision-&gt;Abänderung</li>
+        <li>book-&gt;des Tanach</li>
+        <li>book-&gt;der Tora</li>
+        <li>book-&gt;des Pentateuch</li>
+        <li>book-&gt;der Nevi'im</li>
+        <li>book-&gt;der Ketuvim</li>
+        <li>book-&gt;des Talmud</li>
+        <li>edition-&gt;25. Auflage</li>
+        <li>edition-&gt;3. Auflage</li>
+        <li>edition-&gt;12. Auflage</li>
+        <li>edition-&gt;37. Auflage</li>
+        <li>jewishlessonIntro-&gt;Räche dich nicht und trage den Kindern deines Volkes nichts nach, sondern liebe deinen Nächsten wie dich selbst. Ich bin der HERR. Du sollst verstehen, dass</li>
+        <li>jewishlessonIntro-&gt;Da sprach Mose: 'Lass mich deine Herrlichkeit sehen!' Und der Herr sprach: 'Ich will all meine Güte an dir vorüberziehen lassen und den Namen des Herrn vor dir ausrufen. Wem ich gnädig bin, dem bin ich gnädig, und wessen ich mich erbarme, dessen erbarme ich mich.' Das lehrt uns, dass</li>
+        <li>jewishlessonIntro-&gt;Der HERR segne dich und behüte dich; der HERR lasse sein Angesicht leuchten über dir und sei dir gnädig; der HERR erhebe sein Angesicht auf dich und gebe dir Frieden. Der HERR lehrte mich, dass</li>
+        <li>jewishlessonIntro-&gt;Als ich in [place_name] die Tora lehrte, erkannte ich, dass</li>
+        <li>jewishlessonIntro-&gt;Gott ist kein Mensch, dass er lüge, noch ein Menschenkind, dass ihn etwas gereue. Sollte er etwas sagen und nicht tun? Sollte er etwas reden und nicht halten? Du wirst erkennen, dass</li>
+        <li>jewishlessonIntro-&gt;Und Gott sprach: Lasst uns Menschen machen nach unserem Bilde, uns ähnlich; die sollen herrschen über die Fische im Meer und die Vögel am Himmel, über das Vieh und über die ganze Erde. So lehrte er, dass</li>
+        <li>jewishlessonIntro-&gt;Denn das Leben des Geschöpfs ist im Blut, und ich habe es euch für den Altar gegeben, damit ihr Sühne erwirkt; denn das Blut ist es, das für das Leben sühnt. Dann wird immer klarer werden, dass</li>
+        <li>jewishlessonIntro-&gt;Wer einem anderen irgendein Unrecht tut und damit dem Herrn untreu wird, macht sich schuldig und soll die begangene Sünde bekennen. Dann wird die Einsicht kommen, dass</li>
+        <li>jewishlessonIntro-&gt;In deiner Gnade leitest du das Volk, das du erlöst hast. In deiner Stärke führst du es zu deiner heiligen Wohnstatt. Ist das vollbracht, wirst du sehen, dass</li>
+        <li>jewlessonReinforcement-&gt;Ein Gerechter fällt siebenmal und steht wieder auf.</li>
+        <li>jewlessonReinforcement-&gt;Wenn du nicht weißt, wofür du lebst, hast du noch nicht gelebt.</li>
+        <li>jewlessonReinforcement-&gt;Gam zu l'tova. Auch das ist zum Guten.</li>
+        <li>jewlessonReinforcement-&gt;Ich spreche nicht, weil ich die Kraft zum Sprechen habe; ich spreche, weil ich nicht die Kraft habe zu schweigen.</li>
+        <li>jewlessonReinforcement-&gt;Es gibt keine Probleme, nur Gelegenheiten zu wachsen.</li>
+        <li>jewlessonReinforcement-&gt;Die Rettung Gottes kommt in einem Augenblick.</li>
+        <li>jewlessonReinforcement-&gt;L’fum tzara agra: Wie die Mühe, so der Lohn.</li>
+        <li>jewlessonReinforcement-&gt;L’Chaim!</li>
+        <li>lessonReinforcement-&gt;Dem kann niemand widersprechen.</li>
+    </AM_JewishDescription.rules.rulesStrings>
+
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_jainistlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_jainlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s [revision] of the [book]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s [revision] of the [book], [edition]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s memorized sutras</li>
+        <li>revision-&gt;interpretation</li>
+        <li>revision-&gt;preserved meditations</li>
+        <li>revision-&gt;theological musings</li>
+        <li>revision-&gt;reflection</li>
+        <li>revision-&gt;rumination</li>
+        <li>book-&gt;teachings of Mahavira</li>
+        <li>book-&gt;Agamas</li>
+        <li>book-&gt;compiled sutras</li>
+        <li>book-&gt;Purvas</li>
+        <li>edition-&gt;32nd Edition</li>
+        <li>edition-&gt;43rd Edition</li>
+        <li>edition-&gt;52nd Edition</li>
+        <li>edition-&gt;57th Edition</li>
+        <li>jainistlessonIntro-&gt;This is my country, that is your country; these are the conceptions of narrow souls - to the liberal minded the whole world is a family. I want you to understand:</li>
+        <li>jainistlessonIntro-&gt;In happiness and suffering, in joy and grief, we should regard all creatures as we regard our own self. This teaches us that</li>
+        <li>jainistlessonIntro-&gt;Some foolish men declare that a creator made the world. The doctrine that the world was created is ill advised and should be rejected. If God created the world, where was he before the creation? These musings did teach me one thing:</li>
+        <li>jainistlessonIntro-&gt;By teaching the sacred Agamas on the [place_summary] [place_name], I realized that</li>
+        <li>jainistlessonIntro-&gt;May peace rule the universe; may peace rule in kingdoms and empires; may peace rule in states and in the lands of the potentates; may peace rule in the house of friends and may peace also rule in the house of enemies. In peace you will realize that</li>
+        <li>jainistlessonIntro-&gt;We preach and practice brotherhood — not only of man but of all living beings — not on Sundays only but on all the days of the week. We believe in the law of universal justice. We preach that</li>
+        <li>jainistlessonIntro-&gt;If a person's mind is controlled by forces of revenge and jealousy, it cannot express love and sympathy. One thing will become increasingly clear then: that</li>
+        <li>jainistlessonIntro-&gt;A man is seated on top of a tree in the midst of a burning forest. He sees all living beings perish. But he doesn’t realize that the same fate is soon to overtake him also. That man is a fool. He needs to realize that</li>
+        <li>jainistlessonIntro-&gt;Attachment and aversion are the root cause of karma, and karma originates from infatuation. Karma is the root cause of birth and death, and these are said to be the source of misery. None can escape the effect of their own past karma. Once you free yourself from attachment you will see that</li>
+        <li>jainlessonReinforcement-&gt;Live and allow others to live; hurt no one; life is dear to all living beings.</li>
+        <li>jainlessonReinforcement-&gt;By sincerity, a man gains physical, mental and linguistic straightforwardness, and harmonious tendency; that is, congruence of speech and action.</li>
+        <li>jainlessonReinforcement-&gt;All souls are equal and alike and have the similar nature and qualities.</li>
+        <li>jainlessonReinforcement-&gt;Start the practice of self-control with some penance; begin with fasting.</li>
+        <li>jainlessonReinforcement-&gt;The nature of things is dharma.</li>
+        <li>jainlessonReinforcement-&gt;One who neglects or disregards the existence of earth, air, fire, water and vegetation disregards his own existence which is entwined with them.</li>
+        <li>jainlessonReinforcement-&gt;Soul is the central point of spiritual discipline.</li>
+        <li>jainlessonReinforcement-&gt;Eating constitutes the greatest obstacle to self-control; it gives rise to indolence.</li>
+        <li>lessonReinforcement-&gt;No one can argue with that.</li>
+    -->
+    <AM_JainistDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_jainistlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_jainlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], [revision] [book]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], [revision] [book], [edition]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], aus dem Gedächtnis überlieferte Sutras</li>
+        <li>revision-&gt;Deutung</li>
+        <li>revision-&gt;überlieferte Meditationen anhand</li>
+        <li>revision-&gt;theologische Betrachtungen</li>
+        <li>revision-&gt;Reflexion</li>
+        <li>revision-&gt;Grübeleien anhand</li>
+        <li>book-&gt;der Lehren Mahaviras</li>
+        <li>book-&gt;der Agamas</li>
+        <li>book-&gt;der gesammelten Sutras</li>
+        <li>book-&gt;der Purvas</li>
+        <li>edition-&gt;32. Auflage</li>
+        <li>edition-&gt;43. Auflage</li>
+        <li>edition-&gt;52. Auflage</li>
+        <li>edition-&gt;57. Auflage</li>
+        <li>jainistlessonIntro-&gt;Dies ist mein Land, das ist dein Land: So denken engstirnige Seelen. Für die Großherzigen ist die ganze Welt eine Familie. Du sollst verstehen, dass</li>
+        <li>jainistlessonIntro-&gt;In Glück und Leid, in Freude und Kummer sollten wir alle Geschöpfe so betrachten wie uns selbst. Das lehrt uns, dass</li>
+        <li>jainistlessonIntro-&gt;Manche törichten Menschen behaupten, ein Schöpfer habe die Welt gemacht. Die Lehre von der Erschaffung der Welt ist unklug und sollte verworfen werden. Wenn Gott die Welt erschuf, wo war er dann vor der Schöpfung? Diese Überlegungen lehrten mich, dass</li>
+        <li>jainistlessonIntro-&gt;Als ich in [place_name] die heiligen Agamas lehrte, erkannte ich, dass</li>
+        <li>jainistlessonIntro-&gt;Möge Friede das Universum regieren; möge Friede in Königreichen und Imperien herrschen; möge Friede in den Staaten und den Ländern der Mächtigen herrschen; möge Friede im Haus der Freunde herrschen und ebenso im Haus der Feinde. Im Frieden wirst du erkennen, dass</li>
+        <li>jainistlessonIntro-&gt;Wir predigen und leben Brüderlichkeit – nicht nur unter Menschen, sondern unter allen Lebewesen, und nicht nur am Sonntag, sondern an jedem Tag der Woche. Wir glauben an das Gesetz der universellen Gerechtigkeit. Wir predigen, dass</li>
+        <li>jainistlessonIntro-&gt;Wird der Geist eines Menschen von Rache und Eifersucht beherrscht, kann er weder Liebe noch Mitgefühl ausdrücken. Dann wird immer klarer werden, dass</li>
+        <li>jainistlessonIntro-&gt;Ein Mann sitzt inmitten eines brennenden Waldes auf einem Baum. Er sieht alle Lebewesen umkommen. Doch er begreift nicht, dass dasselbe Schicksal bald auch ihn ereilt. Dieser Mann ist ein Narr. Er muss erkennen, dass</li>
+        <li>jainistlessonIntro-&gt;Anhaftung und Abneigung sind die Wurzel des Karmas, und Karma entspringt der Verblendung. Karma ist die Wurzel von Geburt und Tod, und diese gelten als Quelle des Elends. Niemand entkommt den Folgen des eigenen vergangenen Karmas. Hast du dich von der Anhaftung befreit, wirst du sehen, dass</li>
+        <li>jainlessonReinforcement-&gt;Lebe und lass andere leben; verletze niemanden; allen Lebewesen ist ihr Leben lieb.</li>
+        <li>jainlessonReinforcement-&gt;Durch Aufrichtigkeit gewinnt der Mensch körperliche, geistige und sprachliche Geradlinigkeit und Harmonie, also die Übereinstimmung von Wort und Tat.</li>
+        <li>jainlessonReinforcement-&gt;Alle Seelen sind gleich und haben dieselbe Natur und dieselben Eigenschaften.</li>
+        <li>jainlessonReinforcement-&gt;Beginne die Übung der Selbstbeherrschung mit einer Buße; beginne mit dem Fasten.</li>
+        <li>jainlessonReinforcement-&gt;Die Natur der Dinge ist Dharma.</li>
+        <li>jainlessonReinforcement-&gt;Wer das Dasein von Erde, Luft, Feuer, Wasser und Pflanzen missachtet, missachtet das eigene Dasein, das mit ihnen verwoben ist.</li>
+        <li>jainlessonReinforcement-&gt;Die Seele ist der Mittelpunkt der spirituellen Disziplin.</li>
+        <li>jainlessonReinforcement-&gt;Das Essen ist das größte Hindernis für die Selbstbeherrschung; es macht träge.</li>
+        <li>lessonReinforcement-&gt;Dem kann niemand widersprechen.</li>
+    </AM_JainistDescription.rules.rulesStrings>
+
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_sikhlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_sikhlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s [revision] of the [book]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s [revision] of the [book], [edition]</li>
+        <li>revision-&gt;writings</li>
+        <li>revision-&gt;contemplations</li>
+        <li>revision-&gt;theological debates</li>
+        <li>revision-&gt;pondering</li>
+        <li>revision-&gt;meditation</li>
+        <li>book-&gt;Guru Granth Sahib</li>
+        <li>book-&gt;Sarbloh Granth</li>
+        <li>book-&gt;Adi Sri Granth Sahib</li>
+        <li>book-&gt;Dasam Granth</li>
+        <li>edition-&gt;2nd Edition</li>
+        <li>edition-&gt;13th Edition</li>
+        <li>edition-&gt;38th Edition</li>
+        <li>edition-&gt;49th Edition</li>
+        <li>sikhlessonIntro-&gt;Truth is the highest of all virtues, but higher than truth is true conduct. I want you to understand:</li>
+        <li>sikhlessonIntro-&gt;The fool indulges in sensual pleasures which in the end lead to pain. Easy and sinful life is the Cause of diseases. This teaches us that</li>
+        <li>sikhlessonIntro-&gt;Neither do I call myself good nor I see any one bad. These contemplations did teach me one thing:</li>
+        <li>sikhlessonIntro-&gt;By teaching the sacred words of the Guru Granth Sahib on the [place_summary] [place_name], I realized that</li>
+        <li>sikhlessonIntro-&gt;In this life our actions are the ink and mind the paper, we inscribe on it the two writings of good and evil. In time you will realize that</li>
+        <li>sikhlessonIntro-&gt;When the mind is not pure, what is the good of practicing outward cleanliness? We preach that</li>
+        <li>sikhlessonIntro-&gt;There is only one air, earth and only one light of the God in each being. One thing will become increasingly clear then: that</li>
+        <li>sikhlessonIntro-&gt;The word (Shabad) is the Guru, And the mind attuned to the Shabad is the disciple. He needs to realize that</li>
+        <li>sikhlessonIntro-&gt;For the sake of wealth, the mortals become servants and thieves. But it goes not with them and remains behind for another. Once you free yourself from material attachment you will see that</li>
+        <li>sikhlessonReinforcement-&gt;The glories are in the Lord’s own hand. He blesses those with whom He is pleased.</li>
+        <li>sikhlessonReinforcement-&gt;He alone is a wise man, who gains spiritual knowledge through meditation upon the divine virtues.</li>
+        <li>sikhlessonReinforcement-&gt;Every one say that the Lord is one, but each one is engrossed in ego and pride.</li>
+        <li>sikhlessonReinforcement-&gt;If he who plays the tyrant, is honoured, then deem it to be the surest sign of the Dark Age.</li>
+        <li>sikhlessonReinforcement-&gt;A saint is better off without bathing. A thief is always a thief whether he bathes in sacred waters, or not.</li>
+        <li>sikhlessonReinforcement-&gt;We are men of but one breath and know not the appointed time and moment of our departure from this world.</li>
+        <li>sikhlessonReinforcement-&gt;Meet the Lord through contemplation and your anxieties will be dispelled.</li>
+        <li>sikhlessonReinforcement-&gt;When man abandons desire, then alone does he become a true renouncer.</li>
+        <li>lessonReinforcement-&gt;No one can argue with that.</li>
+    -->
+    <AM_SikhDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_sikhlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_sikhlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], [revision] zum [book]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], [revision] zum [book], [edition]</li>
+        <li>revision-&gt;Schriften</li>
+        <li>revision-&gt;Betrachtungen</li>
+        <li>revision-&gt;theologische Debatten</li>
+        <li>revision-&gt;Überlegungen</li>
+        <li>revision-&gt;Meditationen</li>
+        <li>book-&gt;Guru Granth Sahib</li>
+        <li>book-&gt;Sarbloh Granth</li>
+        <li>book-&gt;Adi Sri Granth Sahib</li>
+        <li>book-&gt;Dasam Granth</li>
+        <li>edition-&gt;2. Auflage</li>
+        <li>edition-&gt;13. Auflage</li>
+        <li>edition-&gt;38. Auflage</li>
+        <li>edition-&gt;49. Auflage</li>
+        <li>sikhlessonIntro-&gt;Wahrheit ist die höchste aller Tugenden, doch höher als die Wahrheit steht das wahrhaftige Handeln. Du sollst verstehen, dass</li>
+        <li>sikhlessonIntro-&gt;Der Narr gibt sich sinnlichen Freuden hin, die am Ende zu Schmerz führen. Ein bequemes und sündiges Leben ist die Ursache von Krankheiten. Das lehrt uns, dass</li>
+        <li>sikhlessonIntro-&gt;Weder nenne ich mich gut, noch sehe ich jemanden als schlecht an. Diese Betrachtungen lehrten mich, dass</li>
+        <li>sikhlessonIntro-&gt;Als ich in [place_name] die heiligen Worte des Guru Granth Sahib lehrte, erkannte ich, dass</li>
+        <li>sikhlessonIntro-&gt;In diesem Leben sind unsere Taten die Tinte und der Geist das Papier, und darauf schreiben wir die beiden Schriften von Gut und Böse. Mit der Zeit wirst du erkennen, dass</li>
+        <li>sikhlessonIntro-&gt;Was nützt äußere Sauberkeit, wenn der Geist nicht rein ist? Wir predigen, dass</li>
+        <li>sikhlessonIntro-&gt;Es gibt nur eine Luft, eine Erde und nur ein Licht Gottes in jedem Wesen. Dann wird immer klarer werden, dass</li>
+        <li>sikhlessonIntro-&gt;Das Wort (Shabad) ist der Guru, und der auf das Shabad eingestimmte Geist ist der Schüler. Er muss erkennen, dass</li>
+        <li>sikhlessonIntro-&gt;Um des Reichtums willen werden die Sterblichen zu Dienern und Dieben. Doch er geht nicht mit ihnen, sondern bleibt für einen anderen zurück. Hast du dich von materieller Anhaftung befreit, wirst du sehen, dass</li>
+        <li>sikhlessonReinforcement-&gt;Die Herrlichkeit liegt in der Hand des Herrn. Er segnet jene, an denen er Gefallen findet.</li>
+        <li>sikhlessonReinforcement-&gt;Weise ist allein, wer durch Meditation über die göttlichen Tugenden spirituelles Wissen erlangt.</li>
+        <li>sikhlessonReinforcement-&gt;Alle sagen, der Herr sei einer, doch jeder ist in Ego und Stolz versunken.</li>
+        <li>sikhlessonReinforcement-&gt;Wird ein Tyrann geehrt, so gilt das als das sicherste Zeichen des Dunklen Zeitalters.</li>
+        <li>sikhlessonReinforcement-&gt;Ein Heiliger kommt auch ohne Bad aus. Ein Dieb bleibt immer ein Dieb, ob er nun in heiligem Wasser badet oder nicht.</li>
+        <li>sikhlessonReinforcement-&gt;Wir sind Menschen von nur einem Atemzug und kennen weder Zeit noch Stunde unseres Abschieds von dieser Welt.</li>
+        <li>sikhlessonReinforcement-&gt;Begegne dem Herrn in der Betrachtung, und deine Sorgen werden vertrieben.</li>
+        <li>sikhlessonReinforcement-&gt;Erst wenn der Mensch das Verlangen aufgibt, wird er zum wahren Entsagenden.</li>
+        <li>lessonReinforcement-&gt;Dem kann niemand widersprechen.</li>
+    </AM_SikhDescription.rules.rulesStrings>
+
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_mesoamericanlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_kemeticlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;fragment of a [edited] [book] found [museum]</li>
+        <li>edited-&gt;heavily edited</li>
+        <li>edited-&gt;poorly translated</li>
+        <li>edited-&gt;ruined</li>
+        <li>edited-&gt;forgotten</li>
+        <li>edited-&gt;recovered</li>
+        <li>book-&gt;Book of the Dead</li>
+        <li>book-&gt;papyrus</li>
+        <li>book-&gt;funerary text</li>
+        <li>museum-&gt;in the archeological museum of Kalthas IV</li>
+        <li>museum-&gt;in the black market of Irithir</li>
+        <li>museum-&gt;in the hold of an imperial ship from Sophiamunda</li>
+        <li>museum-&gt;in the Novo Mosteiro dos Jerónimos in Aracena VI</li>
+        <li>museum-&gt;in ancient ruins on Ticonderoga</li>
+        <li>museum-&gt;by an artifact hunter on Ilwaba</li>
+        <li>mesoamericanlessonIntro-&gt;O you young men of Shu of the morning, who have power over those who flash among the sun-folk, whose arms move about and whose heads sway to and fro, may I move about every day. Understand:</li>
+        <li>mesoamericanlessonIntro-&gt;Behold Osiris Ani the scribe who recordeth the holy offerings of all the gods, who saith:</li>
+        <li>mesoamericanlessonIntro-&gt;Hail all ye gods of the Temple of the Soul, who weigh heaven and earth in the balance, and who provide food and abundance of meat. They teach us one thing:</li>
+        <li>mesoamericanlessonIntro-&gt;The House of the Prince keepeth festival, and the sound of those who rejoice is in the mighty dwelling. The gods are glad when we realize that</li>
+        <li>mesoamericanlessonIntro-&gt;Behold Osiris, Qenna the merchant, who saith: "Homage to thee, in thy rising thou Tmu in thy crowns of beauty. Thou risest, thou risest, thou Ra shinest, thou shinest, at dawn of day. Preach that</li>
+        <li>mesoamericanlessonIntro-&gt;Homage to thee, O thou glorious Being, thou who art provided with all things. O Tmu-Heru-khuti, when thou risest in the horizon of heaven, a cry cometh out of the mouth of all peoples:</li>
+        <li>mesoamericanlessonIntro-&gt;I am Tmu-Khepera, who gave birth unto himself upon the thigh of his divine mother. Those who are in Nu are made wolves, and those who are among the godlike rulers are become. Realize that</li>
+        <li>mesoamericanlessonIntro-&gt;Hail, Bull of Amenta. I am brought unto thee, I am the oar of Ra wherewith he ferried over the aged ones; let me not be buried nor consumed. I thus declare:</li>
+        <li>kemeticlessonReinforcement-&gt;Hail, Tmu, grant thou unto me the sweet breath which is in thy two nostrils.</li>
+        <li>kemeticlessonReinforcement-&gt;Thou risest, O still heart! Thou shinest, O still heart!</li>
+        <li>kemeticlessonReinforcement-&gt;The blood of Isis, the charms of Isis, the power of Isis, are a protection unto me, the chief, and they crush that which I abhor.</li>
+        <li>kemeticlessonReinforcement-&gt;I am the soul of Ra, and the guide of the gods into the underworld. The souls come forth upon earth to do the will of their ka's.</li>
+        <li>kemeticlessonReinforcement-&gt;O Lord of Amentet, I am in thy presence. There is no sin in me.</li>
+        <li>kemeticlessonReinforcement-&gt;Hail, thou bearer of the sistrum, who comest forth from Nu, I have not spoken scornfully.</li>
+        <li>kemeticlessonReinforcement-&gt;Homage to you, O ye gods who live in your hall of Right and Truth, and who have no evil in your bodies.</li>
+        <li>kemeticlessonReinforcement-&gt;I have rested in Hemet, on the north of the field of the grasshoppers, wherein the holy mariners do purify themselves in the night season.</li>
+        <li>lessonReinforcement-&gt;No one can argue with that.</li>
+    -->
+    <AM_KemeticDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_mesoamericanlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_kemeticlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;Fragment eines [edited] [book], gefunden [museum]</li>
+        <li>edited-&gt;stark bearbeiteten</li>
+        <li>edited-&gt;schlecht übersetzten</li>
+        <li>edited-&gt;beschädigten</li>
+        <li>edited-&gt;vergessenen</li>
+        <li>edited-&gt;wiederentdeckten</li>
+        <li>book-&gt;Totenbuchs</li>
+        <li>book-&gt;Papyrus</li>
+        <li>book-&gt;Grabtextes</li>
+        <li>museum-&gt;im archäologischen Museum von Kalthas IV</li>
+        <li>museum-&gt;auf dem Schwarzmarkt von Irithir</li>
+        <li>museum-&gt;im Frachtraum eines imperialen Schiffs aus Sophiamunda</li>
+        <li>museum-&gt;im Novo Mosteiro dos Jerónimos auf Aracena VI</li>
+        <li>museum-&gt;in antiken Ruinen auf Ticonderoga</li>
+        <li>museum-&gt;von einem Artefaktjäger auf Ilwaba</li>
+        <li>mesoamericanlessonIntro-&gt;O ihr jungen Männer des Schu des Morgens, die ihr Macht habt über jene, die unter dem Sonnenvolk aufblitzen, deren Arme sich regen und deren Köpfe hin und her wiegen, möge ich mich jeden Tag regen. Versteht, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Seht Osiris Ani, den Schreiber, der die heiligen Opfergaben aller Götter verzeichnet und der spricht, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Heil euch, all ihr Götter des Tempels der Seele, die ihr Himmel und Erde auf der Waage wiegt und Speise und Fleisch im Überfluss spendet. Sie lehren uns, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Das Haus des Fürsten begeht das Fest, und der Klang der Jubelnden erfüllt die mächtige Wohnstatt. Die Götter freuen sich, wenn wir erkennen, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Seht Osiris, Qenna den Händler, der spricht: "Huldigung dir bei deinem Aufgang, du Tmu in deinen Kronen der Schönheit. Du steigst empor, du steigst empor, du Ra leuchtest, du leuchtest im Morgengrauen. Predigt, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Huldigung dir, o du herrliches Wesen, das du mit allen Dingen versehen bist. O Tmu-Heru-khuti, wenn du am Horizont des Himmels aufsteigst, ruft es aus dem Mund aller Völker, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Ich bin Tmu-Khepera, der sich selbst gebar auf dem Schenkel seiner göttlichen Mutter. Die in Nu sind, wurden zu Wölfen, und die unter den gottgleichen Herrschern sind, sind geworden. Erkennt, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Heil dir, Stier von Amenta. Ich werde zu dir gebracht, ich bin das Ruder des Ra, mit dem er die Alten übersetzte; lass mich nicht begraben noch verzehrt werden. So verkünde ich, dass</li>
+        <li>kemeticlessonReinforcement-&gt;Heil dir, Tmu, gewähre mir den süßen Atem, der in deinen beiden Nasenlöchern ist.</li>
+        <li>kemeticlessonReinforcement-&gt;Du steigst empor, o stilles Herz! Du leuchtest, o stilles Herz!</li>
+        <li>kemeticlessonReinforcement-&gt;Das Blut der Isis, der Zauber der Isis, die Macht der Isis sind ein Schutz für mich, das Oberhaupt, und sie zermalmen, was ich verabscheue.</li>
+        <li>kemeticlessonReinforcement-&gt;Ich bin die Seele des Ra und der Führer der Götter in die Unterwelt. Die Seelen kommen hervor auf die Erde, um den Willen ihrer Kas zu tun.</li>
+        <li>kemeticlessonReinforcement-&gt;O Herr von Amentet, ich stehe vor dir. Es ist keine Sünde in mir.</li>
+        <li>kemeticlessonReinforcement-&gt;Heil dir, du Träger des Sistrums, der du aus Nu hervorkommst, ich habe nicht verächtlich gesprochen.</li>
+        <li>kemeticlessonReinforcement-&gt;Huldigung euch, o ihr Götter, die ihr in eurer Halle des Rechts und der Wahrheit wohnt und nichts Böses in euren Leibern habt.</li>
+        <li>kemeticlessonReinforcement-&gt;Ich habe in Hemet geruht, im Norden des Feldes der Heuschrecken, wo sich die heiligen Seefahrer zur Nachtzeit reinigen.</li>
+        <li>lessonReinforcement-&gt;Dem kann niemand widersprechen.</li>
+    </AM_KemeticDescription.rules.rulesStrings>
+
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_steampunklessonIntro] [r_lesson]. [r_lessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s [book] on [concept]</li>
+        <li>book-&gt;lecture</li>
+        <li>book-&gt;letter</li>
+        <li>book-&gt;studies</li>
+        <li>book-&gt;encyclopedia</li>
+        <li>book-&gt;critique</li>
+        <li>concept-&gt;ancient technologies</li>
+        <li>concept-&gt;the resurgence of the past</li>
+        <li>concept-&gt;the steam engine</li>
+        <li>concept-&gt;the neo-Victorian era</li>
+        <li>concept-&gt;the analytical AI</li>
+        <li>concept-&gt;the Brass Chronicles</li>
+        <li>steampunklessonIntro-&gt;The perfection of the ceramic heat cell and flameless combustion ushered in an era of invention and creativity in the early days of space exploration. The great philosophers of that era taught us that</li>
+        <li>steampunklessonIntro-&gt;As we all know, the Caloric Porous Structure Cell -CPSC-, is a ceramic device to burn a fuel without flame, converting the thermal energy to mechanical work. Its refinement ushered in an era of technological wonders, with its greatest philosophers preaching that</li>
+        <li>steampunklessonIntro-&gt;There is a lot to be learned of the past, specially of that particular period in the 22nd century. It teaches us one thing:</li>
+        <li>steampunklessonIntro-&gt;Some argue that it was the refinement of modern steam technology that led to a period of technological wonders in the mid 22nd century. Others say it was pure nostalgia for a past that never was. The mainstream sentiment among people in that era was that</li>
+        <li>steampunklessonIntro-&gt;Let's face it: humanity was drowning on its own refuse. Polluting energy sources were choking us into extinction. The ceramic heat cell ended all that, providing a fuel source with very low emissions. This affected everything, from science to philosophy, with the mainstream philosophical currents postulating that</li>
+        <li>steampunklessonIntro-&gt;The perfection of flameless combustion on the 22nd century was revolutionary. Society was shook to its core, and great philosophers arose that taught us that</li>
+        <li>lessonReinforcement-&gt;No one can argue with that.</li>
+    -->
+    <AM_SteampunkRevivalDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_steampunklessonIntro] [r_lesson]. [r_lessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], [book] über [concept]</li>
+        <li>book-&gt;Vorlesung</li>
+        <li>book-&gt;Brief</li>
+        <li>book-&gt;Studien</li>
+        <li>book-&gt;Enzyklopädie</li>
+        <li>book-&gt;Streitschrift</li>
+        <li>concept-&gt;antike Technologien</li>
+        <li>concept-&gt;das Wiederaufleben der Vergangenheit</li>
+        <li>concept-&gt;die Dampfmaschine</li>
+        <li>concept-&gt;das neoviktorianische Zeitalter</li>
+        <li>concept-&gt;die analytische KI</li>
+        <li>concept-&gt;die Messingchroniken</li>
+        <li>steampunklessonIntro-&gt;Die Vollendung der Keramik-Wärmezelle und der flammenlosen Verbrennung läutete in den frühen Tagen der Raumfahrt ein Zeitalter der Erfindungen und der Kreativität ein. Die großen Philosophen jener Zeit lehrten uns, dass</li>
+        <li>steampunklessonIntro-&gt;Wie wir alle wissen, ist die Kalorische Porenstrukturzelle – kurz KPSZ – ein Keramikgerät, das Brennstoff ohne Flamme verbrennt und die Wärme in mechanische Arbeit umwandelt. Ihre Verfeinerung läutete ein Zeitalter technischer Wunder ein, dessen größte Philosophen predigten, dass</li>
+        <li>steampunklessonIntro-&gt;Aus der Vergangenheit lässt sich viel lernen, besonders aus jener Zeit im 22. Jahrhundert. Sie lehrt uns, dass</li>
+        <li>steampunklessonIntro-&gt;Manche meinen, die Verfeinerung der modernen Dampftechnik habe Mitte des 22. Jahrhunderts zu einer Zeit technischer Wunder geführt. Andere sagen, es sei reine Sehnsucht nach einer Vergangenheit gewesen, die es nie gab. Die meisten Menschen jener Zeit waren der Meinung, dass</li>
+        <li>steampunklessonIntro-&gt;Seien wir ehrlich: Die Menschheit ertrank in ihrem eigenen Müll. Schmutzige Energiequellen würgten uns bis kurz vor die Ausrottung. Die Keramik-Wärmezelle machte dem ein Ende und lieferte Energie mit sehr geringen Emissionen. Das veränderte alles, von der Wissenschaft bis zur Philosophie, deren wichtigste Strömungen postulierten, dass</li>
+        <li>steampunklessonIntro-&gt;Die Vollendung der flammenlosen Verbrennung im 22. Jahrhundert war revolutionär. Die Gesellschaft wurde in ihren Grundfesten erschüttert, und große Philosophen traten auf, die uns lehrten, dass</li>
+        <li>lessonReinforcement-&gt;Dem kann niemand widersprechen.</li>
+    </AM_SteampunkRevivalDescription.rules.rulesStrings>
+
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_corsairlessonIntro] [r_lesson]. [r_lessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull]'s [book] on [concept]</li>
+        <li>book-&gt;speech</li>
+        <li>book-&gt;eloquent speech</li>
+        <li>book-&gt;rant</li>
+        <li>book-&gt;tirade</li>
+        <li>book-&gt;diatribe</li>
+        <li>concept-&gt;pillaging</li>
+        <li>concept-&gt;stealing from the weak</li>
+        <li>concept-&gt;raiding</li>
+        <li>concept-&gt;walking the plank</li>
+        <li>concept-&gt;scurvy</li>
+        <li>concept-&gt;the Brass Chronicles</li>
+        <li>corsairlessonIntro-&gt;"Pillagin', shoutin' an' slashin' — that be how we sail! May she always be swabbin' an' riggin'." Our captain taught us that</li>
+        <li>corsairlessonIntro-&gt;"A wise knave keeps only comp'ny with a pox-ridden rascal an' a grungy anchor." The boss preached that</li>
+        <li>corsairlessonIntro-&gt;"Bucket o' bladder stench, ye blaggard! Did ye dance a jig on me scabbard?" - the captain said. Strife taught us one thing:</li>
+        <li>corsairlessonIntro-&gt;"Begad! Why be they screamin' so cockeredly? I be broadsidin' on their bowspirit like a whoreson seadog!". The insane ramblings from the boss made us understand that</li>
+        <li>corsairlessonIntro-&gt;"Damnation seize me soul if I give ye quarters, or take any from ye." The courage of the captain was showing us that</li>
+        <li>corsairlessonIntro-&gt;"I'm yer knave, an' yer me kraken. For real, that be!." We didn't understand what the boss meant, but we were confident in the knowledge that</li>
+        <li>lessonReinforcement-&gt;No one can argue with that.</li>
+    -->
+    <AM_CorsairDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_corsairlessonIntro] [r_lesson]. [r_lessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;[founder_nameFull], [book] über [concept]</li>
+        <li>book-&gt;Rede</li>
+        <li>book-&gt;wortgewaltige Rede</li>
+        <li>book-&gt;Schimpfrede</li>
+        <li>book-&gt;Tirade</li>
+        <li>book-&gt;Schmährede</li>
+        <li>concept-&gt;das Plündern</li>
+        <li>concept-&gt;das Bestehlen der Schwachen</li>
+        <li>concept-&gt;das Überfallen</li>
+        <li>concept-&gt;den Gang über die Planke</li>
+        <li>concept-&gt;Skorbut</li>
+        <li>concept-&gt;die Messingchroniken</li>
+        <li>corsairlessonIntro-&gt;"Plündern, brüllen un' metzeln – so segeln wir! Möge sie immer geschrubbt un' getakelt sein." Unser Kapitän lehrte uns, dass</li>
+        <li>corsairlessonIntro-&gt;"Ein weiser Schurke umgibt sich nur mit 'nem pockigen Halunken un' 'nem dreckigen Anker." Der Boss predigte, dass</li>
+        <li>corsairlessonIntro-&gt;"Du Eimer voll Blasengestank, du Lump! Haste auf meiner Schwertscheide 'n Tänzchen aufgeführt?", sagte der Kapitän. Der Kampf lehrte uns, dass</li>
+        <li>corsairlessonIntro-&gt;"Potzblitz! Warum kreischen die denn so großmäulig? Ich geb ihr'm Bugspriet 'ne Breitseite wie 'n verfluchter Seebär!" Das irre Gefasel vom Boss machte uns klar, dass</li>
+        <li>corsairlessonIntro-&gt;"Verdammnis über meine Seele, wenn ich euch Pardon gebe oder welchen von euch annehme." Der Mut des Kapitäns zeigte uns, dass</li>
+        <li>corsairlessonIntro-&gt;"Ich bin dein Schurke, un' du bist mein Krake. Ehrlich wahr!" Wir verstanden nicht, was der Boss meinte, aber wir wussten ganz genau, dass</li>
+        <li>lessonReinforcement-&gt;Dem kann niemand widersprechen.</li>
+    </AM_CorsairDescription.rules.rulesStrings>
+
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_neolithiclessonIntro] [r_lesson]. [r_lessonReinforcement]"</li>
+        <li>neolithiclessonIntro-&gt;As we huddled shivering over the meager campfire, our dearest shaman taught us that</li>
+        <li>neolithiclessonIntro-&gt;We had been hunting the mammoth worm for days now, our spears' tips glistening with the recently applied poison. The chieftain urged us to hurry, reminding us that</li>
+        <li>neolithiclessonIntro-&gt;The whole wall of the cave showed the history of our people. Strife taught us one thing:</li>
+        <li>neolithiclessonIntro-&gt;The foolish ambition and carelessness of those who came before made us understand that</li>
+        <li>neolithiclessonIntro-&gt;We were content with our simple lives of gathering and hunting, with little need for the extravagant luxuries of our ancestors. The courage of the elders was showing us that</li>
+        <li>neolithiclessonIntro-&gt;There were some in out tribe who wanted to go beyond, explore and expand into a new settlement, but we were confident in the knowledge that</li>
+        <li>neolithiclessonIntro-&gt;Of course, we had seen the grotesque ruins of those who came before, and the elders have always taught us that it was their thirst for power that brought the downfall of their once mighty cities. By seeing their ruins we are emboldened in our knowledge that</li>
+        <li>neolithiclessonIntro-&gt;Our traditions speak of the Great Fire that engulfed the world. Of terrible weapons that burned brighter than any fire, and how everything perished in an abominable conflagration. Only few survived: those who were able to exploit their knowledge that</li>
+        <li>lessonReinforcement-&gt;Legends about our struggles will be told around campfires for many years to come.</li>
+    -->
+    <AM_NeolithicDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_neolithiclessonIntro] [r_lesson]. [r_lessonReinforcement]"</li>
+        <li>neolithiclessonIntro-&gt;Als wir zitternd um das karge Lagerfeuer kauerten, lehrte uns unser geliebter Schamane, dass</li>
+        <li>neolithiclessonIntro-&gt;Seit Tagen jagten wir den Mammutwurm, und unsere Speerspitzen glänzten vom frisch aufgetragenen Gift. Der Häuptling trieb uns zur Eile an und erinnerte uns daran, dass</li>
+        <li>neolithiclessonIntro-&gt;Die ganze Höhlenwand zeigte die Geschichte unseres Volkes. Der Kampf lehrte uns, dass</li>
+        <li>neolithiclessonIntro-&gt;Der törichte Ehrgeiz und der Leichtsinn jener, die vor uns kamen, machten uns klar, dass</li>
+        <li>neolithiclessonIntro-&gt;Wir waren zufrieden mit unserem einfachen Leben als Jäger und Sammler und brauchten den verschwenderischen Luxus unserer Ahnen nicht. Der Mut der Ältesten zeigte uns, dass</li>
+        <li>neolithiclessonIntro-&gt;Manche in unserem Stamm wollten weiterziehen, erkunden und eine neue Siedlung gründen, doch wir wussten ganz genau, dass</li>
+        <li>neolithiclessonIntro-&gt;Natürlich hatten wir die grotesken Ruinen jener gesehen, die vor uns kamen, und die Ältesten lehrten uns stets, dass ihr Durst nach Macht ihre einst mächtigen Städte zu Fall brachte. Der Anblick ihrer Ruinen bestärkt uns in dem Wissen, dass</li>
+        <li>neolithiclessonIntro-&gt;Unsere Überlieferungen erzählen vom Großen Feuer, das die Welt verschlang. Von schrecklichen Waffen, die heller brannten als jedes Feuer, und davon, wie alles in einer entsetzlichen Feuersbrunst unterging. Nur wenige überlebten: jene, die sich das Wissen zunutze machten, dass</li>
+        <li>lessonReinforcement-&gt;Noch viele Jahre lang wird man sich an Lagerfeuern Legenden über unsere Kämpfe erzählen.</li>
+    </AM_NeolithicDescription.rules.rulesStrings>
+
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_scavengerlessonIntro] [r_lesson]. [r_lessonReinforcement]"</li>
+        <li>scavengerlessonIntro-&gt;The ruins of ancient civilizations were ripe for the taking. This taught us that</li>
+        <li>scavengerlessonIntro-&gt;Our leader taught us how to convert useless scrap into wondrous creations, reminding us that</li>
+        <li>scavengerlessonIntro-&gt;The whole planet was poor in resources, so we had to adapt, and use whatever scraps of ancient technology were lying around. Strife taught us one thing:</li>
+        <li>scavengerlessonIntro-&gt;The foolish ambition and carelessness of those who came before made us understand that</li>
+        <li>scavengerlessonIntro-&gt;We were content with our simple lives of scavenging, with little need for the extravagant luxuries of our ancestors. Our fight for survival was showing us that</li>
+        <li>scavengerlessonIntro-&gt;The wilderness around our settlement was devoid of natural resources, but we were confident in the knowledge that</li>
+        <li>scavengerlessonIntro-&gt;Of course, we had seen the grotesque ruins of those who came before, and we quickly raided them for scrap. By seeing their ruins we are emboldened in our knowledge that</li>
+        <li>scavengerlessonIntro-&gt;Only those who can repurpose the ancient technology of those who came before will survive: those who are able to exploit their knowledge that</li>
+        <li>lessonReinforcement-&gt;In the end, we will adapt and survive, like we've always done.</li>
+    -->
+    <AM_ScavengerDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_scavengerlessonIntro] [r_lesson]. [r_lessonReinforcement]"</li>
+        <li>scavengerlessonIntro-&gt;Die Ruinen antiker Zivilisationen warteten nur darauf, geplündert zu werden. Das lehrte uns, dass</li>
+        <li>scavengerlessonIntro-&gt;Unser Anführer lehrte uns, nutzlosen Schrott in wundersame Schöpfungen zu verwandeln, und erinnerte uns daran, dass</li>
+        <li>scavengerlessonIntro-&gt;Der ganze Planet war arm an Rohstoffen, also mussten wir uns anpassen und jeden Rest antiker Technik nutzen, der herumlag. Der Kampf lehrte uns, dass</li>
+        <li>scavengerlessonIntro-&gt;Der törichte Ehrgeiz und der Leichtsinn jener, die vor uns kamen, machten uns klar, dass</li>
+        <li>scavengerlessonIntro-&gt;Wir waren zufrieden mit unserem einfachen Plündererleben und brauchten den verschwenderischen Luxus unserer Ahnen nicht. Unser Überlebenskampf zeigte uns, dass</li>
+        <li>scavengerlessonIntro-&gt;In der Wildnis um unsere Siedlung gab es keine natürlichen Rohstoffe, doch wir wussten ganz genau, dass</li>
+        <li>scavengerlessonIntro-&gt;Natürlich hatten wir die grotesken Ruinen jener gesehen, die vor uns kamen, und wir schlachteten sie rasch für Schrott aus. Der Anblick ihrer Ruinen bestärkt uns in dem Wissen, dass</li>
+        <li>scavengerlessonIntro-&gt;Nur wer die antike Technik jener umnutzen kann, die vor uns kamen, wird überleben: wer sich das Wissen zunutze macht, dass</li>
+        <li>lessonReinforcement-&gt;Am Ende werden wir uns anpassen und überleben, so wie wir es immer getan haben.</li>
+    </AM_ScavengerDescription.rules.rulesStrings>
+
+    <!-- EN:
+        <li>alienistBasis   -&gt;When Humanity left its home planet, it found no alien life. A lonely Universe filled with nothing but unthinking matter.</li>
+        <li>alienistBasis   -&gt;If we are not alone in the Universe, our neighbours are certainly too far away to affect us. We have found no new life beyond the one we carried from Old Earth.</li>
+        <li>alienistBasis   -&gt;Humanity has found no "true" alien life in the Universe. No strange new creatures beyond simple, unicellular bacteria in the deepest oceanic trenches and a few self-replicating amino acids in some remote asteroid belt.</li>
+        <li>alienistBasis   -&gt;Upon leaving Earth, we stumbled upon a hostile Universe devoid of all life but our own.</li>
+        <li>alienistFact    -&gt;This didn't stop our ancestors from creating new beings. Exotic, alien life derived from terrestrial genomes to populate the myriad worlds of human space.</li>
+        <li>alienistFact    -&gt;Our ingenuity, however, was far greater. We twisted and tangled the genetic strains carried by our forefathers from Earth, turning ancient breeds into new, wondrous creatures.</li>
+        <li>alienistFact    -&gt;Human creativity was not to be shackled by this unfortunate constraint, and we warped the ancient genomes of Earth creatures into all sorts of new animals. Amazing creations.</li>
+        <li>alienistFact    -&gt;However, playing God is what humans excel at. Like versatile clay we molded the ancient genelines into astonishing new creatures. Genetic marvels to populate an empty Universe.</li>
+        <li>alienistProphecy-&gt;[itIsSaid] we will learn more about these creatures, and we will unlock secrets that will allow us to prosper on the Rim.</li>
+        <li>itIsSaid-&gt;With careful experimentation,</li>
+        <li>itIsSaid-&gt;Either through technology or more arcane means</li>
+        <li>itIsSaid-&gt;Many techniques behind their creation have been lost with time, but in time</li>
+    -->
+    <AM_AlienismDescription.rules.rulesStrings>
+        <li>alienistBasis-&gt;Als die Menschheit ihren Heimatplaneten verließ, fand sie kein außerirdisches Leben. Ein einsames Universum, gefüllt mit nichts als geistloser Materie.</li>
+        <li>alienistBasis-&gt;Wenn wir im Universum nicht allein sind, dann sind unsere Nachbarn sicherlich zu weit weg, um uns zu beeinflussen. Wir haben kein neues Leben gefunden außer dem, das wir von der alten Erde mitbrachten.</li>
+        <li>alienistBasis-&gt;Die Menschheit hat im Universum kein "echtes" außerirdisches Leben gefunden. Keine seltsamen neuen Kreaturen außer einfachen, einzelligen Bakterien in den tiefsten Meeresgräben und ein paar sich selbst replizierenden Aminosäuren in irgendeinem abgelegenen Asteroidengürtel.</li>
+        <li>alienistBasis-&gt;Als wir die Erde verließen, stießen wir auf ein feindseliges Universum, in dem es kein Leben gab außer unserem eigenen.</li>
+        <li>alienistFact-&gt;Das hielt unsere Vorfahren nicht davon ab, neue Wesen zu erschaffen. Exotisches, fremdartiges Leben, abgeleitet aus irdischen Genomen, um die unzähligen Welten des menschlichen Raums zu bevölkern.</li>
+        <li>alienistFact-&gt;Unser Einfallsreichtum aber war weit größer. Wir verdrehten und verflochten die Erblinien, die unsere Vorväter von der Erde mitgebracht hatten, und machten aus uralten Rassen neue, wundersame Kreaturen.</li>
+        <li>alienistFact-&gt;Die menschliche Kreativität ließ sich von dieser bedauerlichen Einschränkung nicht fesseln, und wir verzerrten die uralten Genome irdischer Geschöpfe zu allerlei neuen Tieren. Erstaunliche Schöpfungen.</li>
+        <li>alienistFact-&gt;Gott zu spielen ist jedoch das, was Menschen am besten können. Wie formbaren Ton kneteten wir die uralten Genlinien zu verblüffenden neuen Kreaturen. Genetische Wunder, um ein leeres Universum zu bevölkern.</li>
+        <li>alienistProphecy-&gt;[itIsSaid], dass wir mehr über diese Kreaturen lernen und Geheimnisse lüften werden, die uns in den Randwelten gedeihen lassen.</li>
+        <li>itIsSaid-&gt;Sorgfältige Experimente werden dafür sorgen</li>
+        <li>itIsSaid-&gt;Ob durch Technik oder geheimnisvollere Mittel, wir sind überzeugt</li>
+        <li>itIsSaid-&gt;Viele Techniken ihrer Erschaffung sind mit der Zeit verloren gegangen, doch wir vertrauen darauf</li>
+    </AM_AlienismDescription.rules.rulesStrings>
+
+    <!-- EN:
+        <li>lesson(priority=-1)-&gt;stuff happens</li>
+        <li>r_pattern-&gt;"[r_mesoamericanlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_mesoamericanlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;fragment of a [edited] [book] found [museum]</li>
+        <li>edited-&gt;heavily edited</li>
+        <li>edited-&gt;poorly translated</li>
+        <li>edited-&gt;ruined</li>
+        <li>edited-&gt;forgotten</li>
+        <li>edited-&gt;recovered</li>
+        <li>book-&gt;Popol Vuh</li>
+        <li>book-&gt;Book of Chilam Balam</li>
+        <li>book-&gt;Dresden Codex</li>
+        <li>book-&gt;Madrid Codex</li>
+        <li>book-&gt;Codex Borgia</li>
+        <li>museum-&gt;in the archives of Amen-Ti</li>
+        <li>museum-&gt;in a private collection on Rogia</li>
+        <li>museum-&gt;in the Utmaior Academy archives</li>
+        <li>museum-&gt;in the Caspian School of Engineering's historical collection</li>
+        <li>museum-&gt;in the Vanu Defense College archives</li>
+        <li>museum-&gt;in the ruins of an ancient city on Kemia</li>
+        <li>mesoamericanlessonIntro-&gt;THIS IS THE BEGINNING OF THE ANCIENT TRADITIONS of this place called Quiché. HERE we shall write:</li>
+        <li>mesoamericanlessonIntro-&gt;We shall begin to tell the ancient stories of the beginning, the origin of all that was done in the citadel of Quiché:</li>
+        <li>mesoamericanlessonIntro-&gt;THIS IS THE ACCOUNT of when all is still silent and placid:</li>
+        <li>mesoamericanlessonIntro-&gt;All is silent and calm. Hushed and empty is the womb of the sky. Preach that</li>
+        <li>mesoamericanlessonIntro-&gt;What time the sun shall brightest shine, tearful will be the eyes of the king. Four ages yet shall be inscribed:</li>
+        <li>mesoamericanlessonIntro-&gt;Then shall come the holy priest, the holy god. With grief I speak what now I see:</li>
+        <li>mesoamericanlessonIntro-&gt;Watch well the road, ye dwellers in Itza. The master of the earth shall come to us. I thus declare:</li>
+        <li>mesoamericanlessonReinforcement-&gt;Thus prophesies Nahau Pech, the seer.</li>
+        <li>mesoamericanlessonReinforcement-&gt;So it is said, in the days of the fourth age, at the time of its beginning.</li>
+        <li>mesoamericanlessonReinforcement-&gt;The time for the planting and dawning is nearing. For this we must make a provider and nurturer.</li>
+        <li>mesoamericanlessonReinforcement-&gt;In earth we must cook it, and in earth must be his grave—if the great knower, the one to be made and modeled, is to have a sowing and dawning.</li>
+        <li>mesoamericanlessonReinforcement-&gt;There were countless peoples, but there was just one dawn for all tribes.</li>
+        <li>lessonReinforcement-&gt;No one can argue with that.</li>
+    -->
+    <AM_MesoamericanDescription.rules.rulesStrings>
+        <li>lesson(priority=-1)-&gt;Dinge passieren</li>
+        <li>r_pattern-&gt;"[r_mesoamericanlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_mesoamericanlessonReinforcement]"\n\n  - [lessonAttribution]</li>
+        <li>lessonAttribution-&gt;Fragment des [edited] [book], gefunden [museum]</li>
+        <li>edited-&gt;stark bearbeiteten</li>
+        <li>edited-&gt;schlecht übersetzten</li>
+        <li>edited-&gt;beschädigten</li>
+        <li>edited-&gt;vergessenen</li>
+        <li>edited-&gt;wiederentdeckten</li>
+        <li>book-&gt;Popol Vuh</li>
+        <li>book-&gt;Buchs des Chilam Balam</li>
+        <li>book-&gt;Dresdner Codex</li>
+        <li>book-&gt;Madrider Codex</li>
+        <li>book-&gt;Codex Borgia</li>
+        <li>museum-&gt;in den Archiven von Amen-Ti</li>
+        <li>museum-&gt;in einer Privatsammlung auf Rogia</li>
+        <li>museum-&gt;in den Archiven der Utmaior-Akademie</li>
+        <li>museum-&gt;in der historischen Sammlung der Kaspischen Ingenieurschule</li>
+        <li>museum-&gt;in den Archiven der Vanu-Verteidigungsakademie</li>
+        <li>museum-&gt;in den Ruinen einer antiken Stadt auf Kemia</li>
+        <li>mesoamericanlessonIntro-&gt;DIES IST DER ANFANG DER ALTEN ÜBERLIEFERUNGEN dieses Ortes namens Quiché. HIER werden wir niederschreiben, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Wir beginnen, die alten Geschichten vom Anfang zu erzählen, vom Ursprung all dessen, was in der Zitadelle von Quiché geschah, und wir berichten, dass</li>
+        <li>mesoamericanlessonIntro-&gt;DIES IST DER BERICHT von der Zeit, da noch alles still und friedlich ist, und er besagt, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Alles ist still und ruhig. Lautlos und leer ist der Schoß des Himmels. Predigt, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Zur Zeit, da die Sonne am hellsten scheint, werden die Augen des Königs voller Tränen sein. Noch vier Zeitalter lang wird geschrieben stehen, dass</li>
+        <li>mesoamericanlessonIntro-&gt;Dann wird der heilige Priester kommen, der heilige Gott. Voll Kummer spreche ich aus, was ich nun sehe: dass</li>
+        <li>mesoamericanlessonIntro-&gt;Achtet gut auf den Weg, ihr Bewohner von Itza. Der Herr der Erde wird zu uns kommen. So verkünde ich, dass</li>
+        <li>mesoamericanlessonReinforcement-&gt;So prophezeit es Nahau Pech, der Seher.</li>
+        <li>mesoamericanlessonReinforcement-&gt;So heißt es, in den Tagen des vierten Zeitalters, zur Zeit seines Beginns.</li>
+        <li>mesoamericanlessonReinforcement-&gt;Die Zeit des Säens und der Morgendämmerung naht. Dafür müssen wir einen Versorger und Ernährer erschaffen.</li>
+        <li>mesoamericanlessonReinforcement-&gt;In Erde müssen wir es garen, und in Erde muss sein Grab sein, wenn der große Wissende, der zu Formende, Aussaat und Morgendämmerung erleben soll.</li>
+        <li>mesoamericanlessonReinforcement-&gt;Es gab unzählige Völker, doch nur eine Morgendämmerung für alle Stämme.</li>
+        <li>lessonReinforcement-&gt;Dem kann niemand widersprechen.</li>
+    </AM_MesoamericanDescription.rules.rulesStrings>
+</LanguageData>

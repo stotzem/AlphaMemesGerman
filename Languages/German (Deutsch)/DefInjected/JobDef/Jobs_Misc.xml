@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: installing TargetA in TargetB -->
+    <AM_InstallRelic.reportString>setzt TargetA ein: TargetB.</AM_InstallRelic.reportString>
+
+    <!-- EN: merging into TargetB. -->
+    <AM_MergeIntoCorruptedPod.reportString>verschmilzt: TargetB.</AM_MergeIntoCorruptedPod.reportString>
+
+    <!-- EN: melee. -->
+    <AM_RodeoFalseAttackJob.reportString>kämpft im Nahkampf.</AM_RodeoFalseAttackJob.reportString>
+
+    <!-- EN: Ripping TargetA's heart out. -->
+    <AM_HeartExtraction.reportString>reißt das Herz heraus: TargetA.</AM_HeartExtraction.reportString>
+</LanguageData>

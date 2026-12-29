@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: blasphemous baptism -->
+    <AM_TerribleBaptism.stages.0.label>lästerliche Taufe</AM_TerribleBaptism.stages.0.label>
+    <!-- EN: The ritual was an affront to the holiness of water. This desecration will linger in my thoughts. -->
+    <AM_TerribleBaptism.stages.0.description>Das Ritual war ein Affront gegen die Heiligkeit des Wassers. Diese Schändung geht mir nicht aus dem Kopf.</AM_TerribleBaptism.stages.0.description>
+
+    <!-- EN: underwhelming baptism -->
+    <AM_BoringBaptism.stages.0.label>enttäuschende Taufe</AM_BoringBaptism.stages.0.label>
+    <!-- EN: The ceremony lacked the spirit and grace it deserved. It felt hollow and uninspired. -->
+    <AM_BoringBaptism.stages.0.description>Der Zeremonie fehlten der Geist und die Anmut, die ihr gebührten. Sie wirkte hohl und einfallslos.</AM_BoringBaptism.stages.0.description>
+
+    <!-- EN: refreshing baptism -->
+    <AM_FunBaptism.stages.0.label>erfrischende Taufe</AM_FunBaptism.stages.0.label>
+    <!-- EN: That was a delightful moment of connection with the holy water. It left me feeling renewed. -->
+    <AM_FunBaptism.stages.0.description>Das war ein wunderbarer Moment der Verbundenheit mit dem heiligen Wasser. Ich fühle mich wie neugeboren.</AM_FunBaptism.stages.0.description>
+
+    <!-- EN: transcendent baptism -->
+    <AM_UnforgettableBaptism.stages.0.label>transzendente Taufe</AM_UnforgettableBaptism.stages.0.label>
+    <!-- EN: This ritual was a profound experience, an unforgettable communion with the sacred flow of life. -->
+    <AM_UnforgettableBaptism.stages.0.description>Dieses Ritual war eine tiefgreifende Erfahrung, eine unvergessliche Kommunion mit dem heiligen Strom des Lebens.</AM_UnforgettableBaptism.stages.0.description>
+</LanguageData>

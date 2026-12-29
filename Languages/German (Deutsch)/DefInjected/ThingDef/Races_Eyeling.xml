@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: eyeling -->
+    <AA_Eyeling.label>Äugling</AA_Eyeling.label>
+    <!-- EN: A grotesquely enlarged eye, crawling around with the help of a few fleshy tentacles. Not very useful at all. Created by infusing an animal with the strange energies from an extradimensional corruption. -->
+    <AA_Eyeling.description>Ein grotesk vergrößertes Auge, das mithilfe einiger fleischiger Tentakel umherkriecht. Zu nichts so recht zu gebrauchen. Es entsteht, wenn ein Tier mit den seltsamen Energien einer Verderbnis aus einer anderen Dimension durchtränkt wird.</AA_Eyeling.description>
+    <!-- EN: eye -->
+    <AA_Eyeling.tools.0.label>Auge</AA_Eyeling.tools.0.label>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: got scarified -->
+    <AM_ScarificationCeremony_Self_Insane.stages.0.label>wurde skarifiziert</AM_ScarificationCeremony_Self_Insane.stages.0.label>
+    <!-- EN: I bear a new ritual scar, another mark carved into my flesh to bind me forever to our truth. -->
+    <AM_ScarificationCeremony_Self_Insane.stages.0.description>Ich trage eine neue rituelle Narbe, ein weiteres Mal in meinem Fleisch, das mich für immer an unsere Wahrheit bindet.</AM_ScarificationCeremony_Self_Insane.stages.0.description>
+
+    <!-- EN: scarified -->
+    <AM_Scarification_Insane_Opinion.stages.0.label>skarifiziert</AM_Scarification_Insane_Opinion.stages.0.label>
+    <!-- EN: not scarified -->
+    <AM_Scarification_Insane_Opinion.stages.1.label>nicht skarifiziert</AM_Scarification_Insane_Opinion.stages.1.label>
+    <!-- EN: insufficiently scarified -->
+    <AM_Scarification_Insane_Opinion.stages.2.label>ungenügend skarifiziert</AM_Scarification_Insane_Opinion.stages.2.label>
+
+    <!-- EN: scarified -->
+    <AM_Scarification_Insane.stages.0.label>skarifiziert</AM_Scarification_Insane.stages.0.label>
+    <!-- EN: My flesh bears the proof of my devotion. Every scar is another piece of our truth written into me. -->
+    <AM_Scarification_Insane.stages.0.description>Mein Fleisch trägt den Beweis meiner Hingabe. Mit jeder Narbe ist mir ein weiteres Stück unserer Wahrheit eingeschrieben.</AM_Scarification_Insane.stages.0.description>
+    <!-- EN: not scarified -->
+    <AM_Scarification_Insane.stages.1.label>nicht skarifiziert</AM_Scarification_Insane.stages.1.label>
+    <!-- EN: My unmarked flesh disgusts me. I have nothing written upon me to prove who I am. -->
+    <AM_Scarification_Insane.stages.1.description>Mein makelloses Fleisch widert mich an. Nichts steht auf mir geschrieben, das beweist, wer ich bin.</AM_Scarification_Insane.stages.1.description>
+    <!-- EN: insufficiently scarified -->
+    <AM_Scarification_Insane.stages.2.label>ungenügend skarifiziert</AM_Scarification_Insane.stages.2.label>
+    <!-- EN: I have too little scarification. My body should be covered in the marks of our truth. -->
+    <AM_Scarification_Insane.stages.2.description>Ich habe zu wenige Ziernarben. Die Male unserer Wahrheit sollten meinen Körper bedecken.</AM_Scarification_Insane.stages.2.description>
+</LanguageData>

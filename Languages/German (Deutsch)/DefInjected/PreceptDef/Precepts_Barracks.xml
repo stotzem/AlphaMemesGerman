@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: monastic -->
+    <AM_Barracks_Preferred.label>klösterlich</AM_Barracks_Preferred.label>
+    <!-- EN: A communal living space allows us to meditate and contemplate the meaning of this life together. Private rooms are an unnecessary frivolity.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists receive positive mood by sleeping in barracks, but the room should be above Awful and below Extremely impressive.\n - Colonists receive negative mood by sleeping in a private room. -->
+    <AM_Barracks_Preferred.description>Wenn wir gemeinsam wohnen, können wir zusammen meditieren und über den Sinn dieses Lebens nachdenken. Privatzimmer sind unnötiger Luxus.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten erhalten bessere Stimmung, wenn sie im Schlafsaal schlafen. Der Raum sollte aber besser als abscheulich und schlechter als extrem imposant sein.\n - Kolonisten erhalten schlechtere Stimmung, wenn sie in einem Privatzimmer schlafen.</AM_Barracks_Preferred.description>
+
+    <!-- EN: preferred -->
+    <AM_Barracks_PreferredTrue.label>bevorzugt</AM_Barracks_PreferredTrue.label>
+    <!-- EN: Sharing a bedroom brings a certain sensation of security in the Rim. Who would want to sleep alone in such a terrible world?\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists receive small positive mood boosts by sleeping in barracks.\n - Colonists receive negative mood by sleeping in a private room. -->
+    <AM_Barracks_PreferredTrue.description>Sich ein Schlafzimmer zu teilen, gibt in den Randwelten ein gewisses Gefühl von Sicherheit. Wer will in einer so schrecklichen Welt schon allein schlafen?\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten erhalten kleine Stimmungsboni, wenn sie im Schlafsaal schlafen.\n - Kolonisten erhalten schlechtere Stimmung, wenn sie in einem Privatzimmer schlafen.</AM_Barracks_PreferredTrue.description>
+
+    <!-- EN: acceptable -->
+    <AM_Barracks_Acceptable.label>akzeptabel</AM_Barracks_Acceptable.label>
+    <!-- EN: Sharing a bedroom is just an unavoidable part of living in the Rim. It's not a big deal.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists won't receive penalties from sleeping in barracks.\n - They will still prefer a private room and they will still get "disturbed sleep" moods. -->
+    <AM_Barracks_Acceptable.description>Sich ein Schlafzimmer zu teilen, gehört in den Randwelten einfach dazu. Halb so wild.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten erhalten keine Abzüge, wenn sie im Schlafsaal schlafen.\n - Ein Privatzimmer ist ihnen trotzdem lieber, und gestörter Schlaf drückt weiterhin auf ihre Stimmung.</AM_Barracks_Acceptable.description>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <AM_InsectoidFuneralOutcome.description>Je nach Ritualqualität erhalten Teilnehmer zwischen {MINMOOD} und {MAXMOOD} Stimmung für {MOODDAYS} Tage.</AM_InsectoidFuneralOutcome.description>
+    <!-- EN: Terrible -->
+    <AM_InsectoidFuneralOutcome.outcomeChances.0.label>Schrecklich</AM_InsectoidFuneralOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible! The insects didn't seem to enjoy them at all. -->
+    <AM_InsectoidFuneralOutcome.outcomeChances.0.description>Das Ritual '{0}' war schrecklich! Den Insekten hat es offenbar überhaupt nicht geschmeckt.</AM_InsectoidFuneralOutcome.outcomeChances.0.description>
+    <!-- EN: Lackluster -->
+    <AM_InsectoidFuneralOutcome.outcomeChances.1.label>Mittelmäßig</AM_InsectoidFuneralOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was lackluster. The speech was long-winded, but at least it looks the insects got something out of it. -->
+    <AM_InsectoidFuneralOutcome.outcomeChances.1.description>Das Ritual '{0}' war mittelmäßig. Die Rede war langatmig, aber wenigstens hatten die Insekten anscheinend etwas davon.</AM_InsectoidFuneralOutcome.outcomeChances.1.description>
+    <!-- EN: Good -->
+    <AM_InsectoidFuneralOutcome.outcomeChances.2.label>Gut</AM_InsectoidFuneralOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was good. The insects enjoyed their meal and blessed us with a new holy creature. -->
+    <AM_InsectoidFuneralOutcome.outcomeChances.2.description>Das Ritual '{0}' war gut. Den Insekten hat es geschmeckt, und sie haben uns mit einer neuen heiligen Kreatur gesegnet.</AM_InsectoidFuneralOutcome.outcomeChances.2.description>
+    <!-- EN: Amazing -->
+    <AM_InsectoidFuneralOutcome.outcomeChances.3.label>Fantastisch</AM_InsectoidFuneralOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was heartwarming. The insects appear to have taken full advantage of their nutrients. What a wonderful creature that will become. -->
+    <AM_InsectoidFuneralOutcome.outcomeChances.3.description>Das Ritual '{0}' war herzerwärmend. Die Insekten haben die Nährstoffe anscheinend voll ausgenutzt. Was für eine wundervolle Kreatur daraus entstehen wird.</AM_InsectoidFuneralOutcome.outcomeChances.3.description>
+    <!-- EN: Insectoid Herder -->
+    <AM_InsectoidFuneralOutcome.comps.0.label>Insektoidenhirte</AM_InsectoidFuneralOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <AM_InsectoidFuneralOutcome.comps.1.label>Teilnehmerzahl</AM_InsectoidFuneralOutcome.comps.1.label>
+</LanguageData>

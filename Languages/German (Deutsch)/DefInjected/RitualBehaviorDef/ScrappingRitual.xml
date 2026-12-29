@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Spectators -->
+    <AM_ScrapRitualBehavior.spectatorsLabel>Zuschauer</AM_ScrapRitualBehavior.spectatorsLabel>
+    <!-- EN: participate -->
+    <AM_ScrapRitualBehavior.spectatorGerund>teilnehmen</AM_ScrapRitualBehavior.spectatorGerund>
+    <!-- EN: Scrapper -->
+    <AM_ScrapRitualBehavior.roles.0.label>Verschrotter</AM_ScrapRitualBehavior.roles.0.label>
+    <!-- EN: Unable to retrieve materials -->
+    <AM_ScrapRitualBehavior.stages.0.failTriggers.0.desc>Die Materialien können nicht geholt werden</AM_ScrapRitualBehavior.stages.0.failTriggers.0.desc>
+</LanguageData>

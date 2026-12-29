@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: kirpan -->
+    <AM_Sikh_Gladius.overrideLabel>Kirpan</AM_Sikh_Gladius.overrideLabel>
+
+    <!-- EN: barchha nagni -->
+    <AM_Sikh_Ikwa.overrideLabel>Barchha Nagni</AM_Sikh_Ikwa.overrideLabel>
+
+    <!-- EN: zulfiqar -->
+    <AM_Sikh_Knife.overrideLabel>Zulfiqar</AM_Sikh_Knife.overrideLabel>
+
+    <!-- EN: khanda -->
+    <AM_Sikh_Sword.overrideLabel>Khanda</AM_Sikh_Sword.overrideLabel>
+
+    <!-- EN: gurj -->
+    <AM_Sikh_Mace.overrideLabel>Gurj</AM_Sikh_Mace.overrideLabel>
+
+    <!-- EN: barchha -->
+    <AM_Sikh_Spear.overrideLabel>Barchha</AM_Sikh_Spear.overrideLabel>
+</LanguageData>

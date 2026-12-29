@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: If the embrace the deep ritual goes well (positive outcome), mood will be improved for all asistants. A negative outcome will cause a mood penalty. -->
+    <AM_DirtmoleConversionOutcome.description>Verläuft das Ritual zur Umarmung der Tiefe gut (positives Ergebnis), bessert sich die Stimmung aller Teilnehmer. Ein negatives Ergebnis führt zu einem Stimmungsabzug.</AM_DirtmoleConversionOutcome.description>
+    <!-- EN: participant count -->
+    <AM_DirtmoleConversionOutcome.comps.0.label>Teilnehmerzahl</AM_DirtmoleConversionOutcome.comps.0.label>
+    <!-- EN: indoors -->
+    <AM_DirtmoleConversionOutcome.comps.1.label>in einem Gebäude</AM_DirtmoleConversionOutcome.comps.1.label>
+    <!-- EN: not indoors -->
+    <AM_DirtmoleConversionOutcome.comps.1.labelNotMet>nicht in einem Gebäude</AM_DirtmoleConversionOutcome.comps.1.labelNotMet>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <AM_DirtmoleConversionOutcome.comps.2.label>Sozialer Eindruck von {PAWN_labelShort}</AM_DirtmoleConversionOutcome.comps.2.label>
+    <!-- EN: speaker's social impact -->
+    <AM_DirtmoleConversionOutcome.comps.2.labelAbstract>Sozialer Eindruck des Redners</AM_DirtmoleConversionOutcome.comps.2.labelAbstract>
+    <!-- EN: Unconvincing -->
+    <AM_DirtmoleConversionOutcome.outcomeChances.0.label>Nicht überzeugend</AM_DirtmoleConversionOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was unconvincing. The dirtmole conversion was successful, but the speaker failed to inspire the faithful with the importance of embracing the deep, and the assistants were left unimpressed. -->
+    <AM_DirtmoleConversionOutcome.outcomeChances.0.description>Das Ritual '{0}' war nicht überzeugend. Die Verwandlung in einen Dreckwühler ist gelungen, aber der Redner konnte den Gläubigen nicht vermitteln, wie wichtig es ist, die Tiefe zu umarmen. Die Teilnehmer waren unbeeindruckt.</AM_DirtmoleConversionOutcome.outcomeChances.0.description>
+    <!-- EN: Underwhelming -->
+    <AM_DirtmoleConversionOutcome.outcomeChances.1.label>Enttäuschend</AM_DirtmoleConversionOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was underwhelming. The dirtmole conversion was successful, but the speaker's words lacked passion, and the assistants found little inspiration in the ceremony. -->
+    <AM_DirtmoleConversionOutcome.outcomeChances.1.description>Das Ritual '{0}' war enttäuschend. Die Verwandlung in einen Dreckwühler ist gelungen, aber den Worten des Redners fehlte die Leidenschaft, und die Zeremonie konnte die Teilnehmer kaum begeistern.</AM_DirtmoleConversionOutcome.outcomeChances.1.description>
+    <!-- EN: Convincing -->
+    <AM_DirtmoleConversionOutcome.outcomeChances.2.label>Überzeugend</AM_DirtmoleConversionOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was convincing. The dirtmole conversion was successful, and the speaker delivered a stirring sermon about the embrace of the deep, leaving the assistants satisfied with the ceremony. -->
+    <AM_DirtmoleConversionOutcome.outcomeChances.2.description>Das Ritual '{0}' war überzeugend. Die Verwandlung in einen Dreckwühler ist gelungen, der Redner hielt eine mitreißende Predigt über die Umarmung der Tiefe, und die Teilnehmer waren mit der Zeremonie zufrieden.</AM_DirtmoleConversionOutcome.outcomeChances.2.description>
+    <!-- EN: Inspiring -->
+    <AM_DirtmoleConversionOutcome.outcomeChances.3.label>Inspirierend</AM_DirtmoleConversionOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was inspiring! The dirtmole conversion was successful, and the speaker's words captured the importance of embracing the deep and left the assistants deeply moved by the ceremony. -->
+    <AM_DirtmoleConversionOutcome.outcomeChances.3.description>Das Ritual '{0}' war inspirierend! Die Verwandlung in einen Dreckwühler ist gelungen, die Worte des Redners machten deutlich, wie wichtig es ist, die Tiefe zu umarmen, und die Zeremonie hat die Teilnehmer tief bewegt.</AM_DirtmoleConversionOutcome.outcomeChances.3.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: red wood -->
+    <GU_RedWood.label>Rotholz</GU_RedWood.label>
+    <!-- EN: This red tinged wood is oddly strong, and a sweet scent emanates from it. Less flammable than terrestrial wood, but quite ugly. -->
+    <GU_RedWood.description>Dieses rötliche Holz ist seltsam robust und verströmt einen süßen Duft. Weniger brennbar als irdisches Holz, aber ziemlich hässlich.</GU_RedWood.description>
+    <!-- EN: red wooden -->
+    <GU_RedWood.stuffProps.stuffAdjective>Rotholz</GU_RedWood.stuffProps.stuffAdjective>
+    <!-- EN: red wood log -->
+    <GU_RedWood.tools.0.label>Rotholzscheit</GU_RedWood.tools.0.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: speaker -->
+    <AM_DirtmoleConversionBehavior.roles.0.label>Redner</AM_DirtmoleConversionBehavior.roles.0.label>
+    <!-- EN: converted -->
+    <AM_DirtmoleConversionBehavior.roles.1.label>Bekehrter</AM_DirtmoleConversionBehavior.roles.1.label>
+    <!-- EN: Participants -->
+    <AM_DirtmoleConversionBehavior.spectatorsLabel>Teilnehmer</AM_DirtmoleConversionBehavior.spectatorsLabel>
+    <!-- EN: participate -->
+    <AM_DirtmoleConversionBehavior.spectatorGerund>teilnehmen</AM_DirtmoleConversionBehavior.spectatorGerund>
+</LanguageData>

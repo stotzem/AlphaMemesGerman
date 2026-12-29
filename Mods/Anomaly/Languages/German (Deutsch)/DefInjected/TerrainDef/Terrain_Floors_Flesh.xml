@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: flesh covering -->
+    <AM_Tile_Flesh.label>Fleischbelag</AM_Tile_Flesh.label>
+    <!-- EN: Cheap imitation flesh. Smells weird. -->
+    <AM_Tile_Flesh.description>Billige Fleischimitation. Riecht komisch.</AM_Tile_Flesh.description>
+
+    <!-- EN: flesh tile -->
+    <AM_Tile_Flesh_Metal.label>Fleischfliese</AM_Tile_Flesh_Metal.label>
+    <!-- EN: Cheap imitation flesh. Smells weird. -->
+    <AM_Tile_Flesh_Metal.description>Billige Fleischimitation. Riecht komisch.</AM_Tile_Flesh_Metal.description>
+</LanguageData>

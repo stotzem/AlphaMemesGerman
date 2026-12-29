@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: deathrest casket nearby -->
+    <AM_DeathrestCaskets_Abhorrent.stages.0.label>Todesschlafsarg in der Nähe</AM_DeathrestCaskets_Abhorrent.stages.0.label>
+    <!-- EN: We have a deathrest casket in the colony. This is blasphemy, it should be dismantled as soon as possible. -->
+    <AM_DeathrestCaskets_Abhorrent.stages.0.description>In unserer Kolonie steht ein Todesschlafsarg. Das ist Gotteslästerung, er sollte so bald wie möglich abgebaut werden.</AM_DeathrestCaskets_Abhorrent.stages.0.description>
+</LanguageData>

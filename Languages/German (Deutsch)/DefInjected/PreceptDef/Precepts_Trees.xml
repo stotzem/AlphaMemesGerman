@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: despised -->
+    <AM_Trees_Despised.label>verachtet</AM_Trees_Despised.label>
+    <!-- EN: Trees are obstacles, standing in the way of our true potential. Their roots choke the earth, their branches block the sky. We must rid the land of these leafy oppressors, for only then will we be free to shape the world as we see fit. -->
+    <AM_Trees_Despised.description>Bäume sind Hindernisse, die unserem wahren Potenzial im Weg stehen. Ihre Wurzeln ersticken die Erde, ihre Äste versperren den Himmel. Wir müssen das Land von diesen belaubten Unterdrückern befreien. Erst dann können wir die Welt nach unserem Willen formen.</AM_Trees_Despised.description>
+    <!-- EN: +9 to -9 mood depending on number of trees watched by the colonist -->
+    <AM_Trees_Despised.comps.0.thoughtStageDescriptions.0>+9 bis -9 Stimmung, je nachdem, wie viele Bäume der Kolonist sieht</AM_Trees_Despised.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: +10 to -15 mood depending on number of trees destroyed on each quadrum -->
+    <AM_Trees_Despised.comps.1.thoughtStageDescriptions.0>+10 bis -15 Stimmung, je nachdem, wie viele Bäume pro Quadrum zerstört werden</AM_Trees_Despised.comps.1.thoughtStageDescriptions.0>
+</LanguageData>

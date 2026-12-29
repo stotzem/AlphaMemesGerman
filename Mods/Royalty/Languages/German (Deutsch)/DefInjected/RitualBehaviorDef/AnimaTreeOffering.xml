@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Spectators must be alive. -->
+    <AM_AnimaBurialBehavior.spectatorFilter.description>Zuschauer müssen am Leben sein.</AM_AnimaBurialBehavior.spectatorFilter.description>
+    <!-- EN: Shaman -->
+    <AM_AnimaBurialBehavior.roles.0.label>Schamane</AM_AnimaBurialBehavior.roles.0.label>
+    <!-- EN: Corpse -->
+    <AM_AnimaBurialBehavior.roles.1.label>Leiche</AM_AnimaBurialBehavior.roles.1.label>
+    <!-- EN: {0}: The speech is over, the burial is happening. -->
+    <AM_AnimaBurialBehavior.stages.1.postAction.text>{0}: Die Rede ist vorbei, die Bestattung beginnt.</AM_AnimaBurialBehavior.stages.1.postAction.text>
+</LanguageData>

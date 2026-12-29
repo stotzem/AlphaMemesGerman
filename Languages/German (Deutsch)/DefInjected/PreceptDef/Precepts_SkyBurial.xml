@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: sky burial -->
+    <AM_SkyBurial.label>Himmelsbestattung</AM_SkyBurial.label>
+    <!-- EN: A gathering to witness the send off of our friend to nature. -->
+    <AM_SkyBurial.description>Eine Zusammenkunft, bei der wir unseren Freund der Natur übergeben.</AM_SkyBurial.description>
+    <!-- EN: {PAWN_nameDef} should be left in a secluded area and left to nature so {PAWN_possessive} friends and family can move on as their. -->
+    <AM_SkyBurial.extraTextPawnDeathLetter>{PAWN_nameDef} sollte an einem abgelegenen Ort der Natur überlassen werden, damit Freunde und Familie Abschied nehmen können.</AM_SkyBurial.extraTextPawnDeathLetter>
+</LanguageData>

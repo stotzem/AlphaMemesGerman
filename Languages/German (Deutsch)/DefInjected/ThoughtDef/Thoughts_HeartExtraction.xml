@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: terrible heart extraction -->
+    <AM_HeartExtraction_Terrible.stages.0.label>schreckliches Herzopfer</AM_HeartExtraction_Terrible.stages.0.label>
+    <!-- EN: That sacrifice was botched and the ritual felt completely wrong. The heart was extracted clumsily, making for an awful and awkward death. -->
+    <AM_HeartExtraction_Terrible.stages.0.description>Diese Opferung wurde verpfuscht, und das Ritual fühlte sich völlig falsch an. Das Herz wurde ungeschickt herausgeholt, ein furchtbarer und peinlicher Tod.</AM_HeartExtraction_Terrible.stages.0.description>
+
+    <!-- EN: boring heart extraction -->
+    <AM_HeartExtraction_Boring.stages.0.label>langweiliges Herzopfer</AM_HeartExtraction_Boring.stages.0.label>
+    <!-- EN: That sacrifice lacked passion and ceremony. The heart was extracted without any real grace or reverence. -->
+    <AM_HeartExtraction_Boring.stages.0.description>Dieser Opferung fehlten Leidenschaft und Feierlichkeit. Das Herz wurde ohne jede Anmut oder Ehrfurcht entnommen.</AM_HeartExtraction_Boring.stages.0.description>
+
+    <!-- EN: satisfying heart extraction -->
+    <AM_HeartExtraction_Satisfying.stages.0.label>überzeugendes Herzopfer</AM_HeartExtraction_Satisfying.stages.0.label>
+    <!-- EN: That sacrifice was satisfying - the heart was extracted cleanly and presented to the heavens with proper ceremony. -->
+    <AM_HeartExtraction_Satisfying.stages.0.description>Diese Opferung war überzeugend – das Herz wurde sauber entnommen und dem Himmel mit gebührender Feierlichkeit dargeboten.</AM_HeartExtraction_Satisfying.stages.0.description>
+
+    <!-- EN: spectacular heart extraction -->
+    <AM_HeartExtraction_Spectacular.stages.0.label>spektakuläres Herzopfer</AM_HeartExtraction_Spectacular.stages.0.label>
+    <!-- EN: The heart! The blood! The offering! That sacrifice felt like a true communion with the heavens. -->
+    <AM_HeartExtraction_Spectacular.stages.0.description>Das Herz! Das Blut! Die Opfergabe! Diese Opferung war eine wahre Kommunion mit dem Himmel.</AM_HeartExtraction_Spectacular.stages.0.description>
+</LanguageData>

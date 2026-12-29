@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: tricorn -->
+    <AM_Corsair_Tricorn.overrideLabel>Dreispitz</AM_Corsair_Tricorn.overrideLabel>
+
+    <!-- EN: cutlass -->
+    <AM_Corsair_Gladius.overrideLabel>Entermesser</AM_Corsair_Gladius.overrideLabel>
+
+    <!-- EN: anchor -->
+    <AM_Corsair_Mace.overrideLabel>Anker</AM_Corsair_Mace.overrideLabel>
+
+    <!-- EN: rapier -->
+    <AM_Corsair_Ikwa.overrideLabel>Rapier</AM_Corsair_Ikwa.overrideLabel>
+
+    <!-- EN: oar -->
+    <AM_Corsair_Club.overrideLabel>Ruder</AM_Corsair_Club.overrideLabel>
+
+    <!-- EN: harpoon -->
+    <AM_Corsair_Spear.overrideLabel>Harpune</AM_Corsair_Spear.overrideLabel>
+
+    <!-- EN: throwing harpoon -->
+    <AM_Corsair_SpearThrown.overrideLabel>Wurfharpune</AM_Corsair_SpearThrown.overrideLabel>
+
+    <!-- EN: hook -->
+    <AM_Corsair_Knife.overrideLabel>Haken</AM_Corsair_Knife.overrideLabel>
+
+    <!-- EN: saber -->
+    <AM_Corsair_Sword.overrideLabel>Säbel</AM_Corsair_Sword.overrideLabel>
+
+    <!-- EN: monosaber -->
+    <AM_Corsair_Monosword.overrideLabel>Monosäbel</AM_Corsair_Monosword.overrideLabel>
+
+    <!-- EN: grog -->
+    <AM_MealNutrientPaste.overrideLabel>Grog</AM_MealNutrientPaste.overrideLabel>
+
+    <!-- EN: ship wheel table -->
+    <AM_Corsair_Table2x2c.overrideLabel>Steuerradtisch</AM_Corsair_Table2x2c.overrideLabel>
+
+    <!-- EN: ship wheel table -->
+    <AM_Corsair_Table3x3c.overrideLabel>Steuerradtisch</AM_Corsair_Table3x3c.overrideLabel>
+
+    <!-- EN: brown pirate hat -->
+    <AM_Corsair_BowlerHat.overrideLabel>brauner Piratenhut</AM_Corsair_BowlerHat.overrideLabel>
+
+    <!-- EN: pirate bandana -->
+    <AM_Corsair_Tuque.overrideLabel>Piratenkopftuch</AM_Corsair_Tuque.overrideLabel>
+
+    <!-- EN: pirate hat -->
+    <AM_Corsair_SimpleHelmet.overrideLabel>Piratenhut</AM_Corsair_SimpleHelmet.overrideLabel>
+
+    <!-- EN: flak pirate hat -->
+    <AM_Corsair_AdvancedHelmet.overrideLabel>Splitterschutz-Piratenhut</AM_Corsair_AdvancedHelmet.overrideLabel>
+</LanguageData>

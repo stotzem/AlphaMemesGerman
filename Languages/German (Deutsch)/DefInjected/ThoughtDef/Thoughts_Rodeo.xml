@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: disastrous rodeo -->
+    <AM_TerribleRodeo.stages.0.label>katastrophales Rodeo</AM_TerribleRodeo.stages.0.label>
+    <!-- EN: The event was chaotic and poorly organized. It was embarrassing and left me feeling disappointed. -->
+    <AM_TerribleRodeo.stages.0.description>Die Veranstaltung war chaotisch und schlecht organisiert. Es war peinlich, und ich bin enttäuscht.</AM_TerribleRodeo.stages.0.description>
+
+    <!-- EN: underwhelming rodeo -->
+    <AM_BoringRodeo.stages.0.label>enttäuschendes Rodeo</AM_BoringRodeo.stages.0.label>
+    <!-- EN: The energy was low, and the performance lacked the excitement I was hoping for. -->
+    <AM_BoringRodeo.stages.0.description>Es kam kein Schwung auf, und der Vorstellung fehlte die Spannung, auf die ich gehofft hatte.</AM_BoringRodeo.stages.0.description>
+
+    <!-- EN: thrilling rodeo -->
+    <AM_FunRodeo.stages.0.label>mitreißendes Rodeo</AM_FunRodeo.stages.0.label>
+    <!-- EN: The performances were energetic, and the crowd's excitement was contagious. I had a great time. -->
+    <AM_FunRodeo.stages.0.description>Die Darbietungen waren voller Energie, und die Begeisterung der Menge war ansteckend. Ich hatte viel Spaß.</AM_FunRodeo.stages.0.description>
+
+    <!-- EN: legendary rodeo -->
+    <AM_UnforgettableRodeo.stages.0.label>legendäres Rodeo</AM_UnforgettableRodeo.stages.0.label>
+    <!-- EN: The event was electrifying and unforgettable. It was one of the greatest moments in our colony's history! -->
+    <AM_UnforgettableRodeo.stages.0.description>Die Veranstaltung war elektrisierend und unvergesslich. Es war einer der größten Momente in der Geschichte unserer Kolonie!</AM_UnforgettableRodeo.stages.0.description>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: cubic slab (medium) -->
+    <AM_CubicSlab_Medium.label>kubische Platte (mittel)</AM_CubicSlab_Medium.label>
+    <!-- EN: A stone bas relief of cubic imagery for decorating a floor. Contrary to other slabs, you can (and should) build these out of GOLD. -->
+    <AM_CubicSlab_Medium.description>Ein steinernes Flachrelief mit kubischen Motiven zur Verzierung des Bodens. Anders als andere Platten kannst (und solltest) du diese aus GOLD bauen.</AM_CubicSlab_Medium.description>
+
+    <!-- EN: cubic slab (broad) -->
+    <AM_CubicSlab_Broad.label>kubische Platte (breit)</AM_CubicSlab_Broad.label>
+    <!-- EN: A stone bas relief of cubic imagery for decorating a floor. Contrary to other slabs, you can (and should) build these out of GOLD. -->
+    <AM_CubicSlab_Broad.description>Ein steinernes Flachrelief mit kubischen Motiven zur Verzierung des Bodens. Anders als andere Platten kannst (und solltest) du diese aus GOLD bauen.</AM_CubicSlab_Broad.description>
+</LanguageData>

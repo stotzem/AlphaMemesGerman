@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: horaxian slab (medium) -->
+    <AM_HoraxianSlab_Medium.label>horaxische Platte (mittel)</AM_HoraxianSlab_Medium.label>
+    <!-- EN: A stone bas relief of Horaxian imagery for decorating a floor. -->
+    <AM_HoraxianSlab_Medium.description>Ein steinernes Flachrelief mit horaxischen Motiven zur Verzierung des Bodens.</AM_HoraxianSlab_Medium.description>
+
+    <!-- EN: horaxian slab (broad) -->
+    <AM_HoraxianSlab_Broad.label>horaxische Platte (breit)</AM_HoraxianSlab_Broad.label>
+    <!-- EN: A stone bas relief of Horaxian imagery for decorating a floor. -->
+    <AM_HoraxianSlab_Broad.description>Ein steinernes Flachrelief mit horaxischen Motiven zur Verzierung des Bodens.</AM_HoraxianSlab_Broad.description>
+</LanguageData>

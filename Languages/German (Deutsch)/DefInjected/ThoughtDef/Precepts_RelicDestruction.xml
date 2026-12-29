@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: destroyed a relic -->
+    <AM_RelicDestruction_Desired.stages.0.label>Reliquie zerstört</AM_RelicDestruction_Desired.stages.0.label>
+    <!-- EN: We destroyed a relic. Feels good to get rid of such obscene idols. -->
+    <AM_RelicDestruction_Desired.stages.0.description>Wir haben eine Reliquie zerstört. Es tut gut, solche obszönen Götzenbilder loszuwerden.</AM_RelicDestruction_Desired.stages.0.description>
+    <!-- EN: destroyed two relics -->
+    <AM_RelicDestruction_Desired.stages.1.label>zwei Reliquien zerstört</AM_RelicDestruction_Desired.stages.1.label>
+    <!-- EN: We destroyed two relics. We won't rest until we have destroyed all the false images. -->
+    <AM_RelicDestruction_Desired.stages.1.description>Wir haben zwei Reliquien zerstört. Wir ruhen nicht, bis wir alle falschen Bilder vernichtet haben.</AM_RelicDestruction_Desired.stages.1.description>
+    <!-- EN: destroyed three or more relics -->
+    <AM_RelicDestruction_Desired.stages.2.label>drei oder mehr Reliquien zerstört</AM_RelicDestruction_Desired.stages.2.label>
+    <!-- EN: We destroyed three or more relics. The entire world will be purged of such obscene representations. -->
+    <AM_RelicDestruction_Desired.stages.2.description>Wir haben drei oder mehr Reliquien zerstört. Die ganze Welt wird von solch obszönen Darstellungen gesäubert.</AM_RelicDestruction_Desired.stages.2.description>
+</LanguageData>

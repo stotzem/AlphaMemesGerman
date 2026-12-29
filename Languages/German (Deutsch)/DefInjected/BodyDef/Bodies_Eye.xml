@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: eye -->
+    <AM_EyeBody.label>Auge</AM_EyeBody.label>
+    <!-- EN: stomach pouch -->
+    <AM_EyeBody.corePart.parts.0.customLabel>Magenbeutel</AM_EyeBody.corePart.parts.0.customLabel>
+    <!-- EN: gastrovascular cavity -->
+    <AM_EyeBody.corePart.parts.1.customLabel>Gastrovaskularraum</AM_EyeBody.corePart.parts.1.customLabel>
+    <!-- EN: eye -->
+    <AM_EyeBody.corePart.parts.2.parts.0.customLabel>Auge</AM_EyeBody.corePart.parts.2.parts.0.customLabel>
+    <!-- EN: first tentacle -->
+    <AM_EyeBody.corePart.parts.3.customLabel>erster Tentakel</AM_EyeBody.corePart.parts.3.customLabel>
+    <!-- EN: second tentacle -->
+    <AM_EyeBody.corePart.parts.4.customLabel>zweiter Tentakel</AM_EyeBody.corePart.parts.4.customLabel>
+    <!-- EN: third tentacle -->
+    <AM_EyeBody.corePart.parts.5.customLabel>dritter Tentakel</AM_EyeBody.corePart.parts.5.customLabel>
+</LanguageData>

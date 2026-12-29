@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: anima tree burial -->
+    <AM_AnimaBurial.label>Animabaumbestattung</AM_AnimaBurial.label>
+    <!-- EN: A gathering to witness our friend's spirit be returned to nature -->
+    <AM_AnimaBurial.description>Eine Zusammenkunft, bei der wir miterleben, wie der Geist unseres Freundes in die Natur zurückkehrt</AM_AnimaBurial.description>
+    <!-- EN: {PAWN_nameDef} should be returned to nature. So {PAWN_possessive} friends and family can be confident their spirit can be put to rest. -->
+    <AM_AnimaBurial.extraTextPawnDeathLetter>{PAWN_nameDef} sollte der Natur zurückgegeben werden, damit Freunde und Familie wissen, dass die Seele Ruhe findet.</AM_AnimaBurial.extraTextPawnDeathLetter>
+</LanguageData>

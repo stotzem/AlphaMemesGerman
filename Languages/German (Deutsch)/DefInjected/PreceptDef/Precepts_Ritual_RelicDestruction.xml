@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: relic destruction -->
+    <AM_RelicDestructionPrecept.label>Reliquienzerstörung</AM_RelicDestructionPrecept.label>
+    <!-- EN: A ceremony of relic destruction. Colonists will receive a permanent bonus for each relic that gets destroyed. -->
+    <AM_RelicDestructionPrecept.description>Eine Zeremonie zur Zerstörung einer Reliquie. Für jede zerstörte Reliquie erhalten die Kolonisten einen dauerhaften Bonus.</AM_RelicDestructionPrecept.description>
+</LanguageData>

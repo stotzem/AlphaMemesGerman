@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: ancient storage cylinder dresser -->
+    <AM_Scavenger_Dresser.overrideLabel>antike Lagerzylinder-Kommode</AM_Scavenger_Dresser.overrideLabel>
+
+    <!-- EN: ancient barrel stool -->
+    <AM_Scavenger_Stool.overrideLabel>antiker Fasshocker</AM_Scavenger_Stool.overrideLabel>
+
+    <!-- EN: ancient barrel chair -->
+    <AM_Scavenger_Chair.overrideLabel>antiker Fassstuhl</AM_Scavenger_Chair.overrideLabel>
+
+    <!-- EN: ancient gun column -->
+    <AM_Scavenger_Column.overrideLabel>antike Geschützsäule</AM_Scavenger_Column.overrideLabel>
+
+    <!-- EN: ancient scrap table -->
+    <AM_Scavenger_Table1x2c.overrideLabel>antiker Schrotttisch</AM_Scavenger_Table1x2c.overrideLabel>
+
+    <!-- EN: ancient scrap table -->
+    <AM_Scavenger_Table2x2c.overrideLabel>antiker Schrotttisch</AM_Scavenger_Table2x2c.overrideLabel>
+
+    <!-- EN: ancient scrap table -->
+    <AM_Scavenger_Table2x4c.overrideLabel>antiker Schrotttisch</AM_Scavenger_Table2x4c.overrideLabel>
+
+    <!-- EN: ancient scrap table -->
+    <AM_Scavenger_Table3x3c.overrideLabel>antiker Schrotttisch</AM_Scavenger_Table3x3c.overrideLabel>
+
+    <!-- EN: ancient beacon light -->
+    <AM_Scavenger_StandingLamp.overrideLabel>antikes Leuchtfeuer</AM_Scavenger_StandingLamp.overrideLabel>
+
+    <!-- EN: ancient crate end table -->
+    <AM_Scavenger_EndTable.overrideLabel>antiker Kistennachttisch</AM_Scavenger_EndTable.overrideLabel>
+
+    <!-- EN: ancient cooler -->
+    <AM_Scavenger_Cooler.overrideLabel>antike Klimaanlage</AM_Scavenger_Cooler.overrideLabel>
+
+    <!-- EN: ancient repurposed generator -->
+    <AM_Scavenger_WoodFiredGenerator.overrideLabel>umgebauter antiker Generator</AM_Scavenger_WoodFiredGenerator.overrideLabel>
+
+    <!-- EN: ancient repurposed chemfuel generator -->
+    <AM_Scavenger_ChemfuelPoweredGenerator.overrideLabel>umgebauter antiker Spritgenerator</AM_Scavenger_ChemfuelPoweredGenerator.overrideLabel>
+
+    <!-- EN: rapier -->
+    <AM_Scavenger_Gladius.overrideLabel>Rapier</AM_Scavenger_Gladius.overrideLabel>
+</LanguageData>

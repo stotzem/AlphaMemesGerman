@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: maddening chant -->
+    <AM_MaddeningChantPrecept.label>Wahnsinnsgesang</AM_MaddeningChantPrecept.label>
+    <!-- EN: A maddening chant. Participants will suffer an immediate mental breakdown. -->
+    <AM_MaddeningChantPrecept.description>Ein Gesang, der in den Wahnsinn treibt. Die Teilnehmer erleiden sofort einen Nervenzusammenbruch.</AM_MaddeningChantPrecept.description>
+</LanguageData>

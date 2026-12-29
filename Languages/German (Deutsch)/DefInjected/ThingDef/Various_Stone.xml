@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Blocks of pristine limestone. -->
+    <AM_BlocksPristineLimestone.description>Blöcke aus makellosem Kalkstein.</AM_BlocksPristineLimestone.description>
+    <!-- EN: pristine limestone -->
+    <AM_BlocksPristineLimestone.stuffProps.stuffAdjective>makelloser Kalkstein</AM_BlocksPristineLimestone.stuffProps.stuffAdjective>
+    <!-- EN: pristine limestone blocks -->
+    <AM_BlocksPristineLimestone.label>makellose Kalksteinblöcke</AM_BlocksPristineLimestone.label>
+</LanguageData>

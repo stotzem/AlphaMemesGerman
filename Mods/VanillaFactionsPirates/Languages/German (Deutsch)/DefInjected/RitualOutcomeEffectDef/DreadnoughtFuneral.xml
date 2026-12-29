@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <AM_DreadnoughtFuneralOutcome.description>Je nach Ritualqualität erhalten Teilnehmer zwischen {MINMOOD} und {MAXMOOD} Stimmung für {MOODDAYS} Tage.</AM_DreadnoughtFuneralOutcome.description>
+    <!-- EN: Terrible -->
+    <AM_DreadnoughtFuneralOutcome.outcomeChances.0.label>Schrecklich</AM_DreadnoughtFuneralOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible! The entombing failed and they are lost to us forever. -->
+    <AM_DreadnoughtFuneralOutcome.outcomeChances.0.description>Das Ritual '{0}' war schrecklich! Die Einschließung ist gescheitert, der Verstorbene ist für immer verloren.</AM_DreadnoughtFuneralOutcome.outcomeChances.0.description>
+    <!-- EN: Lackluster -->
+    <AM_DreadnoughtFuneralOutcome.outcomeChances.1.label>Mittelmäßig</AM_DreadnoughtFuneralOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was messy. I hope if I ever end up in that situation they do a better job. -->
+    <AM_DreadnoughtFuneralOutcome.outcomeChances.1.description>Das Ritual '{0}' war stümperhaft. Falls ich je in diese Lage gerate, geben sie sich hoffentlich mehr Mühe.</AM_DreadnoughtFuneralOutcome.outcomeChances.1.description>
+    <!-- EN: Good -->
+    <AM_DreadnoughtFuneralOutcome.outcomeChances.2.label>Gut</AM_DreadnoughtFuneralOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was good. I'm sure they'll be up on their feet any time now. -->
+    <AM_DreadnoughtFuneralOutcome.outcomeChances.2.description>Das Ritual '{0}' war gut. Unser Freund ist bestimmt bald wieder auf den Beinen.</AM_DreadnoughtFuneralOutcome.outcomeChances.2.description>
+    <!-- EN: Amazing -->
+    <AM_DreadnoughtFuneralOutcome.outcomeChances.3.label>Fantastisch</AM_DreadnoughtFuneralOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was Amazing. I've never seen such skill, they walked right out as if nothing had happened. -->
+    <AM_DreadnoughtFuneralOutcome.outcomeChances.3.description>Das Ritual '{0}' war fantastisch. Solches Können habe ich noch nie gesehen, unser Freund spazierte hinaus, als wäre nichts gewesen.</AM_DreadnoughtFuneralOutcome.outcomeChances.3.description>
+    <!-- EN: moral guide present -->
+    <AM_DreadnoughtFuneralOutcome.comps.0.label>Moralischer Führer anwesend</AM_DreadnoughtFuneralOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <AM_DreadnoughtFuneralOutcome.comps.1.label>Teilnehmerzahl</AM_DreadnoughtFuneralOutcome.comps.1.label>
+    <!-- EN: doctor -->
+    <AM_DreadnoughtFuneralOutcome.comps.2.label>Arzt</AM_DreadnoughtFuneralOutcome.comps.2.label>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: torturous -->
+    <AM_OrganUse_Torturous.label>qualvoll</AM_OrganUse_Torturous.label>
+    <!-- EN: Harvesting the organs of a still-living enemy is exquisite torture that should be encouraged. -->
+    <AM_OrganUse_Torturous.description>Einem noch lebenden Feind die Organe zu entnehmen, ist eine erlesene Folter, die man fördern sollte.</AM_OrganUse_Torturous.description>
+    <!-- EN: Someone harvested an organ -->
+    <AM_OrganUse_Torturous.comps.2.description>Jemand hat ein Organ entnommen</AM_OrganUse_Torturous.comps.2.description>
+</LanguageData>

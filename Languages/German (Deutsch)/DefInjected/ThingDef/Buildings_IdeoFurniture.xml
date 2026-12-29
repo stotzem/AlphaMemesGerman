@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: stone-framed bedroll -->
+    <AM_StoneBedroll.label>Schlaflager mit Steinrahmen</AM_StoneBedroll.label>
+    <!-- EN: A cozy mattress and sheets on a frame for resting. -->
+    <AM_StoneBedroll.description>Eine gemütliche Matratze samt Bettzeug auf einem Rahmen zum Ausruhen.</AM_StoneBedroll.description>
+
+    <!-- EN: double stone-framed bedroll -->
+    <AM_DoubleStoneBedroll.label>Doppelschlaflager mit Steinrahmen</AM_DoubleStoneBedroll.label>
+    <!-- EN: A cozy mattress and sheets on a frame for resting. -->
+    <AM_DoubleStoneBedroll.description>Eine gemütliche Matratze samt Bettzeug auf einem Rahmen zum Ausruhen.</AM_DoubleStoneBedroll.description>
+
+    <!-- EN: restored ancient bed -->
+    <AM_AncientBed.label>restauriertes antikes Bett</AM_AncientBed.label>
+    <!-- EN: An old, rotted mattress on a rusty frame. Restored to be useable, though a bit uncomfortable. -->
+    <AM_AncientBed.description>Eine alte, vergammelte Matratze auf einem rostigen Gestell. Sie wurde wieder brauchbar gemacht, ist aber etwas unbequem.</AM_AncientBed.description>
+
+    <!-- EN: restored ancient double bed -->
+    <AM_AncientDoubleBed.label>restauriertes antikes Doppelbett</AM_AncientDoubleBed.label>
+    <!-- EN: An old, rotted mattress on a rusty frame. Restored to be useable, though a bit uncomfortable. Fits two people. -->
+    <AM_AncientDoubleBed.description>Eine alte, vergammelte Matratze auf einem rostigen Gestell. Sie wurde wieder brauchbar gemacht, ist aber etwas unbequem. Bietet Platz für zwei Personen.</AM_AncientDoubleBed.description>
+
+    <!-- EN: restored ancient operating table -->
+    <AM_AncientOperatingTable.label>restaurierter antiker Operationstisch</AM_AncientOperatingTable.label>
+    <!-- EN: An ancient bed once used for forgotten surgical operations. Adjustable for a patient and festooned with built-in equipment, it improves medical outcomes over normal beds. Uncomfortable but efficient. -->
+    <AM_AncientOperatingTable.description>Ein antikes Bett, das einst für längst vergessene Operationen diente. Es lässt sich auf den Patienten einstellen, ist mit eingebauten Geräten bestückt und verbessert die Behandlungsergebnisse gegenüber normalen Betten. Unbequem, aber wirkungsvoll.</AM_AncientOperatingTable.description>
+
+    <!-- EN: ancient razor wire -->
+    <AM_AncientRazorwire.label>antiker Stacheldraht</AM_AncientRazorwire.label>
+    <!-- EN: A piece of ancient razor wire. It has been restored to be useable. Less efficient as cover than a barricade, but easier and less costly to build. -->
+    <AM_AncientRazorwire.description>Ein Stück antiker Stacheldraht, das wieder brauchbar gemacht wurde. Er bietet weniger Deckung als eine Barrikade, ist aber leichter und billiger zu bauen.</AM_AncientRazorwire.description>
+
+    <!-- EN: restored ancient fence -->
+    <AM_AncientFence.label>restaurierter antiker Zaun</AM_AncientFence.label>
+    <!-- EN: An ancient fence made of reinforced concrete posts joined by concrete panels. -->
+    <AM_AncientFence.description>Ein antiker Zaun aus Stahlbetonpfosten, die durch Betonplatten verbunden sind.</AM_AncientFence.description>
+
+    <!-- EN: ancient locker bank -->
+    <AM_AncientLockerBank.label>antike Spinde</AM_AncientLockerBank.label>
+    <!-- EN: An ancient, rusted bank of lockers. These have been restored to be at least partially functional. Gives a small comfort bonus to all nearby restored ancient beds. Placing more than one locker bank near the same ancient bed has no effect. -->
+    <AM_AncientLockerBank.description>Eine antike, verrostete Reihe von Spinden, die zumindest teilweise wieder brauchbar gemacht wurde. Sie gibt allen restaurierten antiken Betten in der Nähe einen kleinen Komfortbonus. Mehrere Spindreihen am selben Bett bringen keinen zusätzlichen Effekt.</AM_AncientLockerBank.description>
+
+    <!-- EN: People eat off tables when chairs are placed facing them. -->
+    <AM_Neolithic_StoneTable_1x2c.description>Leute essen an Tischen, wenn Stühle davor stehen.</AM_Neolithic_StoneTable_1x2c.description>
+    <!-- EN: crude stone table (1x2) -->
+    <AM_Neolithic_StoneTable_1x2c.label>grober 1x2-Steintisch</AM_Neolithic_StoneTable_1x2c.label>
+
+    <!-- EN: People eat off tables when chairs are placed facing them. -->
+    <AM_Neolithic_StoneTable_2x2c.description>Leute essen an Tischen, wenn Stühle davor stehen.</AM_Neolithic_StoneTable_2x2c.description>
+    <!-- EN: crude stone table (2x2) -->
+    <AM_Neolithic_StoneTable_2x2c.label>grober 2x2-Steintisch</AM_Neolithic_StoneTable_2x2c.label>
+
+    <!-- EN: People eat off tables when chairs are placed facing them. -->
+    <AM_Neolithic_StoneTable_2x4c.description>Leute essen an Tischen, wenn Stühle davor stehen.</AM_Neolithic_StoneTable_2x4c.description>
+    <!-- EN: crude stone table (2x4) -->
+    <AM_Neolithic_StoneTable_2x4c.label>grober 2x4-Steintisch</AM_Neolithic_StoneTable_2x4c.label>
+
+    <!-- EN: People eat off tables when chairs are placed facing them. -->
+    <AM_Neolithic_StoneTable_3x3c.description>Leute essen an Tischen, wenn Stühle davor stehen.</AM_Neolithic_StoneTable_3x3c.description>
+    <!-- EN: crude stone table (3x3) -->
+    <AM_Neolithic_StoneTable_3x3c.label>grober 3x3-Steintisch</AM_Neolithic_StoneTable_3x3c.label>
+
+    <!-- EN: People eat off tables when chairs are placed facing them. -->
+    <AM_Neolithic_WoodenTable_1x2c.description>Leute essen an Tischen, wenn Stühle davor stehen.</AM_Neolithic_WoodenTable_1x2c.description>
+    <!-- EN: crude wooden table (1x2) -->
+    <AM_Neolithic_WoodenTable_1x2c.label>grober 1x2-Holztisch</AM_Neolithic_WoodenTable_1x2c.label>
+
+    <!-- EN: People eat off tables when chairs are placed facing them. -->
+    <AM_Neolithic_WoodenTable_2x2c.description>Leute essen an Tischen, wenn Stühle davor stehen.</AM_Neolithic_WoodenTable_2x2c.description>
+    <!-- EN: crude wooden table (2x2) -->
+    <AM_Neolithic_WoodenTable_2x2c.label>grober 2x2-Holztisch</AM_Neolithic_WoodenTable_2x2c.label>
+
+    <!-- EN: People eat off tables when chairs are placed facing them. -->
+    <AM_Neolithic_WoodenTable_2x4c.description>Leute essen an Tischen, wenn Stühle davor stehen.</AM_Neolithic_WoodenTable_2x4c.description>
+    <!-- EN: crude wooden table (2x4) -->
+    <AM_Neolithic_WoodenTable_2x4c.label>grober 2x4-Holztisch</AM_Neolithic_WoodenTable_2x4c.label>
+
+    <!-- EN: People eat off tables when chairs are placed facing them. -->
+    <AM_Neolithic_WoodenTable_3x3c.description>Leute essen an Tischen, wenn Stühle davor stehen.</AM_Neolithic_WoodenTable_3x3c.description>
+    <!-- EN: crude wooden table (3x3) -->
+    <AM_Neolithic_WoodenTable_3x3c.label>grober 3x3-Holztisch</AM_Neolithic_WoodenTable_3x3c.label>
+
+    <!-- EN: baptismal font -->
+    <AM_BaptismalFont.label>Taufbecken</AM_BaptismalFont.label>
+    <!-- EN: A sacred basin for cleansing and spiritual rebirth through water rituals. -->
+    <AM_BaptismalFont.description>Ein heiliges Becken zur Reinigung und spirituellen Wiedergeburt durch Wasserrituale.</AM_BaptismalFont.description>
+
+    <!-- EN: relic smashing altar -->
+    <AM_RelicSmashingAltar.label>Reliquienzerstörungsaltar</AM_RelicSmashingAltar.label>
+    <!-- EN: A small bowl with capacity for one relic. Relics can be slotted in the altar to start a relic destruction ritual, but the colonists won't extract the relic from it. -->
+    <AM_RelicSmashingAltar.description>Eine kleine Schale, die eine Reliquie aufnehmen kann. Setzt man eine Reliquie in den Altar ein, kann man ein Ritual zu ihrer Zerstörung beginnen. Die Kolonisten holen die Reliquie aber nicht wieder heraus.</AM_RelicSmashingAltar.description>
+
+    <!-- EN: A simple woven reed surface used as a low table for eating. -->
+    <AM_EatingMat.description>Eine schlichte Fläche aus geflochtenem Schilf, die als niedriger Esstisch dient.</AM_EatingMat.description>
+    <!-- EN: eating mat (2x2) -->
+    <AM_EatingMat.label>2x2-Essmatte</AM_EatingMat.label>
+</LanguageData>

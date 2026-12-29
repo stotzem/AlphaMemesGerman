@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: cubicism -->
+    <AM_Structure_Cubicism.label>Kubizismus</AM_Structure_Cubicism.label>
+    <!-- EN: Driven by an insatiable thirst for knowledge and spiritual enlightenment, the Cubicists dedicate their lives to unraveling the mysteries of the Cube. They believe that by understanding its enigmatic nature, they can transcend the limitations of the material world and ascend to higher planes of consciousness. -->
+    <AM_Structure_Cubicism.description>Getrieben von einem unstillbaren Durst nach Wissen und spiritueller Erleuchtung widmen die Kubizisten ihr Leben der Aufgabe, die Geheimnisse des Würfels zu enträtseln. Sie glauben, dass sie die Grenzen der materiellen Welt überwinden und auf höhere Bewusstseinsebenen aufsteigen können, wenn sie sein rätselhaftes Wesen verstehen.</AM_Structure_Cubicism.description>
+    <!-- EN: cubic sanctum -->
+    <AM_Structure_Cubicism.worshipRoomLabel>kubisches Sanktum</AM_Structure_Cubicism.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;cubic</li>
+        <li>memeAdjective-&gt;hypercubic</li>
+        <li>memeAdjective-&gt;cubiform</li>
+        <li>memeAdjective-&gt;cuboid</li>
+        <li>memeLeaderNoun-&gt;square one</li>
+        <li>memeLeaderNoun-&gt;cubic one</li>
+        <li>memeLeaderAdjective-&gt;solid</li>
+        <li>memeLeaderAdjective-&gt;gilded</li>
+        <li>memeLeaderAdjective-&gt;golden</li>
+        <li>memeMoralist-&gt;cubic oracle</li>
+        <li>memeMoralist-&gt;tetrasage</li>
+        <li>memeMoralist-&gt;auric hierophant</li>
+        <li>memeMoralist-&gt;luminary custodian</li>
+    -->
+    <AM_Structure_Cubicism.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;kubisch</li>
+        <li>memeAdjective-&gt;hyperkubisch</li>
+        <li>memeAdjective-&gt;würfelförmig</li>
+        <li>memeAdjective-&gt;quaderförmig</li>
+        <li>memeHyphenPrefix-&gt;kubo</li>
+        <li>memeHyphenPrefix-&gt;hyper</li>
+        <li>memeComPrefix-&gt;Würfel</li>
+        <li>memeLeaderNoun-&gt;Quadratischer</li>
+        <li>memeLeaderNoun-&gt;Kubischer</li>
+        <li>memeLeaderAdjective-&gt;massiv</li>
+        <li>memeLeaderAdjective-&gt;vergoldet</li>
+        <li>memeLeaderAdjective-&gt;golden</li>
+        <li>memeMoralist-&gt;Würfelorakel</li>
+        <li>memeMoralist-&gt;Tetraweiser</li>
+        <li>memeMoralist-&gt;Goldhierophant</li>
+        <li>memeMoralist-&gt;Lichtkustos</li>
+        <li>memeMoralistGender-&gt;|N|Würfelorakel</li>
+        <li>memeMoralistGender-&gt;|M|Tetraweiser</li>
+        <li>memeMoralistGender-&gt;|M|Goldhierophant</li>
+        <li>memeMoralistGender-&gt;|M|Lichtkustos</li>
+        <li>memeMoralistComSuffix-&gt;würfelorakel</li>
+        <li>memeMoralistComSuffix-&gt;tetraweiser</li>
+        <li>memeMoralistComSuffix-&gt;goldhierophant</li>
+        <li>memeMoralistComSuffix-&gt;lichtkustos</li>
+    </AM_Structure_Cubicism.generalRules.rulesStrings>
+    <!-- EN: cubicism -->
+    <AM_Structure_Cubicism.symbolPacks.0.theme>des Kubizismus</AM_Structure_Cubicism.symbolPacks.0.theme>
+    <!-- EN: cubic -->
+    <AM_Structure_Cubicism.symbolPacks.0.adjective>kubisch</AM_Structure_Cubicism.symbolPacks.0.adjective>
+    <!-- EN: cube disciple -->
+    <AM_Structure_Cubicism.symbolPacks.0.member>Würfeljünger</AM_Structure_Cubicism.symbolPacks.0.member>
+</LanguageData>

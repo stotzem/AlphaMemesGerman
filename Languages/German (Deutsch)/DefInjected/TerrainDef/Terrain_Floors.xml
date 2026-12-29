@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Carefully-cut and fit stone tiles in a Jewish style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_JewishTileSandstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im jüdischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_JewishTileSandstone.description>
+    <!-- EN: jewish sandstone tile -->
+    <AM_JewishTileSandstone.label>jüdische Fliese aus Sandstein</AM_JewishTileSandstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Jewish style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_JewishTileGranite.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im jüdischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_JewishTileGranite.description>
+    <!-- EN: jewish granite tile -->
+    <AM_JewishTileGranite.label>jüdische Fliese aus Granit</AM_JewishTileGranite.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Jewish style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_JewishTileLimestone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im jüdischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_JewishTileLimestone.description>
+    <!-- EN: jewish limestone tile -->
+    <AM_JewishTileLimestone.label>jüdische Fliese aus Kalkstein</AM_JewishTileLimestone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Jewish style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_JewishTileSlate.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im jüdischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_JewishTileSlate.description>
+    <!-- EN: jewish slate tile -->
+    <AM_JewishTileSlate.label>jüdische Fliese aus Schiefer</AM_JewishTileSlate.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Jewish style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_JewishTileMarble.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im jüdischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_JewishTileMarble.description>
+    <!-- EN: jewish marble tile -->
+    <AM_JewishTileMarble.label>jüdische Fliese aus Marmor</AM_JewishTileMarble.label>
+
+    <!-- EN: Fine stone tiles in a jewish style for expressing economic status. Slow to construct. -->
+    <AM_JewishFineTileSandstone.description>Feine Steinfliesen im jüdischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_JewishFineTileSandstone.description>
+    <!-- EN: jewish fine sandstone tile -->
+    <AM_JewishFineTileSandstone.label>feine jüdische Fliese aus Sandstein</AM_JewishFineTileSandstone.label>
+
+    <!-- EN: Fine stone tiles in a jewish style for expressing economic status. Slow to construct. -->
+    <AM_JewishFineTileGranite.description>Feine Steinfliesen im jüdischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_JewishFineTileGranite.description>
+    <!-- EN: jewish fine granite tile -->
+    <AM_JewishFineTileGranite.label>feine jüdische Fliese aus Granit</AM_JewishFineTileGranite.label>
+
+    <!-- EN: Fine stone tiles in a jewish style for expressing economic status. Slow to construct. -->
+    <AM_JewishFineTileLimestone.description>Feine Steinfliesen im jüdischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_JewishFineTileLimestone.description>
+    <!-- EN: jewish fine limestone tile -->
+    <AM_JewishFineTileLimestone.label>feine jüdische Fliese aus Kalkstein</AM_JewishFineTileLimestone.label>
+
+    <!-- EN: Fine stone tiles in a jewish style for expressing economic status. Slow to construct. -->
+    <AM_JewishFineTileSlate.description>Feine Steinfliesen im jüdischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_JewishFineTileSlate.description>
+    <!-- EN: jewish fine slate tile -->
+    <AM_JewishFineTileSlate.label>feine jüdische Fliese aus Schiefer</AM_JewishFineTileSlate.label>
+
+    <!-- EN: Fine stone tiles in a jewish style for expressing economic status. Slow to construct. -->
+    <AM_JewishFineTileMarble.description>Feine Steinfliesen im jüdischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_JewishFineTileMarble.description>
+    <!-- EN: jewish fine marble tile -->
+    <AM_JewishFineTileMarble.label>feine jüdische Fliese aus Marmor</AM_JewishFineTileMarble.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Kemetic style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_KemeticTileSandstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im kemetischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_KemeticTileSandstone.description>
+    <!-- EN: kemetic sandstone tile -->
+    <AM_KemeticTileSandstone.label>kemetische Fliese aus Sandstein</AM_KemeticTileSandstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Kemetic style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_KemeticTileGranite.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im kemetischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_KemeticTileGranite.description>
+    <!-- EN: kemetic granite tile -->
+    <AM_KemeticTileGranite.label>kemetische Fliese aus Granit</AM_KemeticTileGranite.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Kemetic style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_KemeticTileLimestone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im kemetischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_KemeticTileLimestone.description>
+    <!-- EN: kemetic limestone tile -->
+    <AM_KemeticTileLimestone.label>kemetische Fliese aus Kalkstein</AM_KemeticTileLimestone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Kemetic style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_KemeticTileSlate.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im kemetischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_KemeticTileSlate.description>
+    <!-- EN: kemetic slate tile -->
+    <AM_KemeticTileSlate.label>kemetische Fliese aus Schiefer</AM_KemeticTileSlate.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Kemetic style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_KemeticTileMarble.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im kemetischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_KemeticTileMarble.description>
+    <!-- EN: kemetic marble tile -->
+    <AM_KemeticTileMarble.label>kemetische Fliese aus Marmor</AM_KemeticTileMarble.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Kemetic style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_KemeticTilePristineLimestone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im kemetischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_KemeticTilePristineLimestone.description>
+    <!-- EN: kemetic pristine limestone tile -->
+    <AM_KemeticTilePristineLimestone.label>kemetische Fliese aus makellosem Kalkstein</AM_KemeticTilePristineLimestone.label>
+
+    <!-- EN: Fine stone tiles in a kemetic style for expressing economic status. Slow to construct. -->
+    <AM_KemeticFineTileSandstone.description>Feine Steinfliesen im kemetischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_KemeticFineTileSandstone.description>
+    <!-- EN: kemetic fine sandstone tile -->
+    <AM_KemeticFineTileSandstone.label>feine kemetische Fliese aus Sandstein</AM_KemeticFineTileSandstone.label>
+
+    <!-- EN: Fine stone tiles in a kemetic style for expressing economic status. Slow to construct. -->
+    <AM_KemeticFineTileGranite.description>Feine Steinfliesen im kemetischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_KemeticFineTileGranite.description>
+    <!-- EN: kemetic fine granite tile -->
+    <AM_KemeticFineTileGranite.label>feine kemetische Fliese aus Granit</AM_KemeticFineTileGranite.label>
+
+    <!-- EN: Fine stone tiles in a kemetic style for expressing economic status. Slow to construct. -->
+    <AM_KemeticFineTileLimestone.description>Feine Steinfliesen im kemetischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_KemeticFineTileLimestone.description>
+    <!-- EN: kemetic fine limestone tile -->
+    <AM_KemeticFineTileLimestone.label>feine kemetische Fliese aus Kalkstein</AM_KemeticFineTileLimestone.label>
+
+    <!-- EN: Fine stone tiles in a kemetic style for expressing economic status. Slow to construct. -->
+    <AM_KemeticFineTileSlate.description>Feine Steinfliesen im kemetischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_KemeticFineTileSlate.description>
+    <!-- EN: kemetic fine slate tile -->
+    <AM_KemeticFineTileSlate.label>feine kemetische Fliese aus Schiefer</AM_KemeticFineTileSlate.label>
+
+    <!-- EN: Fine stone tiles in a kemetic style for expressing economic status. Slow to construct. -->
+    <AM_KemeticFineTileMarble.description>Feine Steinfliesen im kemetischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_KemeticFineTileMarble.description>
+    <!-- EN: kemetic fine marble tile -->
+    <AM_KemeticFineTileMarble.label>feine kemetische Fliese aus Marmor</AM_KemeticFineTileMarble.label>
+
+    <!-- EN: Fine stone tiles in a kemetic style for expressing economic status. Slow to construct. -->
+    <AM_KemeticFineTilePristineLimestone.description>Feine Steinfliesen im kemetischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_KemeticFineTilePristineLimestone.description>
+    <!-- EN: kemetic fine pristine limestone tile -->
+    <AM_KemeticFineTilePristineLimestone.label>feine kemetische Fliese aus makellosem Kalkstein</AM_KemeticFineTilePristineLimestone.label>
+
+    <!-- EN: futuristic kemetic tile -->
+    <AM_Tile_Futuristic_Kemetic.label>futuristische kemetische Fliese</AM_Tile_Futuristic_Kemetic.label>
+    <!-- EN: Fine steel plates with a hexagonal pattern for that ultra-technological look. -->
+    <AM_Tile_Futuristic_Kemetic.description>Feine Stahlplatten mit Sechseckmuster für den ultratechnologischen Look.</AM_Tile_Futuristic_Kemetic.description>
+
+    <!-- EN: Carefully-cut and fit stone tiles for a castle feeling. They are pretty to look at, but they take a long time to lay. -->
+    <AM_TilePristineLimestone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen, die an eine Burg erinnern. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_TilePristineLimestone.description>
+    <!-- EN: pristine limestone tile -->
+    <AM_TilePristineLimestone.label>Fliese aus makellosem Kalkstein</AM_TilePristineLimestone.label>
+
+    <!-- EN: Roughly-cut stone tiles. These are not beautiful, but they make good surfaces for roads and outdoor walkways. Deconstructing flagstone yields no resources. -->
+    <AM_FlagstonePristineLimestone.description>Grob zugeschnittene Steinplatten. Schön sind sie nicht, aber sie eignen sich gut für Straßen und Wege im Freien. Beim Abbau von Steinplatten erhält man keine Rohstoffe zurück.</AM_FlagstonePristineLimestone.description>
+    <!-- EN: pristine limestone flagstone -->
+    <AM_FlagstonePristineLimestone.label>Platte aus makellosem Kalkstein</AM_FlagstonePristineLimestone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Steampunk style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_SteampunkTileSandstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im Steampunk-Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_SteampunkTileSandstone.description>
+    <!-- EN: steampunk sandstone tile -->
+    <AM_SteampunkTileSandstone.label>Steampunk-Fliese aus Sandstein</AM_SteampunkTileSandstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Steampunk style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_SteampunkTileGranite.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im Steampunk-Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_SteampunkTileGranite.description>
+    <!-- EN: steampunk granite tile -->
+    <AM_SteampunkTileGranite.label>Steampunk-Fliese aus Granit</AM_SteampunkTileGranite.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Steampunk style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_SteampunkTileLimestone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im Steampunk-Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_SteampunkTileLimestone.description>
+    <!-- EN: steampunk limestone tile -->
+    <AM_SteampunkTileLimestone.label>Steampunk-Fliese aus Kalkstein</AM_SteampunkTileLimestone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Steampunk style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_SteampunkTileSlate.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im Steampunk-Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_SteampunkTileSlate.description>
+    <!-- EN: steampunk slate tile -->
+    <AM_SteampunkTileSlate.label>Steampunk-Fliese aus Schiefer</AM_SteampunkTileSlate.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a Steampunk style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_SteampunkTileMarble.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im Steampunk-Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_SteampunkTileMarble.description>
+    <!-- EN: steampunk marble tile -->
+    <AM_SteampunkTileMarble.label>Steampunk-Fliese aus Marmor</AM_SteampunkTileMarble.label>
+
+    <!-- EN: Rough, ugly packed dirt. Very cheap and quick to build, but barely better than regular dirt. -->
+    <AM_NeolithicTileSandstone.description>Raue, hässliche festgetretene Erde. Sehr billig und schnell zu verlegen, aber kaum besser als gewöhnliche Erde.</AM_NeolithicTileSandstone.description>
+    <!-- EN: neolithic sandstone packed dirt floor -->
+    <AM_NeolithicTileSandstone.label>neolithischer Erdboden (Sandstein)</AM_NeolithicTileSandstone.label>
+
+    <!-- EN: Rough, ugly packed dirt. Very cheap and quick to build, but barely better than regular dirt. -->
+    <AM_NeolithicTileGranite.description>Raue, hässliche festgetretene Erde. Sehr billig und schnell zu verlegen, aber kaum besser als gewöhnliche Erde.</AM_NeolithicTileGranite.description>
+    <!-- EN: neolithic granite packed dirt floor -->
+    <AM_NeolithicTileGranite.label>neolithischer Erdboden (Granit)</AM_NeolithicTileGranite.label>
+
+    <!-- EN: Rough, ugly packed dirt. Very cheap and quick to build, but barely better than regular dirt. -->
+    <AM_NeolithicTileLimestone.description>Raue, hässliche festgetretene Erde. Sehr billig und schnell zu verlegen, aber kaum besser als gewöhnliche Erde.</AM_NeolithicTileLimestone.description>
+    <!-- EN: neolithic limestone packed dirt floor -->
+    <AM_NeolithicTileLimestone.label>neolithischer Erdboden (Kalkstein)</AM_NeolithicTileLimestone.label>
+
+    <!-- EN: Rough, ugly packed dirt. Very cheap and quick to build, but barely better than regular dirt. -->
+    <AM_NeolithicTileSlate.description>Raue, hässliche festgetretene Erde. Sehr billig und schnell zu verlegen, aber kaum besser als gewöhnliche Erde.</AM_NeolithicTileSlate.description>
+    <!-- EN: neolithic slate packed dirt floor -->
+    <AM_NeolithicTileSlate.label>neolithischer Erdboden (Schiefer)</AM_NeolithicTileSlate.label>
+
+    <!-- EN: Rough, ugly packed dirt. Very cheap and quick to build, but barely better than regular dirt. -->
+    <AM_NeolithicTileMarble.description>Raue, hässliche festgetretene Erde. Sehr billig und schnell zu verlegen, aber kaum besser als gewöhnliche Erde.</AM_NeolithicTileMarble.description>
+    <!-- EN: neolithic marble packed dirt floor -->
+    <AM_NeolithicTileMarble.label>neolithischer Erdboden (Marmor)</AM_NeolithicTileMarble.label>
+
+    <!-- EN: restored rusted tile -->
+    <AM_Tile_Scavenger.label>restaurierte rostige Fliese</AM_Tile_Scavenger.label>
+    <!-- EN: Rusted steel plates scavenged from local materials. Small beauty bonus, but no cleanliness. -->
+    <AM_Tile_Scavenger.description>Verrostete Stahlplatten, geborgen aus Material der Umgebung. Kleiner Schönheitsbonus, aber keine Sauberkeit.</AM_Tile_Scavenger.description>
+
+    <!-- EN: restored tile -->
+    <AM_Tile_Scavenger_Clean.label>restaurierte Fliese</AM_Tile_Scavenger_Clean.label>
+    <!-- EN: Steel plates scavenged from local materials. No beauty bonus, but small bonus to cleanliness. -->
+    <AM_Tile_Scavenger_Clean.description>Stahlplatten, geborgen aus Material der Umgebung. Kein Schönheitsbonus, aber ein kleiner Bonus auf Sauberkeit.</AM_Tile_Scavenger_Clean.description>
+
+    <!-- EN: Fine stone slabs in an ocular style. -->
+    <AM_Tile_OcularSandstone.description>Feine Steinplatten im okularen Stil.</AM_Tile_OcularSandstone.description>
+    <!-- EN: ocular sandstone floor -->
+    <AM_Tile_OcularSandstone.label>okularer Boden aus Sandstein</AM_Tile_OcularSandstone.label>
+
+    <!-- EN: Fine stone slabs in an ocular style. -->
+    <AM_Tile_OcularGranite.description>Feine Steinplatten im okularen Stil.</AM_Tile_OcularGranite.description>
+    <!-- EN: ocular granite floor -->
+    <AM_Tile_OcularGranite.label>okularer Boden aus Granit</AM_Tile_OcularGranite.label>
+
+    <!-- EN: Fine stone slabs in an ocular style. -->
+    <AM_Tile_OcularLimestone.description>Feine Steinplatten im okularen Stil.</AM_Tile_OcularLimestone.description>
+    <!-- EN: ocular limestone floor -->
+    <AM_Tile_OcularLimestone.label>okularer Boden aus Kalkstein</AM_Tile_OcularLimestone.label>
+
+    <!-- EN: Fine stone slabs in an ocular style. -->
+    <AM_Tile_OcularSlate.description>Feine Steinplatten im okularen Stil.</AM_Tile_OcularSlate.description>
+    <!-- EN: ocular slate floor -->
+    <AM_Tile_OcularSlate.label>okularer Boden aus Schiefer</AM_Tile_OcularSlate.label>
+
+    <!-- EN: Fine stone slabs in an ocular style. -->
+    <AM_Tile_MorbidMarble.description>Feine Steinplatten im okularen Stil.</AM_Tile_MorbidMarble.description>
+    <!-- EN: ocular marble floor -->
+    <AM_Tile_MorbidMarble.label>okularer Boden aus Marmor</AM_Tile_MorbidMarble.label>
+
+    <!-- EN: rich fungal soil -->
+    <AM_RichFungalGravel.label>fruchtbare Pilzerde</AM_RichFungalGravel.label>
+    <!-- EN: A spreadable, rich form of soil for growing fungal crops underground. It must be placed under overhead mountain so the dank coolness of the depths can nourish the fungal spores. Harder to construct than fungal gravel but with better fertility. -->
+    <AM_RichFungalGravel.description>Eine fruchtbare Erde zum Ausbringen, auf der unterirdisch Pilzkulturen wachsen. Sie muss unter Bergdecke liegen, damit die feuchte Kühle der Tiefe die Pilzsporen nähren kann. Aufwendiger herzustellen als Pilzkies, aber fruchtbarer.</AM_RichFungalGravel.description>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a mesoamerican style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_MesoamericanTileSandstone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im mesoamerikanischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_MesoamericanTileSandstone.description>
+    <!-- EN: mesoamerican sandstone tile -->
+    <AM_MesoamericanTileSandstone.label>mesoamerikanische Fliese aus Sandstein</AM_MesoamericanTileSandstone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a mesoamerican style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_MesoamericanTileGranite.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im mesoamerikanischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_MesoamericanTileGranite.description>
+    <!-- EN: mesoamerican granite tile -->
+    <AM_MesoamericanTileGranite.label>mesoamerikanische Fliese aus Granit</AM_MesoamericanTileGranite.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a mesoamerican style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_MesoamericanTileLimestone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im mesoamerikanischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_MesoamericanTileLimestone.description>
+    <!-- EN: mesoamerican limestone tile -->
+    <AM_MesoamericanTileLimestone.label>mesoamerikanische Fliese aus Kalkstein</AM_MesoamericanTileLimestone.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a mesoamerican style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_MesoamericanTileSlate.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im mesoamerikanischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_MesoamericanTileSlate.description>
+    <!-- EN: mesoamerican slate tile -->
+    <AM_MesoamericanTileSlate.label>mesoamerikanische Fliese aus Schiefer</AM_MesoamericanTileSlate.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a mesoamerican style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_MesoamericanTileMarble.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im mesoamerikanischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_MesoamericanTileMarble.description>
+    <!-- EN: mesoamerican marble tile -->
+    <AM_MesoamericanTileMarble.label>mesoamerikanische Fliese aus Marmor</AM_MesoamericanTileMarble.label>
+
+    <!-- EN: Carefully-cut and fit stone tiles in a mesoamerican style. They are pretty to look at, but they take a long time to lay. -->
+    <AM_MesoamericanTilePristineLimestone.description>Sorgfältig zugeschnittene und eingepasste Steinfliesen im mesoamerikanischen Stil. Sie sind hübsch anzusehen, aber es dauert lange, sie zu verlegen.</AM_MesoamericanTilePristineLimestone.description>
+    <!-- EN: mesoamerican pristine limestone tile -->
+    <AM_MesoamericanTilePristineLimestone.label>mesoamerikanische Fliese aus makellosem Kalkstein</AM_MesoamericanTilePristineLimestone.label>
+
+    <!-- EN: Fine stone tiles in a mesoamerican style for expressing economic status. Slow to construct. -->
+    <AM_MesoamericanFineTileSandstone.description>Feine Steinfliesen im mesoamerikanischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_MesoamericanFineTileSandstone.description>
+    <!-- EN: mesoamerican fine sandstone tile -->
+    <AM_MesoamericanFineTileSandstone.label>feine mesoamerikanische Fliese aus Sandstein</AM_MesoamericanFineTileSandstone.label>
+
+    <!-- EN: Fine stone tiles in a mesoamerican style for expressing economic status. Slow to construct. -->
+    <AM_MesoamericanFineTileGranite.description>Feine Steinfliesen im mesoamerikanischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_MesoamericanFineTileGranite.description>
+    <!-- EN: mesoamerican fine granite tile -->
+    <AM_MesoamericanFineTileGranite.label>feine mesoamerikanische Fliese aus Granit</AM_MesoamericanFineTileGranite.label>
+
+    <!-- EN: Fine stone tiles in a mesoamerican style for expressing economic status. Slow to construct. -->
+    <AM_MesoamericanFineTileLimestone.description>Feine Steinfliesen im mesoamerikanischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_MesoamericanFineTileLimestone.description>
+    <!-- EN: mesoamerican fine limestone tile -->
+    <AM_MesoamericanFineTileLimestone.label>feine mesoamerikanische Fliese aus Kalkstein</AM_MesoamericanFineTileLimestone.label>
+
+    <!-- EN: Fine stone tiles in a mesoamerican style for expressing economic status. Slow to construct. -->
+    <AM_MesoamericanFineTileSlate.description>Feine Steinfliesen im mesoamerikanischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_MesoamericanFineTileSlate.description>
+    <!-- EN: mesoamerican fine slate tile -->
+    <AM_MesoamericanFineTileSlate.label>feine mesoamerikanische Fliese aus Schiefer</AM_MesoamericanFineTileSlate.label>
+
+    <!-- EN: Fine stone tiles in a mesoamerican style for expressing economic status. Slow to construct. -->
+    <AM_MesoamericanFineTileMarble.description>Feine Steinfliesen im mesoamerikanischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_MesoamericanFineTileMarble.description>
+    <!-- EN: mesoamerican fine marble tile -->
+    <AM_MesoamericanFineTileMarble.label>feine mesoamerikanische Fliese aus Marmor</AM_MesoamericanFineTileMarble.label>
+
+    <!-- EN: Fine stone tiles in a mesoamerican style for expressing economic status. Slow to construct. -->
+    <AM_MesoamericanFineTilePristineLimestone.description>Feine Steinfliesen im mesoamerikanischen Stil, die den eigenen Wohlstand zur Schau stellen. Das Verlegen dauert lange.</AM_MesoamericanFineTilePristineLimestone.description>
+    <!-- EN: mesoamerican fine pristine limestone tile -->
+    <AM_MesoamericanFineTilePristineLimestone.label>feine mesoamerikanische Fliese aus makellosem Kalkstein</AM_MesoamericanFineTilePristineLimestone.label>
+</LanguageData>

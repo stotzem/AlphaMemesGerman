@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: speaker -->
+    <AM_FlagellationBehavior.roles.0.label>Redner</AM_FlagellationBehavior.roles.0.label>
+    <!-- EN: flagellant -->
+    <AM_FlagellationBehavior.roles.1.label>Flagellant</AM_FlagellationBehavior.roles.1.label>
+    <!-- EN: Participants -->
+    <AM_FlagellationBehavior.spectatorsLabel>Teilnehmer</AM_FlagellationBehavior.spectatorsLabel>
+    <!-- EN: participate -->
+    <AM_FlagellationBehavior.spectatorGerund>teilnehmen</AM_FlagellationBehavior.spectatorGerund>
+</LanguageData>

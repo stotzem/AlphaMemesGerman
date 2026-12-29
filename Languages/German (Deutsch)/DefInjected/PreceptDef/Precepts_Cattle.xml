@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: improved -->
+    <AM_Cattle_Improved.label>verbessert</AM_Cattle_Improved.label>
+    <!-- EN: Through careful breeding and care, we strive to improve our cattle. Stronger, healthier, and more productive herds are a testament to our dedication and the cornerstone of a thriving ranch.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colony cattle will get -15% needed nutrition, +25% eating speed and +15% immunity gain speed.\n - By default, cattle covers any milkable animal, plus Muffalos and Bison. -->
+    <AM_Cattle_Improved.description>Durch sorgfältige Zucht und Pflege wollen wir unser Vieh verbessern. Stärkere, gesündere und ertragreichere Herden zeugen von unserer Hingabe und sind der Grundstein einer blühenden Ranch.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Das Vieh der Kolonie erhält -15 % Nahrungsbedarf, +25 % Essgeschwindigkeit und +15 % Immunisiergeschwindigkeit.\n - Als Vieh gelten standardmäßig alle Tiere, die Milch geben, sowie Muffalos und Bisons.</AM_Cattle_Improved.description>
+</LanguageData>

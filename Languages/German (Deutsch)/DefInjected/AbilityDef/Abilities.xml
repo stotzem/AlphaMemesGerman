@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: analyze creature -->
+    <AM_AnalyzeCreature.label>Kreatur analysieren</AM_AnalyzeCreature.label>
+    <!-- EN: This ability allows the colonist to scan animals in the map and add them to a genetic database, receiving bonuses depending on the number of animals scanned.\n\nIt is very low range and some animals will move out of range constantly, so they can be downed first to make it easier.\n\nNote however that it won't work on dead animals, and it will also fail if no database has been built yet. -->
+    <AM_AnalyzeCreature.description>Mit dieser Fähigkeit kann der Kolonist Tiere auf der Karte scannen und in eine Gendatenbank aufnehmen. Je nach Anzahl der gescannten Tiere gibt es Boni.\n\nDie Reichweite ist sehr gering, und manche Tiere laufen ständig wieder hinaus. Einfacher geht es, wenn du sie vorher außer Gefecht setzt.\n\nBeachte aber, dass die Fähigkeit bei toten Tieren nicht funktioniert und auch dann fehlschlägt, wenn noch keine Datenbank gebaut wurde.</AM_AnalyzeCreature.description>
+
+    <!-- EN: convert to pristine limestone -->
+    <AM_ConvertStone.label>In makellosen Kalkstein umwandeln</AM_ConvertStone.label>
+    <!-- EN: This ability allows the master architect to convert any stone block (for mod compatibility defined as anything with "Blocks" in its defName) to Pristine limestone, a stone that is both beautiful and damage resistant.\n\nTo do this, the architect uses... err... mechanites... or something... Look, I just wanted a new rock type to build pretty pyramids with, ok? -->
+    <AM_ConvertStone.description>Mit dieser Fähigkeit kann der Baumeister beliebige Steinblöcke (wegen der Mod-Kompatibilität alles, was "Blocks" im defName hat) in makellosen Kalkstein umwandeln, ein Gestein, das sowohl schön als auch widerstandsfähig ist.\n\nDazu benutzt der Baumeister ... äh ... Mechaniten ... oder so was ... Hör mal, ich wollte einfach eine neue Gesteinsart, um hübsche Pyramiden zu bauen, okay?</AM_ConvertStone.description>
+
+    <!-- EN: finish construction -->
+    <AM_FinishConstruction.label>Bau fertigstellen</AM_FinishConstruction.label>
+    <!-- EN: Once every 10 days the master architect can use this ability to finish the construction of a blueprint. -->
+    <AM_FinishConstruction.description>Alle 10 Tage kann der Baumeister mit dieser Fähigkeit einen begonnenen Bau sofort fertigstellen.</AM_FinishConstruction.description>
+
+    <!-- EN: ocular conversion -->
+    <AM_OcularConversion.label>Okulare Umwandlung</AM_OcularConversion.label>
+    <!-- EN: Converts trees. -->
+    <AM_OcularConversion.description>Wandelt Bäume um.</AM_OcularConversion.description>
+
+    <!-- EN: change style -->
+    <AM_ChangeStyle.label>Stil ändern</AM_ChangeStyle.label>
+    <!-- EN: Change the styling of an item or building. Bear in mind that only the styles present in the colony's primary ideo can be used to swap (this can be changed in mod options to allow ALL possible styles). -->
+    <AM_ChangeStyle.description>Ändert den Stil eines Gegenstands oder Gebäudes. Beachte, dass nur die Stile der Hauptideologie der Kolonie zur Auswahl stehen (in den Mod-Optionen kannst du ALLE möglichen Stile zulassen).</AM_ChangeStyle.description>
+
+    <!-- EN: change style, random -->
+    <AM_ChangeStyleRandom.label>Stil ändern, zufällig</AM_ChangeStyleRandom.label>
+    <!-- EN: Change the styling of an item or building to a random supported style. Bear in mind that only the styles present in the colony's primary ideo can be used to swap (this can be changed in mod options to allow ALL possible styles). -->
+    <AM_ChangeStyleRandom.description>Ändert den Stil eines Gegenstands oder Gebäudes in einen zufälligen passenden Stil. Beachte, dass nur die Stile der Hauptideologie der Kolonie zur Auswahl stehen (in den Mod-Optionen kannst du ALLE möglichen Stile zulassen).</AM_ChangeStyleRandom.description>
+
+    <!-- EN: change style on area -->
+    <AM_ChangeStyleRadius.label>Stil im Umkreis ändern</AM_ChangeStyleRadius.label>
+    <!-- EN: Change the styling of items or buildings in an area. Bear in mind that only the styles present in the colony's primary ideo can be used to swap (this can be changed in mod options to allow ALL possible styles). -->
+    <AM_ChangeStyleRadius.description>Ändert den Stil von Gegenständen oder Gebäuden in einem Umkreis. Beachte, dass nur die Stile der Hauptideologie der Kolonie zur Auswahl stehen (in den Mod-Optionen kannst du ALLE möglichen Stile zulassen).</AM_ChangeStyleRadius.description>
+
+    <!-- EN: change style, map-wide -->
+    <AM_ChangeStyle_AllMap.label>Stil ändern, ganze Karte</AM_ChangeStyle_AllMap.label>
+    <!-- EN: Change the styling of all items or buildings in the whole map. Bear in mind that only the styles present in the colony's primary ideo can be used to swap (this can be changed in mod options to allow ALL possible styles). -->
+    <AM_ChangeStyle_AllMap.description>Ändert den Stil aller Gegenstände oder Gebäude auf der ganzen Karte. Beachte, dass nur die Stile der Hauptideologie der Kolonie zur Auswahl stehen (in den Mod-Optionen kannst du ALLE möglichen Stile zulassen).</AM_ChangeStyle_AllMap.description>
+
+    <!-- EN: swap style A with style B, map-wide -->
+    <AM_ChangeStyle_AllMap_Swap.label>Stil A durch Stil B ersetzen, ganze Karte</AM_ChangeStyle_AllMap_Swap.label>
+    <!-- EN: Swaps all objects in the map belonging to style A to style B, leaving all other styled objects untouched. Bear in mind that only the styles present in the colony's primary ideo can be used to swap (this can be changed in mod options to allow ALL possible styles). -->
+    <AM_ChangeStyle_AllMap_Swap.description>Ändert bei allen Objekten auf der Karte Stil A in Stil B. Objekte mit anderen Stilen bleiben unberührt. Beachte, dass nur die Stile der Hauptideologie der Kolonie zur Auswahl stehen (in den Mod-Optionen kannst du ALLE möglichen Stile zulassen).</AM_ChangeStyle_AllMap_Swap.description>
+</LanguageData>

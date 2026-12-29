@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: ocular dryad -->
+    <AM_Dryad_Ocular.label>okulare Dryade</AM_Dryad_Ocular.label>
+
+    <!-- EN: spitter dryad -->
+    <AM_Dryad_Spitter.label>Speierdryade</AM_Dryad_Spitter.label>
+
+    <!-- EN: corruptor dryad -->
+    <AM_Dryad_Corruptor.label>Verderberdryade</AM_Dryad_Corruptor.label>
+
+    <!-- EN: unstable dryad -->
+    <AM_Dryad_Unstable.label>instabile Dryade</AM_Dryad_Unstable.label>
+
+    <!-- EN: tumorous dryad -->
+    <AM_Dryad_Tumorous.label>wuchernde Dryade</AM_Dryad_Tumorous.label>
+</LanguageData>

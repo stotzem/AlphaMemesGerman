@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: no ocular trees -->
+    <AM_OcularTrees_TreesDesired.stages.0.label>keine Augenbäume</AM_OcularTrees_TreesDesired.stages.0.label>
+    <!-- EN: There are no ocular trees around, and I feel nervous being outside of their soothing gaze. -->
+    <AM_OcularTrees_TreesDesired.stages.0.description>Hier gibt es keine Augenbäume, und ohne ihren beruhigenden Blick werde ich nervös.</AM_OcularTrees_TreesDesired.stages.0.description>
+    <!-- EN: scarce ocular trees -->
+    <AM_OcularTrees_TreesDesired.stages.1.label>spärliche Augenbäume</AM_OcularTrees_TreesDesired.stages.1.label>
+    <!-- EN: There are very few ocular trees around. -->
+    <AM_OcularTrees_TreesDesired.stages.1.description>Hier gibt es nur sehr wenige Augenbäume.</AM_OcularTrees_TreesDesired.stages.1.description>
+    <!-- EN: adequate ocular trees -->
+    <AM_OcularTrees_TreesDesired.stages.2.label>ausreichend Augenbäume</AM_OcularTrees_TreesDesired.stages.2.label>
+    <!-- EN: I recently saw a wide variety of ocular trees. -->
+    <AM_OcularTrees_TreesDesired.stages.2.description>Ich habe vor Kurzem viele verschiedene Augenbäume gesehen.</AM_OcularTrees_TreesDesired.stages.2.description>
+    <!-- EN: amazing ocular trees -->
+    <AM_OcularTrees_TreesDesired.stages.3.label>fantastische Augenbäume</AM_OcularTrees_TreesDesired.stages.3.label>
+    <!-- EN: I am surrounded by several beautiful, massive ocular trees. Their unblinking gaze is glorious! -->
+    <AM_OcularTrees_TreesDesired.stages.3.description>Mehrere schöne, gewaltige Augenbäume umgeben mich. Ihr starrer Blick ist herrlich!</AM_OcularTrees_TreesDesired.stages.3.description>
+    <!-- EN: sublime ocular forest -->
+    <AM_OcularTrees_TreesDesired.stages.4.label>erhabener Augenwald</AM_OcularTrees_TreesDesired.stages.4.label>
+    <!-- EN: The whole region is covered in the sublime gaze of the ocular trees - a physical seat of morality! -->
+    <AM_OcularTrees_TreesDesired.stages.4.description>Die ganze Gegend liegt unter dem erhabenen Blick der Augenbäume – ein greifbarer Sitz der Moral!</AM_OcularTrees_TreesDesired.stages.4.description>
+</LanguageData>

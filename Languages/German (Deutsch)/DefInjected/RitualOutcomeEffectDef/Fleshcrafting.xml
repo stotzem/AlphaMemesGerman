@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <AM_FleshCraftingFuneralOutcome.description>Je nach Ritualqualität erhalten Teilnehmer zwischen {MINMOOD} und {MAXMOOD} Stimmung für {MOODDAYS} Tage.</AM_FleshCraftingFuneralOutcome.description>
+    <!-- EN: Terrible -->
+    <AM_FleshCraftingFuneralOutcome.outcomeChances.0.label>Schrecklich</AM_FleshCraftingFuneralOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was terrible! The speaker just botched the whole operation and we couldn't recover any healthy organs. What a mess. -->
+    <AM_FleshCraftingFuneralOutcome.outcomeChances.0.description>Das Ritual '{0}' war schrecklich! Der Redner hat die ganze Operation verpfuscht, und wir konnten keine gesunden Organe retten. Was für eine Sauerei.</AM_FleshCraftingFuneralOutcome.outcomeChances.0.description>
+    <!-- EN: Lackluster -->
+    <AM_FleshCraftingFuneralOutcome.outcomeChances.1.label>Mittelmäßig</AM_FleshCraftingFuneralOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was lackluster. The speech was long-winded and did not honour them. At least we got some useful body parts out of the whole fiasco. -->
+    <AM_FleshCraftingFuneralOutcome.outcomeChances.1.description>Das Ritual '{0}' war mittelmäßig. Die Rede war langatmig und wurde dem Verstorbenen nicht gerecht. Immerhin hat uns das ganze Fiasko ein paar brauchbare Körperteile eingebracht.</AM_FleshCraftingFuneralOutcome.outcomeChances.1.description>
+    <!-- EN: Good -->
+    <AM_FleshCraftingFuneralOutcome.outcomeChances.2.label>Gut</AM_FleshCraftingFuneralOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was good. The speaker's final words provided a path for everyone to move on. We got some useful body parts out of our fallen colleague. -->
+    <AM_FleshCraftingFuneralOutcome.outcomeChances.2.description>Das Ritual '{0}' war gut. Die abschließenden Worte des Redners halfen allen, nach vorn zu blicken. Unser gefallener Gefährte hat uns einige brauchbare Körperteile hinterlassen.</AM_FleshCraftingFuneralOutcome.outcomeChances.2.description>
+    <!-- EN: Amazing -->
+    <AM_FleshCraftingFuneralOutcome.outcomeChances.3.label>Fantastisch</AM_FleshCraftingFuneralOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was heartwarming. The speech was captivating and heartfelt, and everyone came away focused on good memories. We salvaged many body parts and our fallen colleague will be forever part of us, in some cases literally. -->
+    <AM_FleshCraftingFuneralOutcome.outcomeChances.3.description>Das Ritual '{0}' war herzerwärmend. Die Rede war mitreißend und aufrichtig, und alle gingen mit guten Erinnerungen nach Hause. Wir haben viele Körperteile gerettet, und unser gefallener Gefährte wird für immer ein Teil von uns sein, in manchen Fällen buchstäblich.</AM_FleshCraftingFuneralOutcome.outcomeChances.3.description>
+    <!-- EN: moral guide present -->
+    <AM_FleshCraftingFuneralOutcome.comps.0.label>Moralischer Führer anwesend</AM_FleshCraftingFuneralOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <AM_FleshCraftingFuneralOutcome.comps.1.label>Teilnehmerzahl</AM_FleshCraftingFuneralOutcome.comps.1.label>
+</LanguageData>

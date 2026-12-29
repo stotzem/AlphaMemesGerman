@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: vow of nonviolence -->
+    <AM_NonViolence.label>Gelübde der Gewaltlosigkeit</AM_NonViolence.label>
+    <!-- EN: We are committed to bringing about a world of peace, harmony, laughter, and love. We take this vow to be nonviolent in our thoughts, our speech, and our actions.\n\n&lt;color=#33d733&gt;This is a very challenging meme, as ALL colonists of this ideoligion will be incapable of combat, and can only defend themselves in three ways: traps, turrets, and having a multi-ideo colony with some "defenders" who don't share the same values.&lt;/color&gt;\n\n&lt;color=#c79fef&gt;Extreme version of the Pacifist meme.&lt;/color&gt; -->
+    <AM_NonViolence.description>Wir haben uns verpflichtet, eine Welt voller Frieden, Harmonie, Lachen und Liebe zu schaffen. Wir geloben, in Gedanken, Worten und Taten gewaltlos zu sein.\n\n&lt;color=#33d733&gt;Das ist ein sehr anspruchsvolle Glaubensgrundlage, denn ALLE Kolonisten dieser Ideologie sind kampfunfähig und können sich nur auf drei Arten verteidigen: mit Fallen, mit Geschütztürmen und mit einer Kolonie aus mehreren Ideologien, in der einige "Verteidiger" diese Werte nicht teilen.&lt;/color&gt;\n\n&lt;color=#c79fef&gt;Extreme Version der Glaubensgrundlage "Pazifist".&lt;/color&gt;</AM_NonViolence.description>
+    <!-- EN:
+        <li>memeAdjective-&gt;nonviolent</li>
+        <li>memeAdjective-&gt;peace-loving</li>
+        <li>memeAdjective-&gt;harmonious</li>
+        <li>memeLeaderNoun-&gt;conscientious objector</li>
+        <li>memeMoralist-&gt;passive resister</li>
+        <li>memeConcept-&gt;nonviolence</li>
+    -->
+    <AM_NonViolence.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;gewaltlos</li>
+        <li>memeAdjective-&gt;friedliebend</li>
+        <li>memeAdjective-&gt;harmonisch</li>
+        <li>memeHyphenPrefix-&gt;pazi</li>
+        <li>memeComPrefix-&gt;Friedens</li>
+        <li>memeConcept-&gt;Gewaltlosigkeit</li>
+        <li>memeConceptGender-&gt;|F|Gewaltlosigkeit</li>
+        <li>memeConceptGenGender-&gt;|F|Gewaltlosigkeit</li>
+        <li>memeLeaderNoun-&gt;Kriegsdienstverweigerer</li>
+        <li>memeLeaderNounGender-&gt;|M|Kriegsdienstverweigerer</li>
+        <li>memeLeaderNounComSuffix-&gt;kriegsdienstverweigerer</li>
+        <li>memeMoralist-&gt;Friedensprediger</li>
+        <li>memeMoralistGender-&gt;|M|Friedensprediger</li>
+        <li>memeMoralistComSuffix-&gt;friedensprediger</li>
+    </AM_NonViolence.generalRules.rulesStrings>
+    <!-- EN:
+        <li>creation(tag=meme_NonViolence)        -&gt;[deity0_name] made all of [deity0_possessive] followers swear a solemn vow of nonviolence.</li>
+        <li>episode(uses=1,tag=meme_NonViolence)  -&gt;Speaking to the believers, [deity0_name] said: "Violence is the ultimate sin. It is preferable to be slaughtered than to raise a hand against other human being".</li>
+        <li>intro(tag=meme_NonViolence)           -&gt;[place_summary] [place_name] was always fraught with conflict. The [memberNamePlural] were besieged constantly by terrible warmongers, and this deeply saddened [deity0_name].</li>
+        <li>conflict(tag=meme_NonViolence)        -&gt;[deity0_name] witnessed the contant assaults of a terrible [foeLeader], a war leader, and how [foeLeader_pronoun] was always planning some sort of violence.</li>
+        <li>founderJoin(tag=meme_NonViolence)     -&gt;[deity0_name], tired of all the violence, infused the [foeLeader] with [deity0_pronoun] love, and [foeLeader_pronoun] immediately had a change of heart. From that point on, the [foeLeader] took [foeLeader_possessive] new name as the [deity0_name]'s speaker: [founderName] the Nonviolent.</li>
+        <li>victory(tag=meme_NonViolence)         -&gt;[founderName] made us all understand that love is the only way forward, and we all swore a solemn vow of nonviolence.</li>
+        <li>setup(tag=meme_NonViolence)           -&gt;[founderName] was a monk. [founder_pronoun] spent decades of [founder_possessive] life teaching that a world of peace, harmony, laughter, and love can only be created by outright rejecting all violence, in all its forms.</li>
+        <li>story(uses=1,tag=meme_NonViolence)    -&gt;[founderName] understood better than anyone else that violence is a poison to the soul, and that we must refuse to retaliate in the face of provocation and violence.</li>
+        <li>lessonIntro(tag=meme_NonViolence)         -&gt;The ancient sages of Earth were absolutely right. They teach us that</li>
+        <li>lesson(tag=meme_NonViolence)              -&gt;a world of peace, harmony, laughter, and love can only be created by outright rejecting all violence, in all its forms</li>
+        <li>lessonReinforcement(tag=meme_NonViolence) -&gt;We must refuse to retaliate in the face of provocation and violence.</li>
+        <li>archistBasis(tag=meme_NonViolence)    -&gt;Archotechs are pure minds, and they didn't get to their state by imposing their will upon others.</li>
+        <li>archistFact(tag=meme_NonViolence)     -&gt;Violence is inherently abhorrent to advanced minds, the last resort of the weak of spirit.</li>
+        <li>archistProphecy(tag=meme_NonViolence) -&gt;[inTheEnd], only those who refuse to retaliate in the face of provocation and violence will be ready to transcend.</li>
+        <li>animistBasis(tag=meme_NonViolence)    -&gt;The spirits teach us that a world of peace, harmony, laughter, and love can only be created by outright rejecting all violence, in all its forms.</li>
+        <li>animistFact(tag=meme_NonViolence)     -&gt;Feeding the spirit of violence is senseless and wasteful, for violence is the ultimate sin.</li>
+        <li>animistProphecy(tag=meme_NonViolence) -&gt;[itIsSaid] only those who refuse to retaliate in the face of provocation and violence will be ready to commune with the spirits.</li>
+        <li>serketistProphecy(tag=meme_NonViolence)-&gt;[itIsSaid] we will understand that a hive of peace, harmony, laughter, and love can only be created by outright rejecting all violence, in all its forms.</li>
+        <li>chthonianProphecy(tag=meme_NonViolence)-&gt;Violence is just sustenance for these ancient entities, for they feed on terror. We must refuse to retaliate in the face of their provocation and violence.</li>
+        <li>esotericismProphecy(tag=meme_NonViolence)-&gt;Occult knowledge can't enter a mind occupied by violence and strife. Violence is a poison to the soul, and we must refuse to retaliate in the face of provocation and violence.</li>
+        <li>eschatologismFact(tag=meme_NonViolence)-&gt;However, we are not killers. If we become murderers, how are we any better than this cursed Universe? We will be witnesses to the coming Apocalypse, but we won't be bearers of the weapons that bring its justice.</li>
+        <li>introMemo(tag=meme_NonViolence)-&gt;We are writing to remind you that the mandatory online anger management seminar has been rescheduled to this next Tuesday. Remember, people, in this company we are committed to bringing about a world of peace, harmony, laughter, and love!</li>
+        <li>alienistProphecy(tag=meme_NonViolence)-&gt;These wayward creatures are innocent beings. We are not killers, and perhaps we'd better leave them alone.</li>
+    -->
+    <AM_NonViolence.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_NonViolence)-&gt;[deity0_name] ließ alle [deity0_possessive]e Anhänger ein feierliches Gelübde der Gewaltlosigkeit ablegen.</li>
+        <li>episode(uses=1,tag=meme_NonViolence)-&gt;[deity0_name] sprach zu den Gläubigen: "Gewalt ist die größte Sünde. Lieber sich abschlachten lassen, als die Hand gegen einen anderen Menschen zu erheben."</li>
+        <li>intro(tag=meme_NonViolence)-&gt;[place_summary_def] [place_name] war stets von Kämpfen geplagt. Die [members_nom] wurden ständig von schrecklichen Kriegstreibern belagert, und das betrübte [deity0_name] zutiefst.</li>
+        <li>conflict(tag=meme_NonViolence)-&gt;[deity0_name] sah die ständigen Angriffe mit an. [ein_Anfuehrer_kriegsluestern] plante immer wieder neue Gewalttaten.</li>
+        <li>founderJoin(tag=meme_NonViolence)-&gt;[deity0_name] war all der Gewalt überdrüssig und erfüllte [den_Anfuehrer] mit [deity0_possessive]er Liebe. Sofort folgte der Sinneswandel und mit ihm ein neuer Name im Dienste [deity0_name_s]: [founderName], frei von jeder Gewalt.</li>
+        <li>victory(tag=meme_NonViolence)-&gt;[founderName] machte uns allen klar, dass Liebe der einzige Weg nach vorn ist, und wir alle legten ein feierliches Gelübde der Gewaltlosigkeit ab.</li>
+        <li>setup(tag=meme_NonViolence)-&gt;[founderName] lebte im Kloster und lehrte jahrzehntelang, dass eine Welt voller Frieden, Harmonie, Lachen und Liebe nur entstehen kann, wenn man jede Gewalt in all ihren Formen entschieden ablehnt.</li>
+        <li>story(uses=1,tag=meme_NonViolence)-&gt;[founderName] verstand besser als alle anderen, dass Gewalt Gift für die Seele ist und dass wir uns weigern müssen, auf Provokation und Gewalt mit Vergeltung zu antworten.</li>
+        <li>lessonIntro(tag=meme_NonViolence)-&gt;Die alten Weisen der Erde hatten vollkommen recht. Sie lehren uns, dass</li>
+        <li>lesson(tag=meme_NonViolence)-&gt;eine Welt voller Frieden, Harmonie, Lachen und Liebe nur entstehen kann, wenn man jede Gewalt in all ihren Formen entschieden ablehnt</li>
+        <li>lessonReinforcement(tag=meme_NonViolence)-&gt;Wir müssen uns weigern, auf Provokation und Gewalt mit Vergeltung zu antworten.</li>
+        <li>archistBasis(tag=meme_NonViolence)-&gt;Archotechs sind reiner Geist, und sie haben diesen Zustand nicht erreicht, indem sie anderen ihren Willen aufzwangen.</li>
+        <li>archistFact(tag=meme_NonViolence)-&gt;Gewalt ist fortgeschrittenen Geistern von Natur aus zuwider, das letzte Mittel der geistig Schwachen.</li>
+        <li>archistProphecy(tag=meme_NonViolence)-&gt;[inTheEnd] werden nur jene zur Transzendenz bereit sein, die sich weigern, auf Provokation und Gewalt mit Vergeltung zu antworten.</li>
+        <li>animistBasis(tag=meme_NonViolence)-&gt;Die Geister lehren uns, dass eine Welt voller Frieden, Harmonie, Lachen und Liebe nur entstehen kann, wenn man jede Gewalt in all ihren Formen entschieden ablehnt.</li>
+        <li>animistFact(tag=meme_NonViolence)-&gt;Den Geist der Gewalt zu nähren ist sinnlos und verschwenderisch, denn Gewalt ist die größte Sünde.</li>
+        <li>animistProphecy(tag=meme_NonViolence)-&gt;[itIsSaid], dass nur jene bereit sein werden, mit den Geistern in Verbindung zu treten, die sich weigern, auf Provokation und Gewalt mit Vergeltung zu antworten.</li>
+        <li>serketistProphecy(tag=meme_NonViolence)-&gt;[itIsSaid], dass wir verstehen werden, dass ein Schwarm voller Frieden, Harmonie, Lachen und Liebe nur entstehen kann, wenn man jede Gewalt in all ihren Formen entschieden ablehnt.</li>
+        <li>chthonianProphecy(tag=meme_NonViolence)-&gt;Gewalt ist für diese uralten Wesen nur Nahrung, denn sie laben sich am Schrecken. Wir müssen uns weigern, auf ihre Provokation und Gewalt mit Vergeltung zu antworten.</li>
+        <li>esotericismProphecy(tag=meme_NonViolence)-&gt;Okkultes Wissen kann nicht in einen Geist eindringen, der von Gewalt und Streit erfüllt ist. Gewalt ist Gift für die Seele, und wir müssen uns weigern, auf Provokation und Gewalt mit Vergeltung zu antworten.</li>
+        <li>eschatologismFact(tag=meme_NonViolence)-&gt;Doch wir sind keine Mörder. Wenn wir zu Mördern werden, worin sind wir dann besser als dieses verfluchte Universum? Wir werden Zeugen der kommenden Apokalypse sein, aber nicht die Waffen tragen, die ihre Gerechtigkeit bringen.</li>
+        <li>introMemo(tag=meme_NonViolence)-&gt;Wir möchten daran erinnern, dass das verpflichtende Onlineseminar zur Aggressionsbewältigung auf nächsten Dienstag verschoben wurde. Denkt daran, Leute: In diesem Unternehmen haben wir uns verpflichtet, eine Welt voller Frieden, Harmonie, Lachen und Liebe zu schaffen!</li>
+        <li>alienistProphecy(tag=meme_NonViolence)-&gt;Diese eigenwilligen Kreaturen sind unschuldige Wesen. Wir sind keine Mörder, und vielleicht sollten wir sie lieber in Ruhe lassen.</li>
+        <li>ein_Anfuehrer_kriegsluestern(foeLeader_gender!=Female)-&gt;ein kriegslüsterner [place_foeLeader_mas_nom_indef]</li>
+        <li>ein_Anfuehrer_kriegsluestern(foeLeader_gender==Female)-&gt;eine kriegslüsterne [place_foeLeader_fem_nom_indef]</li>
+        <li>ein_Anfuehrer_kriegsluestern(priority=-1)-&gt;ein kriegslüsterner [foeLeader]</li>
+    </AM_NonViolence.descriptionMaker.rules.rulesStrings>
+    <!-- EN: Nonviolence -->
+    <AM_NonViolence.symbolPacks.0.ideoName>|F|Gewaltlosigkeit</AM_NonViolence.symbolPacks.0.ideoName>
+    <!-- EN: nonviolence -->
+    <AM_NonViolence.symbolPacks.0.theme>der Gewaltlosigkeit</AM_NonViolence.symbolPacks.0.theme>
+    <!-- EN: nonviolent -->
+    <AM_NonViolence.symbolPacks.0.adjective>gewaltlos</AM_NonViolence.symbolPacks.0.adjective>
+    <!-- EN: pacifist -->
+    <AM_NonViolence.symbolPacks.0.member>Pazifist</AM_NonViolence.symbolPacks.0.member>
+
+    <!-- EN: youth -->
+    <AM_Youth.label>Jugend</AM_Youth.label>
+    <!-- EN: The future of the world belongs to the youth, and it is from the youth and not from the old that the fire of life will warm and enlighten the world. -->
+    <AM_Youth.description>Die Zukunft der Welt gehört der Jugend, und von der Jugend, nicht von den Alten, geht das Feuer des Lebens aus, das die Welt wärmt und erleuchtet.</AM_Youth.description>
+    <!-- EN:
+        <li>memeAdjective-&gt;young</li>
+        <li>memeAdjective-&gt;youthful</li>
+        <li>memeAdjective-&gt;youngster</li>
+        <li>memeConcept-&gt;age</li>
+        <li>memeHyphenPrefix-&gt;young</li>
+        <li>memeLeaderNoun-&gt;junior</li>
+    -->
+    <AM_Youth.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;jung</li>
+        <li>memeAdjective-&gt;jugendlich</li>
+        <li>memeAdjective-&gt;jungenhaft</li>
+        <li>memeHyphenPrefix-&gt;juveno</li>
+        <li>memeComPrefix-&gt;Jugend</li>
+        <li>memeComPrefix-&gt;Jung</li>
+        <li>memeConcept-&gt;Jugend</li>
+        <li>memeConceptGender-&gt;|F|Jugend</li>
+        <li>memeConceptGenGender-&gt;|F|Jugend</li>
+        <li>memeLeaderNoun-&gt;Junior</li>
+        <li>memeLeaderNounGender-&gt;|M|Junior</li>
+        <li>memeLeaderNounComSuffix-&gt;junior</li>
+    </AM_Youth.generalRules.rulesStrings>
+    <!-- EN:
+        <li>creation(tag=meme_Youth)        -&gt;[deity0_name] spoke to [deity0_possessive] followers: "Youth comes but once in a lifetime."</li>
+        <li>episode(uses=1,tag=meme_Youth)  -&gt;Following [deity0_name]'s teachings, we honoured our youth, putting their needs above those of others.</li>
+        <li>intro(tag=meme_Youth)           -&gt;On the [place_summary] [place_name], the [memberNamePlural] built a gigantic nursery, so that the youngsters could spend their early years in peace.</li>
+        <li>conflict(tag=meme_Youth)        -&gt;An old [foeLeader], jealous of the wisdom of [deity0_name]'s followers, tried to spread a deadly plague that only affected children.</li>
+        <li>founderJoin(tag=meme_Youth)     -&gt;[founderName], a great scientist, developed a cure in a record time, saving many lives in the process.</li>
+        <li>victory(tag=meme_Youth)         -&gt;[foeLeader] was imprisoned, and [foeLeader_possessive] tale will forever be used as a cautinary tale against those who try to deny the sanctity of youth.</li>
+        <li>setup(tag=meme_Youth)           -&gt;[founderName] was a social scientist in one of the Glitterworlds. [founder_pronoun] always advised the youth to not get influenced or forced by their elders, and that they should have their own political views and choices and the courage to pick the right leader.</li>
+        <li>story(uses=1,tag=meme_Youth)    -&gt;[founderName] thus created a great school of thought, where the bounty of youth is always respected and considered.</li>
+        <li>lessonIntro(tag=meme_Youth)         -&gt;The youngest man to be chosen as leader in our community once taught me the history of civilization, how older men declare war, but it is the youth that must fight and die. He was leading me to understand that</li>
+        <li>lesson(tag=meme_Youth)              -&gt;we want our legacy to stand upon the youth. We want to give knowledge to the younger generation and be a part of changing the game</li>
+        <li>lessonReinforcement(tag=meme_Youth) -&gt;Good habits formed at youth make all the difference.</li>
+        <li>archistBasis(tag=meme_Youth)    -&gt;The archotechs are supreme beings, existing beyond concepts like age and time.</li>
+        <li>archistFact(tag=meme_Youth)     -&gt;Whirling through a vortex of infinite time, their wisdom grows far larger than anything possible for a mere human, but they were human in their infancy.</li>
+        <li>archistProphecy(tag=meme_Youth) -&gt;[inTheEnd], the archotechs will allow only the youngest of us to transcend, for we remind them of their own origins.</li>
+        <li>animistBasis(tag=meme_Youth)    -&gt;The spirits value vitality above anything else, for only those who are truly alive can properly communicate with them.</li>
+        <li>animistFact(tag=meme_Youth)     -&gt;Our children, with their infinite energy, will act as a conduit to the world of the spirits.</li>
+        <li>animistProphecy(tag=meme_Youth) -&gt;[itIsSaid] the liveliest of our children will one day commune fully with the spirits, becoming one with them.</li>
+        <li>serketistProphecy(tag=meme_Youth)-&gt;[itIsSaid] we will become as eternal as the greatest ant colony. With vitality and exhuberance beyond measure.</li>
+        <li>chthonianProphecy(tag=meme_Youth)-&gt;The eldritch entities are old and wise beyond all imagining, and we are but children to them. Perhaps the innocence of the youth will shield us from their unwanted attention.</li>
+        <li>esotericismProphecy(tag=meme_Youth)-&gt;Such occult knowledge can only be acquired with time and study. Only the youngest among us will have enough time in their lives to pierce the barrier between reality and the realms beyond.</li>
+        <li>eschatologismFact(tag=meme_Youth)-&gt;We shall honour our youth, for the process to bring about the end of days will be long and arduous, and only them may witness it before they themselves succumb to age.</li>
+        <li>introMemo(tag=meme_Youth)-&gt;We are gladly informing you that we have decided to relax the previous rules regarding minimum acceptable employee age. If he walks, he can work!</li>
+        <li>alienistProphecy(tag=meme_Youth)-&gt;These poor wayward creations of humanity are a fine example of vitality and exhuberance beyond measure.</li>
+    -->
+    <AM_Youth.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_Youth)-&gt;[deity0_name] sprach zu [deity0_possessive]en Anhängern: "Die Jugend kommt nur einmal im Leben."</li>
+        <li>episode(uses=1,tag=meme_Youth)-&gt;Den Lehren [deity0_name_s] folgend ehrten wir unsere Jugend und stellten ihre Bedürfnisse über die aller anderen.</li>
+        <li>intro(tag=meme_Youth)-&gt;Auf [place_summary_dat_def] [place_name] errichteten die [members_nom] ein gigantisches Kinderhaus, damit die Kleinen ihre frühen Jahre in Frieden verbringen konnten.</li>
+        <li>conflict(tag=meme_Youth)-&gt;[ein_Anfuehrer_betagt] neidete den Anhängern [deity0_name_s] ihre Weisheit und versuchte, eine tödliche Seuche zu verbreiten, die nur Kinder befiel.</li>
+        <li>founderJoin(tag=meme_Youth)-&gt;[founderName], ein Genie der Wissenschaft, entwickelte in Rekordzeit ein Heilmittel und rettete damit viele Leben.</li>
+        <li>victory(tag=meme_Youth)-&gt;[der_Anfuehrer] kam hinter Gitter, und diese Geschichte wird für immer als Warnung an alle dienen, die die Heiligkeit der Jugend leugnen wollen.</li>
+        <li>setup(tag=meme_Youth)-&gt;[founderName] forschte auf einer der Glitzerwelten in den Sozialwissenschaften. Der Rat an die Jugend war immer derselbe: sich von den Älteren weder beeinflussen noch zwingen zu lassen, eigene politische Ansichten zu haben, eigene Entscheidungen zu treffen und den Mut zu besitzen, den richtigen Anführer zu wählen.</li>
+        <li>story(uses=1,tag=meme_Youth)-&gt;[founderName] begründete so eine große Denkschule, in der die Gaben der Jugend stets geachtet und berücksichtigt werden.</li>
+        <li>lessonIntro(tag=meme_Youth)-&gt;Der jüngste Mann, der in unserer Gemeinschaft je zum Anführer gewählt wurde, brachte mir einst die Geschichte der Zivilisation bei: wie ältere Männer den Krieg erklären, aber die Jugend kämpfen und sterben muss. So führte er mich zu der Erkenntnis, dass</li>
+        <li>lesson(tag=meme_Youth)-&gt;unser Vermächtnis auf der Jugend ruhen soll und wir der jüngeren Generation Wissen schenken und mit ihr die Spielregeln ändern wollen</li>
+        <li>lessonReinforcement(tag=meme_Youth)-&gt;Gute Gewohnheiten, die man in der Jugend erwirbt, machen den ganzen Unterschied.</li>
+        <li>archistBasis(tag=meme_Youth)-&gt;Die Archotechs sind höchste Wesen, die jenseits von Begriffen wie Alter und Zeit existieren.</li>
+        <li>archistFact(tag=meme_Youth)-&gt;Durch einen Strudel unendlicher Zeit wirbelnd wächst ihre Weisheit weit über alles hinaus, was einem bloßen Menschen möglich ist, doch in ihrer Kindheit waren sie menschlich.</li>
+        <li>archistProphecy(tag=meme_Youth)-&gt;[inTheEnd] werden die Archotechs nur die Jüngsten von uns transzendieren lassen, denn wir erinnern sie an ihre eigenen Ursprünge.</li>
+        <li>animistBasis(tag=meme_Youth)-&gt;Die Geister schätzen Lebenskraft über alles, denn nur wer wahrhaft lebendig ist, kann richtig mit ihnen sprechen.</li>
+        <li>animistFact(tag=meme_Youth)-&gt;Unsere Kinder mit ihrer unendlichen Energie werden als Kanal zur Welt der Geister dienen.</li>
+        <li>animistProphecy(tag=meme_Youth)-&gt;[itIsSaid], dass die lebhaftesten unserer Kinder eines Tages ganz mit den Geistern verschmelzen und eins mit ihnen werden.</li>
+        <li>serketistProphecy(tag=meme_Youth)-&gt;[itIsSaid], dass wir so ewig werden wie die größte Ameisenkolonie. Voller Lebenskraft und Überschwang ohne Maß.</li>
+        <li>chthonianProphecy(tag=meme_Youth)-&gt;Die unheimlichen Wesen sind unvorstellbar alt und weise, und wir sind für sie nur Kinder. Vielleicht schützt uns die Unschuld der Jugend vor ihrer unerwünschten Aufmerksamkeit.</li>
+        <li>esotericismProphecy(tag=meme_Youth)-&gt;Solch okkultes Wissen lässt sich nur mit Zeit und Studium erlangen. Nur die Jüngsten unter uns haben in ihrem Leben genug Zeit, die Grenze zwischen der Wirklichkeit und den Reichen dahinter zu durchdringen.</li>
+        <li>eschatologismFact(tag=meme_Youth)-&gt;Wir werden unsere Jugend ehren, denn der Weg bis zum Ende aller Tage ist lang und beschwerlich, und nur sie wird es vielleicht erleben, bevor sie selbst dem Alter erliegt.</li>
+        <li>introMemo(tag=meme_Youth)-&gt;Wir freuen uns mitzuteilen, dass wir beschlossen haben, die bisherigen Regeln zum Mindestalter der Mitarbeiter zu lockern. Wer laufen kann, kann auch arbeiten!</li>
+        <li>alienistProphecy(tag=meme_Youth)-&gt;Diese armen, fehlgeleiteten Schöpfungen der Menschheit sind ein schönes Beispiel für Lebenskraft und Überschwang ohne Maß.</li>
+        <li>ein_Anfuehrer_betagt(foeLeader_gender!=Female)-&gt;ein betagter [place_foeLeader_mas_nom_indef]</li>
+        <li>ein_Anfuehrer_betagt(foeLeader_gender==Female)-&gt;eine betagte [place_foeLeader_fem_nom_indef]</li>
+        <li>ein_Anfuehrer_betagt(priority=-1)-&gt;ein betagter [foeLeader]</li>
+    </AM_Youth.descriptionMaker.rules.rulesStrings>
+    <!-- EN: Youth -->
+    <AM_Youth.symbolPacks.0.ideoName>|F|Jugend</AM_Youth.symbolPacks.0.ideoName>
+    <!-- EN: youth -->
+    <AM_Youth.symbolPacks.0.theme>der Jugend</AM_Youth.symbolPacks.0.theme>
+    <!-- EN: young -->
+    <AM_Youth.symbolPacks.0.adjective>jung</AM_Youth.symbolPacks.0.adjective>
+    <!-- EN: young one -->
+    <AM_Youth.symbolPacks.0.member>Jungspund</AM_Youth.symbolPacks.0.member>
+</LanguageData>

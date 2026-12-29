@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: volatile -->
+    <AM_Mood_Volatile.label>wechselhaft</AM_Mood_Volatile.label>
+    <!-- EN: We won't let our fragile egos dictate our lives. We refuse to be shackled by the thin veil of reality. We will peer beyond.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonist mood will fluctuate every day at random between -15 and +15. -->
+    <AM_Mood_Volatile.description>Wir lassen unser Leben nicht von unserem zerbrechlichen Ego bestimmen. Wir weigern uns, uns vom dünnen Schleier der Wirklichkeit fesseln zu lassen. Wir werden dahinter blicken.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Die Stimmung der Kolonisten schwankt täglich zufällig zwischen -15 und +15.</AM_Mood_Volatile.description>
+    <!-- EN: Spiders in my face -->
+    <AM_Mood_Volatile.comps.0.thoughtStageDescriptions.0>Spinnen in meinem Gesicht</AM_Mood_Volatile.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Clown in the sky looking at me -->
+    <AM_Mood_Volatile.comps.0.thoughtStageDescriptions.1>Ein Clown am Himmel starrt mich an</AM_Mood_Volatile.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Liquorice tastes like betrayal -->
+    <AM_Mood_Volatile.comps.0.thoughtStageDescriptions.2>Lakritz schmeckt nach Verrat</AM_Mood_Volatile.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: The voices won't stop -->
+    <AM_Mood_Volatile.comps.0.thoughtStageDescriptions.3>Die Stimmen hören nicht auf</AM_Mood_Volatile.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: I feel like turpentine -->
+    <AM_Mood_Volatile.comps.0.thoughtStageDescriptions.4>Ich fühle mich wie Terpentin</AM_Mood_Volatile.comps.0.thoughtStageDescriptions.4>
+    <!-- EN: All cheese is obnoxious -->
+    <AM_Mood_Volatile.comps.0.thoughtStageDescriptions.5>Käse ist grundsätzlich unausstehlich</AM_Mood_Volatile.comps.0.thoughtStageDescriptions.5>
+    <!-- EN: Have you ever seen tomorrow? -->
+    <AM_Mood_Volatile.comps.0.thoughtStageDescriptions.6>Hast du je das Morgen gesehen?</AM_Mood_Volatile.comps.0.thoughtStageDescriptions.6>
+    <!-- EN: I can feel the inside of my skin -->
+    <AM_Mood_Volatile.comps.0.thoughtStageDescriptions.7>Ich spüre die Innenseite meiner Haut</AM_Mood_Volatile.comps.0.thoughtStageDescriptions.7>
+    <!-- EN: My flesh vessel is itchy -->
+    <AM_Mood_Volatile.comps.0.thoughtStageDescriptions.8>Mein Fleischgefäß juckt</AM_Mood_Volatile.comps.0.thoughtStageDescriptions.8>
+</LanguageData>

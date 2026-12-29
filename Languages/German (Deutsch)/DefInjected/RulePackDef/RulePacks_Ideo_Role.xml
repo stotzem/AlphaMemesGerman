@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN:
+        <li>r_roleName-&gt;Master architect</li>
+    -->
+    <AM_MasterArchitect.rulePack.rulesStrings>
+        <li>r_roleName-&gt;Baumeister</li>
+    </AM_MasterArchitect.rulePack.rulesStrings>
+
+    <!-- EN:
+        <li>r_roleName-&gt;Master stylist</li>
+    -->
+    <AM_MasterStylist.rulePack.rulesStrings>
+        <li>r_roleName-&gt;Stilmeister</li>
+    </AM_MasterStylist.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: small -->
+    <AM_RoomSize_Small.label>klein</AM_RoomSize_Small.label>
+    <!-- EN: Large rooms and caverns remind us too much of the dangerous outdoors. We prefer tight, cramped accomodations. -->
+    <AM_RoomSize_Small.description>Große Räume und Höhlen erinnern uns zu sehr an die gefährliche Außenwelt. Wir bevorzugen enge, beengte Unterkünfte.</AM_RoomSize_Small.description>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: increased -->
+    <AM_LearningRate_Increased.label>erhöht</AM_LearningRate_Increased.label>
+    <!-- EN: The minds of children are fertile ground, ready to be shaped and cultivated. -->
+    <AM_LearningRate_Increased.description>Der Geist von Kindern ist fruchtbarer Boden, bereit, geformt und gepflegt zu werden.</AM_LearningRate_Increased.description>
+
+    <!-- EN: normal -->
+    <AM_LearningRate_Normal.label>normal</AM_LearningRate_Normal.label>
+    <!-- EN: Children should learn and grow at their own pace, guided by natural curiosity and the wisdom of their elders. -->
+    <AM_LearningRate_Normal.description>Kinder sollten in ihrem eigenen Tempo lernen und wachsen, geleitet von natürlicher Neugier und der Weisheit der Älteren.</AM_LearningRate_Normal.description>
+
+    <!-- EN: decreased -->
+    <AM_LearningRate_Decreased.label>verringert</AM_LearningRate_Decreased.label>
+    <!-- EN: Childhood should be a time of simplicity and play. Overburdening young minds with excessive learning only leads to stress and a loss of innocence. -->
+    <AM_LearningRate_Decreased.description>Die Kindheit sollte eine Zeit der Einfachheit und des Spiels sein. Wer junge Köpfe mit zu viel Lernen überlastet, erzeugt nur Stress und raubt ihnen die Unschuld.</AM_LearningRate_Decreased.description>
+</LanguageData>

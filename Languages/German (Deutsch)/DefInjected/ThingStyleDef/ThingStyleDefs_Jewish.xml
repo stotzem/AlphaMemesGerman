@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: duckbill axe -->
+    <AM_Jewish_DuckBillAxe.overrideLabel>Entenschnabelaxt</AM_Jewish_DuckBillAxe.overrideLabel>
+
+    <!-- EN: leaf short sword -->
+    <AM_Jewish_ShortSword.overrideLabel>blattförmiges Kurzschwert</AM_Jewish_ShortSword.overrideLabel>
+
+    <!-- EN: javelin -->
+    <AM_Jewish_Javelin.overrideLabel>Wurfspieß</AM_Jewish_Javelin.overrideLabel>
+
+    <!-- EN: chanith -->
+    <AM_Jewish_Chanith.overrideLabel>Chanith</AM_Jewish_Chanith.overrideLabel>
+
+    <!-- EN: kidhohn -->
+    <AM_Jewish_Spear.overrideLabel>Kidhohn</AM_Jewish_Spear.overrideLabel>
+
+    <!-- EN: leaf dagger -->
+    <AM_Jewish_Knife.overrideLabel>blattförmiger Dolch</AM_Jewish_Knife.overrideLabel>
+
+    <!-- EN: leaf sword -->
+    <AM_Jewish_Sword.overrideLabel>blattförmiges Schwert</AM_Jewish_Sword.overrideLabel>
+</LanguageData>

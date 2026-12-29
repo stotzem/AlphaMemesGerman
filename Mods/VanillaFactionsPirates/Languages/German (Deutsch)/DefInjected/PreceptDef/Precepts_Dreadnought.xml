@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: dreadnought funeral -->
+    <AM_DreadnoughtFuneral.label>Dreadnought-Beerdigung</AM_DreadnoughtFuneral.label>
+    <!-- EN: A gathering to witness the venerated deceased be turned into a true machine of war. -->
+    <AM_DreadnoughtFuneral.description>Eine Zusammenkunft, bei der wir miterleben, wie der verehrte Verstorbene in eine wahre Kriegsmaschine verwandelt wird.</AM_DreadnoughtFuneral.description>
+    <!-- EN: {PAWN_nameDef} should be put in a sarcophagus warcasket, so even in death they can serve! -->
+    <AM_DreadnoughtFuneral.extraTextPawnDeathLetter>{PAWN_nameDef} sollte in ein Sarkophag-Warcasket gelegt werden, um selbst im Tod noch zu dienen!</AM_DreadnoughtFuneral.extraTextPawnDeathLetter>
+
+    <!-- EN: crypto funeral -->
+    <AM_DreadnoughtCryptoFuneral.label>Kryptobeerdigung</AM_DreadnoughtCryptoFuneral.label>
+    <!-- EN: A gathering to witness our friend be preserved for the future. -->
+    <AM_DreadnoughtCryptoFuneral.description>Eine Zusammenkunft, bei der wir miterleben, wie unser Freund für die Zukunft bewahrt wird.</AM_DreadnoughtCryptoFuneral.description>
+    <!-- EN: {PAWN_nameDef} should be saved in crypto sleep so {PAWN_possessive} friends and family can know they are safe -->
+    <AM_DreadnoughtCryptoFuneral.extraTextPawnDeathLetter>{PAWN_nameDef} sollte im Kryptoschlaf bewahrt werden, damit Freunde und Familie Gewissheit haben.</AM_DreadnoughtCryptoFuneral.extraTextPawnDeathLetter>
+</LanguageData>

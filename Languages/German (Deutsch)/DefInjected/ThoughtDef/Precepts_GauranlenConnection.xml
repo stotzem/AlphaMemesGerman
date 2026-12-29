@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: connected to a gauranlen tree -->
+    <AM_GauranlenConnection_Forbidden.stages.0.label>mit Gauralanbaum verbunden</AM_GauranlenConnection_Forbidden.stages.0.label>
+    <!-- EN: I'm connected to a parasitic alien tree. It's disgusting. I refuse to tend to it and its disgusting progeny. -->
+    <AM_GauranlenConnection_Forbidden.stages.0.description>Ich bin mit einem parasitären außerirdischen Baum verbunden. Das ist widerlich. Ich weigere mich, ihn und seine ekelhafte Brut zu pflegen.</AM_GauranlenConnection_Forbidden.stages.0.description>
+
+    <!-- EN: cut Gauranlen tree -->
+    <AM_GauranlenConnection_Forbidden_CutGauranlenTree.stages.0.label>Gauralanbaum fällen</AM_GauranlenConnection_Forbidden_CutGauranlenTree.stages.0.label>
+    <!-- EN: Our colony has gotten rid of another of those parasitic alien trees. Good riddance! -->
+    <AM_GauranlenConnection_Forbidden_CutGauranlenTree.stages.0.description>Unsere Kolonie ist wieder einen dieser parasitären außerirdischen Bäume losgeworden. Den wären wir los!</AM_GauranlenConnection_Forbidden_CutGauranlenTree.stages.0.description>
+</LanguageData>

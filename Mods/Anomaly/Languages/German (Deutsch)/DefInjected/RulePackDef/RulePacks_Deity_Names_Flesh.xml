@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN:
+        <li>r_deityName-&gt;The Gorefather</li>
+        <li>r_deityName-&gt;The Sinewlord</li>
+        <li>r_deityName-&gt;The Fleshtyrant</li>
+        <li>r_deityName-&gt;The Carnagebringer</li>
+        <li>r_deityName-&gt;The Rotgiver</li>
+        <li>r_deityName-&gt;The Fleshrend</li>
+    -->
+    <AM_NamerDeityFlesh.rulePack.rulesStrings>
+        <li>r_deityName-&gt;Der Blutvater</li>
+        <li>r_deityName-&gt;Der Sehnenfürst</li>
+        <li>r_deityName-&gt;Der Fleischtyrann</li>
+        <li>r_deityName-&gt;Der Gemetzelbringer</li>
+        <li>r_deityName-&gt;Der Fäulnisspender</li>
+        <li>r_deityName-&gt;Der Fleischreißer</li>
+    </AM_NamerDeityFlesh.rulePack.rulesStrings>
+</LanguageData>

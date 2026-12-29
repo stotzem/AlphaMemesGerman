@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: desired -->
+    <AM_Megaliths_Desired.label>erwünscht</AM_Megaliths_Desired.label>
+    <!-- EN: We honour our ancestors by erecting huge monuments that both defy and glorify nature. They will truly withstand the test of time.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists desire the construction of megalithic monuments (found in the Misc category), expecting one to be built for every three members of the colony. This requires expectations to be Moderate or higher to trigger.\n\n&lt;color=#E5E54C&gt;NOTE:&lt;/color&gt;\n - To build the megaliths you NEED the Neolithic structure, without it you won't be able to build them and colonists will just be sad. -->
+    <AM_Megaliths_Desired.description>Wir ehren unsere Vorfahren, indem wir riesige Monumente errichten, die der Natur trotzen und sie zugleich verherrlichen. Sie werden den Test der Zeit wahrhaft bestehen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten wünschen sich den Bau megalithischer Monumente (zu finden in der Kategorie Diverses) und erwarten eines pro drei Mitglieder der Kolonie. Das gilt erst ab mäßigen Erwartungen.\n\n&lt;color=#E5E54C&gt;Hinweis:&lt;/color&gt;\n - Um die Megalithen zu bauen, BRAUCHST du die neolithische Struktur. Ohne sie kannst du sie nicht bauen, und die Kolonisten sind einfach nur traurig.</AM_Megaliths_Desired.description>
+</LanguageData>

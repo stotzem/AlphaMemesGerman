@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: desired -->
+    <AM_AnimalSlaughter_Desired.label>erwünscht</AM_AnimalSlaughter_Desired.label>
+    <!-- EN: The abominable genetically modified creations of humanity must be culled. We have no compunctions about consuming their flesh, as long as we are hunting them in the wild. -->
+    <AM_AnimalSlaughter_Desired.description>Die abscheulichen genetisch veränderten Schöpfungen der Menschheit müssen ausgemerzt werden. Wir haben keine Skrupel, ihr Fleisch zu essen, solange wir sie in der Wildnis jagen.</AM_AnimalSlaughter_Desired.description>
+    <!-- EN: Someone slaughtered an animal -->
+    <AM_AnimalSlaughter_Desired.comps.1.description>Jemand hat ein Tier geschlachtet</AM_AnimalSlaughter_Desired.comps.1.description>
+</LanguageData>

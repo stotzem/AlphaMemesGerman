@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: abhorrent -->
+    <AM_Bonding_Abhorrent.label>verhasst</AM_Bonding_Abhorrent.label>
+    <!-- EN: Humanity has been damaging the whole galaxy by trying to turn it into a pale imitation of old Earth. These genetically modified animals should be destroyed, and relying on them for anything is obscene.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists will receive no bonus mood from animal nuzzling. -->
+    <AM_Bonding_Abhorrent.description>Die Menschheit hat der ganzen Galaxie geschadet, weil sie aus ihr einen blassen Abklatsch der alten Erde machen wollte. Diese genetisch veränderten Tiere gehören vernichtet, und sich in irgendetwas auf sie zu verlassen, ist obszön.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten erhalten keinen Stimmungsbonus durch Tierberührungen.</AM_Bonding_Abhorrent.description>
+</LanguageData>

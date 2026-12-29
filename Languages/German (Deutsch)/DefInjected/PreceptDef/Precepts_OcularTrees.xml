@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: desired -->
+    <AM_OcularTrees_Desired.label>erwünscht</AM_OcularTrees_Desired.label>
+    <!-- EN: The strange alien gaze of the ocular trees is soothing.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Bear in mind, ocular trees are added by Alpha Animals or Alpha Biomes. If you don't have these mods, you won't have any way to get the trees. -->
+    <AM_OcularTrees_Desired.description>Der seltsame, fremdartige Blick der Augenbäume ist beruhigend.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Beachte: Augenbäume stammen aus Alpha Animals oder Alpha Biomes. Ohne diese Mods kommst du nicht an die Bäume.</AM_OcularTrees_Desired.description>
+    <!-- EN: No ocular trees -->
+    <AM_OcularTrees_Desired.comps.0.thoughtStageDescriptions.0>Keine Augenbäume</AM_OcularTrees_Desired.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Scarce ocular trees (less than 50 trees) -->
+    <AM_OcularTrees_Desired.comps.0.thoughtStageDescriptions.1>Spärliche Augenbäume (weniger als 50 Bäume)</AM_OcularTrees_Desired.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Adequate ocular trees (less than 500 trees) -->
+    <AM_OcularTrees_Desired.comps.0.thoughtStageDescriptions.2>Ausreichend Augenbäume (weniger als 500 Bäume)</AM_OcularTrees_Desired.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Amazing ocular trees (less than 1000 trees) -->
+    <AM_OcularTrees_Desired.comps.0.thoughtStageDescriptions.3>Fantastische Augenbäume (weniger als 1000 Bäume)</AM_OcularTrees_Desired.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: Sublime ocular forest (more than 1000 trees) -->
+    <AM_OcularTrees_Desired.comps.0.thoughtStageDescriptions.4>Erhabener Augenwald (mehr als 1000 Bäume)</AM_OcularTrees_Desired.comps.0.thoughtStageDescriptions.4>
+
+    <!-- EN: indifferent -->
+    <AM_OcularTrees_Indifferent.label>gleichgültig</AM_OcularTrees_Indifferent.label>
+    <!-- EN: What a weird tree. Yuck. -->
+    <AM_OcularTrees_Indifferent.description>Was für ein seltsamer Baum. Igitt.</AM_OcularTrees_Indifferent.description>
+</LanguageData>

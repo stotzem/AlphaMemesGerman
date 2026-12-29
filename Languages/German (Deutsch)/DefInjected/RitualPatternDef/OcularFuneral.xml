@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Once a {IDEO} member dies, other {MEMBERS} witness {RITUAL_labelDef} to see the deceased turned into a beautiful beast of corruption -->
+    <AM_OcularFuneralPattern.ritualExpectedDesc>Wenn ein Mitglied von {IDEO} stirbt, sehen die anderen {MEMBERS} beim Ritual '{RITUAL_label}' zu, wie der Verstorbene in eine wunderschöne Bestie der Verderbnis verwandelt wird</AM_OcularFuneralPattern.ritualExpectedDesc>
+</LanguageData>

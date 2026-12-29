@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: required -->
+    <AM_Pain_Required.label>benötigt</AM_Pain_Required.label>
+    <!-- EN: To endure nerve-shattering pain is to prove my strength and moral worth. Avoiding it is a sign of weakness. -->
+    <AM_Pain_Required.description>Wer nervenzerreißenden Schmerz erträgt, beweist Stärke und moralischen Wert. Ihn zu meiden, ist ein Zeichen von Schwäche.</AM_Pain_Required.description>
+    <!-- EN: Pain -->
+    <AM_Pain_Required.comps.0.description>Schmerz</AM_Pain_Required.comps.0.description>
+    <!-- EN: No pain (masochist trait) -->
+    <AM_Pain_Required.comps.1.description>Kein Schmerz (Merkmal Masochist)</AM_Pain_Required.comps.1.description>
+</LanguageData>

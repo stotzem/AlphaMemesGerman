@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: terrible tantrum -->
+    <AM_TerribleTantrum.stages.0.label>schreckliches Zerstörungsritual</AM_TerribleTantrum.stages.0.label>
+    <!-- EN: That tantrum was a waste of time. We barely did anything. -->
+    <AM_TerribleTantrum.stages.0.description>Dieser Wutanfall war Zeitverschwendung. Wir haben kaum etwas ausgerichtet.</AM_TerribleTantrum.stages.0.description>
+
+    <!-- EN: lackluster tantrum -->
+    <AM_LacklusterTantrum.stages.0.label>mittelmäßiges Zerstörungsritual</AM_LacklusterTantrum.stages.0.label>
+    <!-- EN: That tantrum could've been a lot better. I think I chose my targets wrong. -->
+    <AM_LacklusterTantrum.stages.0.description>Dieser Wutanfall hätte viel besser sein können. Ich glaube, ich habe mir die falschen Ziele ausgesucht.</AM_LacklusterTantrum.stages.0.description>
+
+    <!-- EN: good tantrum -->
+    <AM_GoodTantrum.stages.0.label>gutes Zerstörungsritual</AM_GoodTantrum.stages.0.label>
+    <!-- EN: That tantrum was enjoyable. Got some of the anger and bad feelings out so we can move on. -->
+    <AM_GoodTantrum.stages.0.description>Dieser Wutanfall hat Spaß gemacht. Ein Teil der Wut und der schlechten Gefühle ist raus, jetzt können wir nach vorn blicken.</AM_GoodTantrum.stages.0.description>
+
+    <!-- EN: amazing tantrum -->
+    <AM_AmazingTantrum.stages.0.label>fantastisches Zerstörungsritual</AM_AmazingTantrum.stages.0.label>
+    <!-- EN: That tantrum was so satisfying. I got to destroy so much, I'm excited for the new start. -->
+    <AM_AmazingTantrum.stages.0.description>Dieser Wutanfall war so befriedigend. Ich durfte so viel zerstören und freue mich auf den Neuanfang.</AM_AmazingTantrum.stages.0.description>
+</LanguageData>

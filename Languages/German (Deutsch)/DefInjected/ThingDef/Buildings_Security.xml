@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: blunt trap -->
+    <AM_TrapBlunt.label>Wuchtfalle</AM_TrapBlunt.label>
+    <!-- EN: A heavy burlap sack filled with sand, connected to a touch-activated trigger. When the victim disturbs the trigger, the sack springs forth and bludgeons the victim. Contrary to other traps, these can be placed next to each other. Animals can sense these when calm. -->
+    <AM_TrapBlunt.description>Ein schwerer, mit Sand gefüllter Jutesack an einem Auslöser, der auf Berührung reagiert. Löst ein Opfer ihn aus, schnellt der Sack hervor und erschlägt es fast. Anders als andere Fallen kann man diese direkt nebeneinander aufstellen. Tiere bemerken sie, solange sie ruhig sind.</AM_TrapBlunt.description>
+</LanguageData>

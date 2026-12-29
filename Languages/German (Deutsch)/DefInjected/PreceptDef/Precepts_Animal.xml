@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: despised -->
+    <AM_AnimalDespised.label>verachtet</AM_AnimalDespised.label>
+    <!-- EN: This animal is considered by believers to be especially abhorrent, which means it must be hunted and exterminated at all costs. -->
+    <AM_AnimalDespised.description>Dieses Tier gilt den Gläubigen als besonders abscheulich. Es muss um jeden Preis gejagt und ausgerottet werden.</AM_AnimalDespised.description>
+</LanguageData>

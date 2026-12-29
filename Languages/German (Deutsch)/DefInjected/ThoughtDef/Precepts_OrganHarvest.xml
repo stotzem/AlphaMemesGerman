@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: harvested organ -->
+    <AM_OrganUse_Torturous.stages.0.label>hat ein Organ entnommen</AM_OrganUse_Torturous.stages.0.label>
+    <!-- EN: I tortured someone and harvested organs while he was still alive. What an exquisite deliverance of suffering. -->
+    <AM_OrganUse_Torturous.stages.0.description>Ich habe jemanden gefoltert und bei lebendigem Leib Organe entnommen. Was für ein erlesenes Leid.</AM_OrganUse_Torturous.stages.0.description>
+
+    <!-- EN: harvested organ -->
+    <AM_OrganUse_Know_Torturous.stages.0.label>hat ein Organ entnommen</AM_OrganUse_Know_Torturous.stages.0.label>
+
+    <!-- EN: organ harvested -->
+    <AM_OrganUse_Know_Torturous_Mood.stages.0.label>Organ entnommen</AM_OrganUse_Know_Torturous_Mood.stages.0.label>
+    <!-- EN: A colonist tortured someone and harvested organs while he was still alive. Glorious! -->
+    <AM_OrganUse_Know_Torturous_Mood.stages.0.description>Ein Kolonist hat jemanden gefoltert und bei lebendigem Leib Organe entnommen. Herrlich!</AM_OrganUse_Know_Torturous_Mood.stages.0.description>
+</LanguageData>

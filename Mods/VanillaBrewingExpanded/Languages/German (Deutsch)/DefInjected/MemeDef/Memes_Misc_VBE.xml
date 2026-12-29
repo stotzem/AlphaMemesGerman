@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: tea primacy -->
+    <AM_TeaPrimacy.label>Tee hat Vorrang</AM_TeaPrimacy.label>
+    <!-- EN: Tea is everything to us—comfort, culture, and ritual. We start our day with it, solve problems over it, and celebrate through it. Those who don’t drink tea just don’t understand what they’re missing. -->
+    <AM_TeaPrimacy.description>Tee ist alles für uns: Trost, Kultur und Ritual. Wir beginnen den Tag mit ihm, lösen Probleme bei ihm und feiern mit ihm. Wer keinen Tee trinkt, weiß einfach nicht, was ihm entgeht.</AM_TeaPrimacy.description>
+    <!-- EN:
+        <li>memeCreed-&gt;brew</li>
+        <li>memeCreed-&gt;steep</li>
+        <li>memeCreed-&gt;sip</li>
+        <li>memeCreed-&gt;infuse</li>
+        <li>memeCreed-&gt;ceremony</li>
+        <li>memeConcept-&gt;tranquility</li>
+        <li>memeConcept-&gt;aroma</li>
+        <li>memeAdjective-&gt;soothing</li>
+        <li>memeAdjective-&gt;refined</li>
+        <li>memeAdjective-&gt;calming</li>
+        <li>memeHyphenPrefix-&gt;tea</li>
+        <li>memeHyphenPrefix-&gt;brew</li>
+        <li>memeHyphenPrefix-&gt;leaf</li>
+        <li>memeLeaderNoun-&gt;tea-master</li>
+        <li>memeLeaderNoun-&gt;brewmaster</li>
+        <li>memeLeaderNoun-&gt;infuser</li>
+        <li>memeLeaderAdjective-&gt;serene</li>
+        <li>memeLeaderAdjective-&gt;aromatic</li>
+        <li>memeLeaderAdjective-&gt;mindful</li>
+        <li>memeMoralist-&gt;tea-sage</li>
+    -->
+    <AM_TeaPrimacy.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;wohltuend</li>
+        <li>memeAdjective-&gt;verfeinert</li>
+        <li>memeAdjective-&gt;beruhigend</li>
+        <li>memeComPrefix-&gt;Tee</li>
+        <li>memeComPrefix-&gt;Blatt</li>
+        <li>memeConcept-&gt;Gelassenheit</li>
+        <li>memeConcept-&gt;Aroma</li>
+        <li>memeConceptGender-&gt;|F|Gelassenheit</li>
+        <li>memeConceptGender-&gt;|N|Aroma</li>
+        <li>memeConceptGenGender-&gt;|F|Gelassenheit</li>
+        <li>memeConceptGenGender-&gt;|N|Aromas</li>
+        <li>memeLeaderNoun-&gt;Teemeister</li>
+        <li>memeLeaderNoun-&gt;Braumeister</li>
+        <li>memeLeaderNoun-&gt;Aufgießer</li>
+        <li>memeLeaderNounGender-&gt;|M|Teemeister</li>
+        <li>memeLeaderNounGender-&gt;|M|Braumeister</li>
+        <li>memeLeaderNounGender-&gt;|M|Aufgießer</li>
+        <li>memeLeaderNounComSuffix-&gt;teemeister</li>
+        <li>memeLeaderNounComSuffix-&gt;braumeister</li>
+        <li>memeLeaderNounComSuffix-&gt;aufgießer</li>
+        <li>memeLeaderAdjective-&gt;gelassen</li>
+        <li>memeLeaderAdjective-&gt;aromatisch</li>
+        <li>memeLeaderAdjective-&gt;achtsam</li>
+        <li>memeMoralist-&gt;Teeweiser</li>
+        <li>memeCreed-&gt;Kanne</li>
+        <li>memeCreed-&gt;Aufguss</li>
+        <li>memeCreed-&gt;Zeremonie</li>
+        <li>memeCreed-&gt;Teestube</li>
+        <li>memeCreedGender-&gt;|F|Kanne</li>
+        <li>memeCreedGender-&gt;|M|Aufguss</li>
+        <li>memeCreedGender-&gt;|F|Zeremonie</li>
+        <li>memeCreedGender-&gt;|F|Teestube</li>
+        <li>memeCreedComSuffix-&gt;kanne</li>
+        <li>memeCreedComSuffix-&gt;aufguss</li>
+        <li>memeCreedComSuffix-&gt;zeremonie</li>
+        <li>memeCreedComSuffix-&gt;teestube</li>
+        <li>memeCreedGenderComSuffix-&gt;|F|kanne</li>
+        <li>memeCreedGenderComSuffix-&gt;|M|aufguss</li>
+        <li>memeCreedGenderComSuffix-&gt;|F|zeremonie</li>
+        <li>memeCreedGenderComSuffix-&gt;|F|teestube</li>
+    </AM_TeaPrimacy.generalRules.rulesStrings>
+    <!-- EN:
+        <li>creation(tag=meme_TeaPrimacy)        -&gt;[deity0_name] gifted humanity the first tea leaves, teaching us that tranquility and focus are the true paths to enlightenment. This is [deity0_name]'s gift to the tea-drinkers.</li>
+        <li>episode(uses=1,tag=meme_TeaPrimacy)  -&gt;[deity0_name] brewed the first sacred pot, sharing its warmth and wisdom with [deity0_possessive] people, and thus began the tradition of tea.</li>
+        <li>intro(tag=meme_TeaPrimacy)           -&gt;When the first tea-drinkers gathered in the [place_summary] [place_name], they shared a pot of freshly brewed tea, offering thanks to the [deity0_type] [deity0_name] for its calming embrace.</li>
+        <li>conflict(tag=meme_TeaPrimacy)        -&gt;A rival [foeLeader] tried to outlaw tea, but the [memberNamePlural] resisted with peaceful gatherings, converting their oppressors through the power of a perfect brew.</li>
+        <li>founderJoin(tag=meme_TeaPrimacy)     -&gt;The wise [founderName] brewed the first ceremonial tea in [place_name], inspiring a movement rooted in serenity and mindfulness.</li>
+        <li>victory(tag=meme_TeaPrimacy)         -&gt;[founderName] outmaneuvered [foeLeader] at the [place_powerCenter], offering a cup of tea so soothing that it ended all hostilities.</li>
+        <li>setup(tag=meme_TeaPrimacy)           -&gt;In a world of chaos, [founderName] envisioned a society grounded in the calming ritual of tea.</li>
+        <li>story(uses=1,tag=meme_TeaPrimacy)    -&gt;[founderName] gathered the weary and the restless, showing them the path to peace through the shared ritual of brewing and drinking tea.</li>
+        <li>lessonIntro(tag=meme_TeaPrimacy)         -&gt;You might not realize this, but as I took a sip of tea, I understood this truth: through every cup,</li>
+        <li>lesson(tag=meme_TeaPrimacy)              -&gt;we find peace in simplicity and strength in mindfulness</li>
+        <li>lessonReinforcement(tag=meme_TeaPrimacy) -&gt;Never forget this truth, for each cup of tea is a moment of clarity in an otherwise chaotic world.</li>
+        <li>archistBasis(tag=meme_TeaPrimacy)    -&gt;The archotechs value focus and precision, and nothing clears the mind like a perfectly brewed cup of tea.</li>
+        <li>archistFact(tag=meme_TeaPrimacy)     -&gt;The archotechs engineered the finest tea plants, ensuring humanity could always find serenity in the leaf.</li>
+        <li>archistFact(tag=meme_TeaPrimacy)     -&gt;To the archotechs, tea rituals are a vital component of human harmony and efficiency.</li>
+        <li>archistProphecy(tag=meme_TeaPrimacy) -&gt;[inTheEnd], the archotechs will brew a tea so perfect that it unites all minds in a single moment of enlightenment.</li>
+        <li>animistFact(tag=meme_TeaPrimacy)     -&gt;Every tea leaf holds a spirit of its own, and each brew honors the essence of the earth.</li>
+        <li>animistFact(tag=meme_TeaPrimacy)     -&gt;The spirits of water and leaf dance together in harmony, creating a brew that soothes the soul.</li>
+        <li>animistFact(tag=meme_TeaPrimacy)     -&gt;Tea is a gift from the spirits, teaching us patience, tranquility, and gratitude with every cup.</li>
+        <li>serketistProphecy(tag=meme_TeaPrimacy)-&gt;[itIsSaid] that sacred insects pollinate the finest tea plants, their labor infusing the leaves with unparalleled wisdom.</li>
+        <li>chthonianProphecy(tag=meme_TeaPrimacy)-&gt;The ancient gods of the earth delight in the ritual of tea, their whispers carried in the steam of every brew.</li>
+        <li>esotericismProphecy(tag=meme_TeaPrimacy)-&gt;The secrets of the universe lie in the swirling patterns of tea leaves, where every brew reveals a hidden truth.</li>
+        <li>eschatologismFact(tag=meme_TeaPrimacy)-&gt;At the end of days, kettles will boil endlessly, and all will drink together in an eternal state of calm.</li>
+        <li>introMemo(tag=meme_TeaPrimacy)-&gt;To: All Employees. Subject: Tea Time Culture at Work. It has come to our attention that productivity is being significantly impacted by excessive tea breaks. While we understand the importance of mindfulness, please remember that the quarterly budget cannot be steeped like a fine oolong. Consider this your invitation to a balanced tea culture—savor, but also work.</li>
+        <li>alienistProphecy(tag=meme_TeaPrimacy)-&gt;The harmony of the galaxy begins with a shared pot of tea, bridging the gaps between species with its soothing warmth.</li>
+    -->
+    <AM_TeaPrimacy.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_TeaPrimacy)-&gt;[deity0_name] schenkte der Menschheit die ersten Teeblätter und lehrte uns, dass Ruhe und Konzentration die wahren Wege zur Erleuchtung sind. Das ist das Geschenk [deity0_name_s] an die Teetrinker.</li>
+        <li>episode(uses=1,tag=meme_TeaPrimacy)-&gt;[deity0_name] brühte die erste heilige Kanne auf und teilte ihre Wärme und Weisheit mit [deity0_possessive]em Volk, und so begann die Tradition des Tees.</li>
+        <li>intro(tag=meme_TeaPrimacy)-&gt;Als sich die ersten Teetrinker auf [place_summary_dat_def] [place_name] versammelten, teilten sie eine Kanne frisch gebrühten Tees und dankten [deity0_name] für seine beruhigende Umarmung.</li>
+        <li>conflict(tag=meme_TeaPrimacy)-&gt;[ein_Anfuehrer_rivalisierend] versuchte, den Tee zu verbieten, doch die [members_nom] leisteten mit friedlichen Zusammenkünften Widerstand und bekehrten ihre Unterdrücker durch die Kraft eines perfekten Aufgusses.</li>
+        <li>founderJoin(tag=meme_TeaPrimacy)-&gt;[founderName] brühte in weiser Voraussicht den ersten zeremoniellen Tee in [place_name] auf und inspirierte eine Bewegung, die auf Gelassenheit und Achtsamkeit gründet.</li>
+        <li>victory(tag=meme_TeaPrimacy)-&gt;[founderName] überlistete [den_Anfuehrer] vor [place_powerCenter_dat_def] mit einer Tasse Tee, die so wohltuend war, dass sie allen Feindseligkeiten ein Ende setzte.</li>
+        <li>setup(tag=meme_TeaPrimacy)-&gt;In einer Welt voller Chaos träumte [founderName] von einer Gesellschaft, die auf dem beruhigenden Ritual des Tees gründet.</li>
+        <li>story(uses=1,tag=meme_TeaPrimacy)-&gt;[founderName] versammelte die Müden und Rastlosen und zeigte ihnen durch das gemeinsame Aufbrühen und Trinken von Tee den Weg zum Frieden.</li>
+        <li>lessonIntro(tag=meme_TeaPrimacy)-&gt;Du ahnst es vielleicht nicht, aber als ich an meinem Tee nippte, verstand ich, dass</li>
+        <li>lesson(tag=meme_TeaPrimacy)-&gt;wir mit jeder Tasse Frieden in der Einfachheit und Stärke in der Achtsamkeit finden</li>
+        <li>lessonReinforcement(tag=meme_TeaPrimacy)-&gt;Vergiss diese Wahrheit nie, denn jede Tasse Tee ist ein Moment der Klarheit in einer sonst chaotischen Welt.</li>
+        <li>archistBasis(tag=meme_TeaPrimacy)-&gt;Die Archotechs schätzen Konzentration und Präzision, und nichts klärt den Geist so wie eine perfekt gebrühte Tasse Tee.</li>
+        <li>archistFact(tag=meme_TeaPrimacy)-&gt;Die Archotechs erschufen die feinsten Teepflanzen, damit die Menschheit im Blatt stets Gelassenheit findet.</li>
+        <li>archistFact(tag=meme_TeaPrimacy)-&gt;Für die Archotechs sind Teerituale ein wesentlicher Bestandteil menschlicher Harmonie und Effizienz.</li>
+        <li>archistProphecy(tag=meme_TeaPrimacy)-&gt;[inTheEnd] werden die Archotechs einen so vollkommenen Tee aufbrühen, dass er alle Geister in einem einzigen Moment der Erleuchtung vereint.</li>
+        <li>animistFact(tag=meme_TeaPrimacy)-&gt;Jedes Teeblatt trägt einen eigenen Geist in sich, und jeder Aufguss ehrt die Essenz der Erde.</li>
+        <li>animistFact(tag=meme_TeaPrimacy)-&gt;Die Geister des Wassers und des Blattes tanzen in Harmonie und schaffen einen Aufguss, der die Seele beruhigt.</li>
+        <li>animistFact(tag=meme_TeaPrimacy)-&gt;Tee ist ein Geschenk der Geister, das uns mit jeder Tasse Geduld, Gelassenheit und Dankbarkeit lehrt.</li>
+        <li>serketistProphecy(tag=meme_TeaPrimacy)-&gt;[itIsSaid], dass heilige Insekten die feinsten Teepflanzen bestäuben und dass ihre Arbeit die Blätter mit unvergleichlicher Weisheit erfüllt.</li>
+        <li>chthonianProphecy(tag=meme_TeaPrimacy)-&gt;Die alten Götter der Erde erfreuen sich am Ritual des Tees, und ihr Flüstern steigt mit dem Dampf jedes Aufgusses empor.</li>
+        <li>esotericismProphecy(tag=meme_TeaPrimacy)-&gt;Die Geheimnisse des Universums liegen in den wirbelnden Mustern der Teeblätter, wo jeder Aufguss eine verborgene Wahrheit offenbart.</li>
+        <li>eschatologismFact(tag=meme_TeaPrimacy)-&gt;Am Ende aller Tage werden die Kessel endlos kochen, und alle werden gemeinsam in einem Zustand ewiger Ruhe trinken.</li>
+        <li>introMemo(tag=meme_TeaPrimacy)-&gt;An: alle Mitarbeiter. Betreff: Teekultur am Arbeitsplatz. Uns ist aufgefallen, dass übermäßige Teepausen die Produktivität erheblich beeinträchtigen. Wir verstehen zwar, wie wichtig Achtsamkeit ist, doch denkt bitte daran, dass man das Quartalsbudget nicht ziehen lassen kann wie einen feinen Oolong. Seht dies als Einladung zu einer ausgewogenen Teekultur: genießt, aber arbeitet auch.</li>
+        <li>alienistProphecy(tag=meme_TeaPrimacy)-&gt;Die Harmonie der Galaxie beginnt mit einer gemeinsamen Kanne Tee, deren wohltuende Wärme die Kluft zwischen den Spezies überbrückt.</li>
+        <li>ein_Anfuehrer_rivalisierend(foeLeader_gender!=Female)-&gt;ein rivalisierender [place_foeLeader_mas_nom_indef]</li>
+        <li>ein_Anfuehrer_rivalisierend(foeLeader_gender==Female)-&gt;eine rivalisierende [place_foeLeader_fem_nom_indef]</li>
+        <li>ein_Anfuehrer_rivalisierend(priority=-1)-&gt;ein rivalisierender [foeLeader]</li>
+    </AM_TeaPrimacy.descriptionMaker.rules.rulesStrings>
+    <!-- EN: Steepkeepers -->
+    <AM_TeaPrimacy.symbolPacks.0.ideoName>|N|Teehütertum</AM_TeaPrimacy.symbolPacks.0.ideoName>
+    <!-- EN: tea -->
+    <AM_TeaPrimacy.symbolPacks.0.theme>des Tees</AM_TeaPrimacy.symbolPacks.0.theme>
+    <!-- EN: steeped -->
+    <AM_TeaPrimacy.symbolPacks.0.adjective>durchgezogen</AM_TeaPrimacy.symbolPacks.0.adjective>
+    <!-- EN: tea taster -->
+    <AM_TeaPrimacy.symbolPacks.0.member>Teeverkoster</AM_TeaPrimacy.symbolPacks.0.member>
+    <!-- EN: Brewguardians -->
+    <AM_TeaPrimacy.symbolPacks.1.ideoName>|F|Brauwacht</AM_TeaPrimacy.symbolPacks.1.ideoName>
+    <!-- EN: brew -->
+    <AM_TeaPrimacy.symbolPacks.1.theme>des Aufgusses</AM_TeaPrimacy.symbolPacks.1.theme>
+    <!-- EN: brewed -->
+    <AM_TeaPrimacy.symbolPacks.1.adjective>aufgebrüht</AM_TeaPrimacy.symbolPacks.1.adjective>
+    <!-- EN: tea brewer -->
+    <AM_TeaPrimacy.symbolPacks.1.member>Teebrauer</AM_TeaPrimacy.symbolPacks.1.member>
+    <!-- EN: Leafbinders -->
+    <AM_TeaPrimacy.symbolPacks.2.ideoName>|M|Blattbund</AM_TeaPrimacy.symbolPacks.2.ideoName>
+    <!-- EN: leaf -->
+    <AM_TeaPrimacy.symbolPacks.2.theme>des Blattes</AM_TeaPrimacy.symbolPacks.2.theme>
+    <!-- EN: leaf-bound -->
+    <AM_TeaPrimacy.symbolPacks.2.adjective>blattgebunden</AM_TeaPrimacy.symbolPacks.2.adjective>
+    <!-- EN: infuser -->
+    <AM_TeaPrimacy.symbolPacks.2.member>Aufgießer</AM_TeaPrimacy.symbolPacks.2.member>
+    <!-- EN: Infusivists -->
+    <AM_TeaPrimacy.symbolPacks.3.ideoName>|M|Infusivismus</AM_TeaPrimacy.symbolPacks.3.ideoName>
+    <!-- EN: infusion -->
+    <AM_TeaPrimacy.symbolPacks.3.theme>der Infusion</AM_TeaPrimacy.symbolPacks.3.theme>
+    <!-- EN: infused -->
+    <AM_TeaPrimacy.symbolPacks.3.adjective>durchtränkt</AM_TeaPrimacy.symbolPacks.3.adjective>
+    <!-- EN: tea drinker -->
+    <AM_TeaPrimacy.symbolPacks.3.member>Teetrinker</AM_TeaPrimacy.symbolPacks.3.member>
+
+    <!-- EN: coffee primacy -->
+    <AM_CoffeePrimacy.label>Kaffee hat Vorrang</AM_CoffeePrimacy.label>
+    <!-- EN: Coffee is the fuel that drives our lives. Its rich aroma awakens the body, its bitter taste sharpens the mind, and its daily rituals bring us together. A life without coffee is a life lived without purpose. -->
+    <AM_CoffeePrimacy.description>Kaffee ist der Treibstoff unseres Lebens. Sein volles Aroma weckt den Körper, sein bitterer Geschmack schärft den Geist, und seine täglichen Rituale bringen uns zusammen. Ein Leben ohne Kaffee ist ein Leben ohne Sinn.</AM_CoffeePrimacy.description>
+    <!-- EN:
+        <li>memeCreed-&gt;brew</li>
+        <li>memeCreed-&gt;roast</li>
+        <li>memeCreed-&gt;grind</li>
+        <li>memeCreed-&gt;sip</li>
+        <li>memeCreed-&gt;pour</li>
+        <li>memeConcept-&gt;energy</li>
+        <li>memeConcept-&gt;aroma</li>
+        <li>memeAdjective-&gt;energizing</li>
+        <li>memeAdjective-&gt;bold</li>
+        <li>memeAdjective-&gt;invigorating</li>
+        <li>memeHyphenPrefix-&gt;coffee</li>
+        <li>memeHyphenPrefix-&gt;brew</li>
+        <li>memeHyphenPrefix-&gt;bean</li>
+        <li>memeLeaderNoun-&gt;coffee-master</li>
+        <li>memeLeaderNoun-&gt;barista</li>
+        <li>memeLeaderNoun-&gt;brewmaster</li>
+        <li>memeLeaderAdjective-&gt;energetic</li>
+        <li>memeLeaderAdjective-&gt;alert</li>
+        <li>memeLeaderAdjective-&gt;vigorous</li>
+        <li>memeMoralist-&gt;coffee-sage</li>
+    -->
+    <AM_CoffeePrimacy.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;anregend</li>
+        <li>memeAdjective-&gt;kräftig</li>
+        <li>memeAdjective-&gt;belebend</li>
+        <li>memeComPrefix-&gt;Kaffee</li>
+        <li>memeComPrefix-&gt;Bohnen</li>
+        <li>memeConcept-&gt;Energie</li>
+        <li>memeConcept-&gt;Aroma</li>
+        <li>memeConceptGender-&gt;|F|Energie</li>
+        <li>memeConceptGender-&gt;|N|Aroma</li>
+        <li>memeConceptGenGender-&gt;|F|Energie</li>
+        <li>memeConceptGenGender-&gt;|N|Aromas</li>
+        <li>memeLeaderNoun-&gt;Kaffeemeister</li>
+        <li>memeLeaderNoun-&gt;Barista</li>
+        <li>memeLeaderNoun-&gt;Braumeister</li>
+        <li>memeLeaderNounGender-&gt;|M|Kaffeemeister</li>
+        <li>memeLeaderNounGender-&gt;|M|Barista</li>
+        <li>memeLeaderNounGender-&gt;|M|Braumeister</li>
+        <li>memeLeaderNounComSuffix-&gt;kaffeemeister</li>
+        <li>memeLeaderNounComSuffix-&gt;barista</li>
+        <li>memeLeaderNounComSuffix-&gt;braumeister</li>
+        <li>memeLeaderAdjective-&gt;energisch</li>
+        <li>memeLeaderAdjective-&gt;hellwach</li>
+        <li>memeLeaderAdjective-&gt;tatkräftig</li>
+        <li>memeMoralist-&gt;Kaffeeweiser</li>
+        <li>memeCreed-&gt;Röstung</li>
+        <li>memeCreed-&gt;Rösterei</li>
+        <li>memeCreed-&gt;Mühle</li>
+        <li>memeCreed-&gt;Kanne</li>
+        <li>memeCreedGender-&gt;|F|Röstung</li>
+        <li>memeCreedGender-&gt;|F|Rösterei</li>
+        <li>memeCreedGender-&gt;|F|Mühle</li>
+        <li>memeCreedGender-&gt;|F|Kanne</li>
+        <li>memeCreedComSuffix-&gt;röstung</li>
+        <li>memeCreedComSuffix-&gt;rösterei</li>
+        <li>memeCreedComSuffix-&gt;mühle</li>
+        <li>memeCreedComSuffix-&gt;kanne</li>
+        <li>memeCreedGenderComSuffix-&gt;|F|röstung</li>
+        <li>memeCreedGenderComSuffix-&gt;|F|rösterei</li>
+        <li>memeCreedGenderComSuffix-&gt;|F|mühle</li>
+        <li>memeCreedGenderComSuffix-&gt;|F|kanne</li>
+    </AM_CoffeePrimacy.generalRules.rulesStrings>
+    <!-- EN:
+        <li>creation(tag=meme_CoffeePrimacy)        -&gt;[deity0_name] gifted humanity the first coffee beans, teaching us that alertness and determination are the true paths to enlightenment. This is [deity0_name]'s gift to the coffee-drinkers.</li>
+        <li>episode(uses=1,tag=meme_CoffeePrimacy)  -&gt;[deity0_name] roasted the first sacred beans, sharing their warmth and vigor with [deity0_possessive] people, and thus began the tradition of coffee.</li>
+        <li>intro(tag=meme_CoffeePrimacy)           -&gt;When the first coffee-drinkers gathered in the [place_summary] [place_name], they shared a pot of freshly brewed coffee, offering thanks to the [deity0_type] [deity0_name] for its invigorating embrace.</li>
+        <li>conflict(tag=meme_CoffeePrimacy)        -&gt;A rival [foeLeader] tried to outlaw coffee, but the [memberNamePlural] resisted with determined gatherings, converting their oppressors through the power of a perfect brew.</li>
+        <li>founderJoin(tag=meme_CoffeePrimacy)     -&gt;The wise [founderName] brewed the first ceremonial coffee in [place_name], inspiring a movement rooted in energy and determination.</li>
+        <li>victory(tag=meme_CoffeePrimacy)         -&gt;[founderName] outmaneuvered [foeLeader] at the [place_powerCenter], offering a cup of coffee so invigorating that it ended all hostilities.</li>
+        <li>setup(tag=meme_CoffeePrimacy)           -&gt;In a world of exhaustion, [founderName] envisioned a society grounded in the energizing ritual of coffee.</li>
+        <li>story(uses=1,tag=meme_CoffeePrimacy)    -&gt;[founderName] gathered the weary and the sluggish, showing them the path to purpose through the shared ritual of roasting, brewing, and drinking coffee.</li>
+        <li>lessonIntro(tag=meme_CoffeePrimacy)         -&gt;You might not realize this, but as I took a sip of coffee, I understood this truth: through every cup,</li>
+        <li>lesson(tag=meme_CoffeePrimacy)              -&gt;we find strength in energy and clarity in the boldness of coffee</li>
+        <li>lessonReinforcement(tag=meme_CoffeePrimacy) -&gt;Never forget this truth, for each cup of coffee is a spark of clarity in an otherwise sluggish world.</li>
+        <li>archistBasis(tag=meme_CoffeePrimacy)    -&gt;The archotechs value focus and precision, and nothing sharpens the mind like a perfectly brewed cup of coffee.</li>
+        <li>archistFact(tag=meme_CoffeePrimacy)     -&gt;The archotechs engineered the finest coffee plants, ensuring humanity could always find vigor in the bean.</li>
+        <li>archistFact(tag=meme_CoffeePrimacy)     -&gt;To the archotechs, coffee rituals are a vital component of human productivity and efficiency.</li>
+        <li>archistProphecy(tag=meme_CoffeePrimacy) -&gt;[inTheEnd], the archotechs will brew a coffee so potent that it unites all minds in a single moment of perfect clarity.</li>
+        <li>animistFact(tag=meme_CoffeePrimacy)     -&gt;Every coffee bean holds a spirit of its own, and each brew honors the essence of the earth.</li>
+        <li>animistFact(tag=meme_CoffeePrimacy)     -&gt;The spirits of soil, rain, and bean dance together in harmony, creating a brew that awakens the soul.</li>
+        <li>animistFact(tag=meme_CoffeePrimacy)     -&gt;Coffee is a gift from the spirits, teaching us resilience, vigor, and gratitude with every cup.</li>
+        <li>serketistProphecy(tag=meme_CoffeePrimacy)-&gt;[itIsSaid] that sacred insects pollinate the finest coffee plants, their labor infusing the beans with unparalleled vitality.</li>
+        <li>chthonianProphecy(tag=meme_CoffeePrimacy)-&gt;The ancient gods of the yawning abyss delight in the ritual of coffee, their whispers carried in the steam of every brew.</li>
+        <li>esotericismProphecy(tag=meme_CoffeePrimacy)-&gt;The secrets of the universe lie in the swirling patterns of coffee, where every brew reveals a hidden truth to those alert enough to perceive it.</li>
+        <li>eschatologismFact(tag=meme_CoffeePrimacy)-&gt;At the end of days, roasters will burn endlessly, and all will drink together in an eternal state of wakefulness.</li>
+        <li>introMemo(tag=meme_CoffeePrimacy)-&gt;To: All Employees. Subject: Coffee Culture at Work. It has come to our attention that productivity is being significantly impacted by excessive coffee breaks. While we understand the importance of staying alert, please remember that the quarterly budget cannot be brewed like a fine espresso. Consider this your invitation to a balanced coffee culture—savor, but also work.</li>
+        <li>alienistProphecy(tag=meme_CoffeePrimacy)-&gt;The harmony of the galaxy begins with a shared pot of coffee, bridging the gaps between species with its invigorating warmth.</li>
+    -->
+    <AM_CoffeePrimacy.descriptionMaker.rules.rulesStrings>
+        <li>creation(tag=meme_CoffeePrimacy)-&gt;[deity0_name] schenkte der Menschheit die ersten Kaffeebohnen und lehrte uns, dass Wachheit und Entschlossenheit die wahren Wege zur Erleuchtung sind. Das ist das Geschenk [deity0_name_s] an die Kaffeetrinker.</li>
+        <li>episode(uses=1,tag=meme_CoffeePrimacy)-&gt;[deity0_name] röstete die ersten heiligen Bohnen und teilte ihre Wärme und Kraft mit [deity0_possessive]em Volk, und so begann die Tradition des Kaffees.</li>
+        <li>intro(tag=meme_CoffeePrimacy)-&gt;Als sich die ersten Kaffeetrinker auf [place_summary_dat_def] [place_name] versammelten, teilten sie eine Kanne frisch gebrühten Kaffees und dankten [deity0_name] für seine belebende Umarmung.</li>
+        <li>conflict(tag=meme_CoffeePrimacy)-&gt;[ein_Anfuehrer_rivalisierend] versuchte, den Kaffee zu verbieten, doch die [members_nom] leisteten mit entschlossenen Zusammenkünften Widerstand und bekehrten ihre Unterdrücker durch die Kraft eines perfekten Gebräus.</li>
+        <li>founderJoin(tag=meme_CoffeePrimacy)-&gt;[founderName] brühte in weiser Voraussicht den ersten zeremoniellen Kaffee in [place_name] auf und inspirierte eine Bewegung, die auf Energie und Entschlossenheit gründet.</li>
+        <li>victory(tag=meme_CoffeePrimacy)-&gt;[founderName] überlistete [den_Anfuehrer] vor [place_powerCenter_dat_def] mit einer Tasse Kaffee, die so belebend war, dass sie allen Feindseligkeiten ein Ende setzte.</li>
+        <li>setup(tag=meme_CoffeePrimacy)-&gt;In einer Welt voller Erschöpfung träumte [founderName] von einer Gesellschaft, die auf dem anregenden Ritual des Kaffees gründet.</li>
+        <li>story(uses=1,tag=meme_CoffeePrimacy)-&gt;[founderName] versammelte die Müden und Trägen und zeigte ihnen durch das gemeinsame Rösten, Aufbrühen und Trinken von Kaffee den Weg zu einem Lebenssinn.</li>
+        <li>lessonIntro(tag=meme_CoffeePrimacy)-&gt;Du ahnst es vielleicht nicht, aber als ich an meinem Kaffee nippte, verstand ich, dass</li>
+        <li>lesson(tag=meme_CoffeePrimacy)-&gt;wir mit jeder Tasse Stärke in der Energie und Klarheit in der Kraft des Kaffees finden</li>
+        <li>lessonReinforcement(tag=meme_CoffeePrimacy)-&gt;Vergiss diese Wahrheit nie, denn jede Tasse Kaffee ist ein Funke der Klarheit in einer sonst trägen Welt.</li>
+        <li>archistBasis(tag=meme_CoffeePrimacy)-&gt;Die Archotechs schätzen Konzentration und Präzision, und nichts schärft den Geist so wie eine perfekt gebrühte Tasse Kaffee.</li>
+        <li>archistFact(tag=meme_CoffeePrimacy)-&gt;Die Archotechs erschufen die feinsten Kaffeepflanzen, damit die Menschheit in der Bohne stets neue Kraft findet.</li>
+        <li>archistFact(tag=meme_CoffeePrimacy)-&gt;Für die Archotechs sind Kaffeerituale ein wesentlicher Bestandteil menschlicher Produktivität und Effizienz.</li>
+        <li>archistProphecy(tag=meme_CoffeePrimacy)-&gt;[inTheEnd] werden die Archotechs einen so starken Kaffee aufbrühen, dass er alle Geister in einem einzigen Moment vollkommener Klarheit vereint.</li>
+        <li>animistFact(tag=meme_CoffeePrimacy)-&gt;Jede Kaffeebohne trägt einen eigenen Geist in sich, und jedes Gebräu ehrt die Essenz der Erde.</li>
+        <li>animistFact(tag=meme_CoffeePrimacy)-&gt;Die Geister des Bodens, des Regens und der Bohne tanzen in Harmonie und schaffen ein Gebräu, das die Seele weckt.</li>
+        <li>animistFact(tag=meme_CoffeePrimacy)-&gt;Kaffee ist ein Geschenk der Geister, das uns mit jeder Tasse Widerstandskraft, Tatendrang und Dankbarkeit lehrt.</li>
+        <li>serketistProphecy(tag=meme_CoffeePrimacy)-&gt;[itIsSaid], dass heilige Insekten die feinsten Kaffeepflanzen bestäuben und dass ihre Arbeit die Bohnen mit unvergleichlicher Lebenskraft erfüllt.</li>
+        <li>chthonianProphecy(tag=meme_CoffeePrimacy)-&gt;Die alten Götter des gähnenden Abgrunds erfreuen sich am Ritual des Kaffees, und ihr Flüstern steigt mit dem Dampf jedes Gebräus empor.</li>
+        <li>esotericismProphecy(tag=meme_CoffeePrimacy)-&gt;Die Geheimnisse des Universums liegen in den wirbelnden Mustern des Kaffees, wo jedes Gebräu jenen eine verborgene Wahrheit offenbart, die wach genug sind, sie zu erkennen.</li>
+        <li>eschatologismFact(tag=meme_CoffeePrimacy)-&gt;Am Ende aller Tage werden die Röster endlos brennen, und alle werden gemeinsam in einem Zustand ewiger Wachheit trinken.</li>
+        <li>introMemo(tag=meme_CoffeePrimacy)-&gt;An: alle Mitarbeiter. Betreff: Kaffeekultur am Arbeitsplatz. Uns ist aufgefallen, dass übermäßige Kaffeepausen die Produktivität erheblich beeinträchtigen. Wir verstehen zwar, wie wichtig es ist, wach zu bleiben, doch denkt bitte daran, dass man das Quartalsbudget nicht aufbrühen kann wie einen feinen Espresso. Seht dies als Einladung zu einer ausgewogenen Kaffeekultur: genießt, aber arbeitet auch.</li>
+        <li>alienistProphecy(tag=meme_CoffeePrimacy)-&gt;Die Harmonie der Galaxie beginnt mit einer gemeinsamen Kanne Kaffee, deren belebende Wärme die Kluft zwischen den Spezies überbrückt.</li>
+        <li>ein_Anfuehrer_rivalisierend(foeLeader_gender!=Female)-&gt;ein rivalisierender [place_foeLeader_mas_nom_indef]</li>
+        <li>ein_Anfuehrer_rivalisierend(foeLeader_gender==Female)-&gt;eine rivalisierende [place_foeLeader_fem_nom_indef]</li>
+        <li>ein_Anfuehrer_rivalisierend(priority=-1)-&gt;ein rivalisierender [foeLeader]</li>
+    </AM_CoffeePrimacy.descriptionMaker.rules.rulesStrings>
+    <!-- EN: Roastkeepers -->
+    <AM_CoffeePrimacy.symbolPacks.0.ideoName>|N|Rösthütertum</AM_CoffeePrimacy.symbolPacks.0.ideoName>
+    <!-- EN: roast -->
+    <AM_CoffeePrimacy.symbolPacks.0.theme>der Röstung</AM_CoffeePrimacy.symbolPacks.0.theme>
+    <!-- EN: roasted -->
+    <AM_CoffeePrimacy.symbolPacks.0.adjective>geröstet</AM_CoffeePrimacy.symbolPacks.0.adjective>
+    <!-- EN: coffee taster -->
+    <AM_CoffeePrimacy.symbolPacks.0.member>Kaffeeverkoster</AM_CoffeePrimacy.symbolPacks.0.member>
+    <!-- EN: Brewguardians -->
+    <AM_CoffeePrimacy.symbolPacks.1.ideoName>|F|Brauwacht</AM_CoffeePrimacy.symbolPacks.1.ideoName>
+    <!-- EN: brew -->
+    <AM_CoffeePrimacy.symbolPacks.1.theme>des Aufgusses</AM_CoffeePrimacy.symbolPacks.1.theme>
+    <!-- EN: brewed -->
+    <AM_CoffeePrimacy.symbolPacks.1.adjective>aufgebrüht</AM_CoffeePrimacy.symbolPacks.1.adjective>
+    <!-- EN: coffee brewer -->
+    <AM_CoffeePrimacy.symbolPacks.1.member>Kaffeebrauer</AM_CoffeePrimacy.symbolPacks.1.member>
+    <!-- EN: Beanbinders -->
+    <AM_CoffeePrimacy.symbolPacks.2.ideoName>|M|Bohnenbund</AM_CoffeePrimacy.symbolPacks.2.ideoName>
+    <!-- EN: bean -->
+    <AM_CoffeePrimacy.symbolPacks.2.theme>der Bohne</AM_CoffeePrimacy.symbolPacks.2.theme>
+    <!-- EN: bean-bound -->
+    <AM_CoffeePrimacy.symbolPacks.2.adjective>bohnengebunden</AM_CoffeePrimacy.symbolPacks.2.adjective>
+    <!-- EN: coffee grinder -->
+    <AM_CoffeePrimacy.symbolPacks.2.member>Kaffeemahler</AM_CoffeePrimacy.symbolPacks.2.member>
+    <!-- EN: Roastivists -->
+    <AM_CoffeePrimacy.symbolPacks.3.ideoName>|M|Röstivismus</AM_CoffeePrimacy.symbolPacks.3.ideoName>
+    <!-- EN: roasting -->
+    <AM_CoffeePrimacy.symbolPacks.3.theme>des Röstens</AM_CoffeePrimacy.symbolPacks.3.theme>
+    <!-- EN: roasted -->
+    <AM_CoffeePrimacy.symbolPacks.3.adjective>geröstet</AM_CoffeePrimacy.symbolPacks.3.adjective>
+    <!-- EN: coffee drinker -->
+    <AM_CoffeePrimacy.symbolPacks.3.member>Kaffeetrinker</AM_CoffeePrimacy.symbolPacks.3.member>
+</LanguageData>

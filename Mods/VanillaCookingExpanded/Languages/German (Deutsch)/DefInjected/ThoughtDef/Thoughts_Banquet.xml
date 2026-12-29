@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: disastrous banquet -->
+    <AM_DisastrousBanquet.stages.0.label>katastrophales Bankett</AM_DisastrousBanquet.stages.0.label>
+    <!-- EN: The food was revolting, and arguments spoiled the entire occasion. -->
+    <AM_DisastrousBanquet.stages.0.description>Das Essen war widerlich, und Streitereien verdarben den ganzen Anlass.</AM_DisastrousBanquet.stages.0.description>
+
+    <!-- EN: dull banquet -->
+    <AM_DullBanquet.stages.0.label>langweiliges Bankett</AM_DullBanquet.stages.0.label>
+    <!-- EN: The food was uninspired, and the atmosphere felt lifeless and routine. -->
+    <AM_DullBanquet.stages.0.description>Das Essen war einfallslos, und die Stimmung wirkte leblos und routiniert.</AM_DullBanquet.stages.0.description>
+
+    <!-- EN: enjoyable banquet -->
+    <AM_EnjoyableBanquet.stages.0.label>angenehmes Bankett</AM_EnjoyableBanquet.stages.0.label>
+    <!-- EN: Sharing delicious food and laughter together made the event truly worthwhile. -->
+    <AM_EnjoyableBanquet.stages.0.description>Köstliches Essen und gemeinsames Lachen haben sich wirklich gelohnt.</AM_EnjoyableBanquet.stages.0.description>
+
+    <!-- EN: exquisite banquet -->
+    <AM_ExquisiteBanquet.stages.0.label>exquisites Bankett</AM_ExquisiteBanquet.stages.0.label>
+    <!-- EN: The atmosphere was perfect, the company heartwarming, and the food beyond compare. -->
+    <AM_ExquisiteBanquet.stages.0.description>Die Stimmung war perfekt, die Gesellschaft herzerwärmend und das Essen unvergleichlich.</AM_ExquisiteBanquet.stages.0.description>
+</LanguageData>

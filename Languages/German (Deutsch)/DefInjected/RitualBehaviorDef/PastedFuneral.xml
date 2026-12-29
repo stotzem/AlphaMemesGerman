@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Spectators must be alive. -->
+    <AM_PastedFuneralBehavior.spectatorFilter.description>Zuschauer müssen am Leben sein.</AM_PastedFuneralBehavior.spectatorFilter.description>
+    <!-- EN: speaker -->
+    <AM_PastedFuneralBehavior.roles.0.label>Redner</AM_PastedFuneralBehavior.roles.0.label>
+    <!-- EN: Corpse -->
+    <AM_PastedFuneralBehavior.roles.1.label>Leiche</AM_PastedFuneralBehavior.roles.1.label>
+    <!-- EN: {0}: The speech is over, the nutrient extraction has begun. -->
+    <AM_PastedFuneralBehavior.stages.1.postAction.text>{0}: Die Rede ist vorbei, die Nährstoffgewinnung hat begonnen.</AM_PastedFuneralBehavior.stages.1.postAction.text>
+</LanguageData>

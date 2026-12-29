@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: pyramid -->
+    <AM_Pyramid.label>Pyramide</AM_Pyramid.label>
+    <!-- EN: A gigantic stone structure whose outer surfaces are triangular and converge to a single step at the top. -->
+    <AM_Pyramid.description>Ein riesiges Steinbauwerk mit dreieckigen Außenflächen, die oben in einer einzigen Stufe zusammenlaufen.</AM_Pyramid.description>
+
+    <!-- EN: grand gate -->
+    <AM_GrandGate.label>Großes Tor</AM_GrandGate.label>
+    <!-- EN: A huge entrance for a kemetic city. -->
+    <AM_GrandGate.description>Ein gewaltiger Eingang für eine kemetische Stadt.</AM_GrandGate.description>
+
+    <!-- EN: futuristic obelisk -->
+    <AM_FuturisticObelisk.label>futuristischer Obelisk</AM_FuturisticObelisk.label>
+    <!-- EN: A huge metallic obelisk. -->
+    <AM_FuturisticObelisk.description>Ein gewaltiger Obelisk aus Metall.</AM_FuturisticObelisk.description>
+
+    <!-- EN: futuristic stele -->
+    <AM_FuturisticStele.label>futuristische Stele</AM_FuturisticStele.label>
+    <!-- EN: A huge metallic stele. -->
+    <AM_FuturisticStele.description>Eine gewaltige Stele aus Metall.</AM_FuturisticStele.description>
+
+    <!-- EN: futuristic great pyramid -->
+    <AM_FuturisticPyramid.label>futuristische Große Pyramide</AM_FuturisticPyramid.label>
+    <!-- EN: A truly colossal metallic structure whose outer surfaces are triangular and converge to a single step at the top. -->
+    <AM_FuturisticPyramid.description>Ein wahrhaft kolossales Metallbauwerk mit dreieckigen Außenflächen, die oben in einer einzigen Stufe zusammenlaufen.</AM_FuturisticPyramid.description>
+
+    <!-- EN: great pyramid -->
+    <AM_GreatPyramid.label>Große Pyramide</AM_GreatPyramid.label>
+    <!-- EN: A truly colossal stone structure whose outer surfaces are triangular and converge to a single step at the top. -->
+    <AM_GreatPyramid.description>Ein wahrhaft kolossales Steinbauwerk mit dreieckigen Außenflächen, die oben in einer einzigen Stufe zusammenlaufen.</AM_GreatPyramid.description>
+
+    <!-- EN: sphinx -->
+    <AM_Sphynx.label>Sphinx</AM_Sphynx.label>
+    <!-- EN: A truly colossal statue of a sphinx, a mythical creature with the head of a human, and the body of a lion. -->
+    <AM_Sphynx.description>Eine wahrhaft kolossale Statue einer Sphinx, eines Fabelwesens mit dem Kopf eines Menschen und dem Körper eines Löwen.</AM_Sphynx.description>
+
+    <!-- EN: megalith -->
+    <AM_Megalith.label>Megalith</AM_Megalith.label>
+    <!-- EN: A large stone used to construct a prehistoric structure or monument, either alone or together with other stones, often hewn in definite shapes for special purposes. -->
+    <AM_Megalith.description>Ein großer Stein, aus dem allein oder zusammen mit anderen Steinen ein vorgeschichtliches Bauwerk oder Monument errichtet wurde. Oft ist er für besondere Zwecke in eine bestimmte Form gehauen.</AM_Megalith.description>
+
+    <!-- EN: mesoamerican pyramid -->
+    <AM_MesoamericanPyramid.label>mesoamerikanische Pyramide</AM_MesoamericanPyramid.label>
+    <!-- EN: A stepped stone pyramid crowned by a temple, built to honor the gods and mark the center of the settlement. -->
+    <AM_MesoamericanPyramid.description>Eine Stufenpyramide aus Stein mit einem Tempel an der Spitze, errichtet, um die Götter zu ehren und die Mitte der Siedlung zu markieren.</AM_MesoamericanPyramid.description>
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: If the tea ceremony doesn't go terribly bad, the moralist will brew some tea for the colony without needing harvested tea leaves. Better outcomes will produce more tea. A spectacular tea ceremony might produce some specialty tea if VE Brewing - Coffees and Teas is installed. -->
+    <AM_TeaCeremonyOutcome.description>Wenn die Teezeremonie nicht furchtbar danebengeht, brüht der Moralist Tee für die Kolonie auf, ohne dass geerntete Teeblätter nötig sind. Bessere Ergebnisse bringen mehr Tee. Eine spektakuläre Teezeremonie kann Teespezialitäten hervorbringen, falls VE Brewing - Coffees and Teas installiert ist.</AM_TeaCeremonyOutcome.description>
+    <!-- EN: room impressiveness -->
+    <AM_TeaCeremonyOutcome.comps.0.label>Raumeindruck</AM_TeaCeremonyOutcome.comps.0.label>
+    <!-- EN: participant count -->
+    <AM_TeaCeremonyOutcome.comps.1.label>Teilnehmerzahl</AM_TeaCeremonyOutcome.comps.1.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <AM_TeaCeremonyOutcome.comps.2.label>Sozialer Eindruck von {PAWN_labelShort}</AM_TeaCeremonyOutcome.comps.2.label>
+    <!-- EN: speaker's social impact -->
+    <AM_TeaCeremonyOutcome.comps.2.labelAbstract>Sozialer Eindruck des Redners</AM_TeaCeremonyOutcome.comps.2.labelAbstract>
+    <!-- EN: Profane -->
+    <AM_TeaCeremonyOutcome.outcomeChances.0.label>Lästerlich</AM_TeaCeremonyOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was profane. The ceremony was an affront to the sacred art of tea. This desecration will linger in our thoughts. -->
+    <AM_TeaCeremonyOutcome.outcomeChances.0.description>Das Ritual '{0}' war lästerlich. Die Zeremonie war ein Affront gegen die heilige Kunst des Tees. Diese Schändung wird uns nicht aus dem Kopf gehen.</AM_TeaCeremonyOutcome.outcomeChances.0.description>
+    <!-- EN: Disappointing -->
+    <AM_TeaCeremonyOutcome.outcomeChances.1.label>Enttäuschend</AM_TeaCeremonyOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was disappointing. The ceremony lacked the spirit and grace it deserved. It felt hollow and uninspired. -->
+    <AM_TeaCeremonyOutcome.outcomeChances.1.description>Das Ritual '{0}' war enttäuschend. Der Zeremonie fehlten der Geist und die Anmut, die ihr gebührten. Sie wirkte hohl und einfallslos.</AM_TeaCeremonyOutcome.outcomeChances.1.description>
+    <!-- EN: Soothing -->
+    <AM_TeaCeremonyOutcome.outcomeChances.2.label>Wohltuend</AM_TeaCeremonyOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was soothing. That was a delightful moment of connection with the essence of tea. It left us feeling renewed. -->
+    <AM_TeaCeremonyOutcome.outcomeChances.2.description>Das Ritual '{0}' war wohltuend. Es war ein wunderbarer Moment der Verbundenheit mit dem Wesen des Tees und ließ uns wie neugeboren zurück.</AM_TeaCeremonyOutcome.outcomeChances.2.description>
+    <!-- EN: Enlightening -->
+    <AM_TeaCeremonyOutcome.outcomeChances.3.label>Erleuchtend</AM_TeaCeremonyOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was enlightening! This ceremony was a profound experience, an unforgettable communion with the sacred tea. -->
+    <AM_TeaCeremonyOutcome.outcomeChances.3.description>Das Ritual '{0}' war erleuchtend! Diese Zeremonie war eine tiefgreifende Erfahrung, eine unvergessliche Kommunion mit dem heiligen Tee.</AM_TeaCeremonyOutcome.outcomeChances.3.description>
+</LanguageData>

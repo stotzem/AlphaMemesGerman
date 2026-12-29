@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: urn -->
+    <AM_Urn.label>Urne</AM_Urn.label>
+    <!-- EN: A decorative container. -->
+    <AM_Urn.description>Ein dekoratives Gefäß.</AM_Urn.description>
+
+    <!-- EN: Mummified -->
+    <AM_MummyMale.label>Mumie</AM_MummyMale.label>
+    <!-- EN: An embalmed and mummified corpse -->
+    <AM_MummyMale.description>Eine einbalsamierte und mumifizierte Leiche</AM_MummyMale.description>
+
+    <!-- EN: Mummified -->
+    <AM_MummyFemale.label>Mumie</AM_MummyFemale.label>
+    <!-- EN: An embalmed and mummified corpse -->
+    <AM_MummyFemale.description>Eine einbalsamierte und mumifizierte Leiche</AM_MummyFemale.description>
+</LanguageData>

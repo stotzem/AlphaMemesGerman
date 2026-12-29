@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: cubic bed -->
+    <AM_CubicBed.label>kubisches Bett</AM_CubicBed.label>
+    <!-- EN: Rest in the loving embrace of the Cube. -->
+    <AM_CubicBed.description>Ruhe in der liebevollen Umarmung des Würfels.</AM_CubicBed.description>
+
+    <!-- EN: double cubic bed -->
+    <AM_DoubleCubicBed.label>kubisches Doppelbett</AM_DoubleCubicBed.label>
+    <!-- EN: Rest in the loving embrace of the Cube. -->
+    <AM_DoubleCubicBed.description>Ruhe in der liebevollen Umarmung des Würfels.</AM_DoubleCubicBed.description>
+
+    <!-- EN: cubic hospital bed -->
+    <AM_CubicHospitalBed.label>kubisches Intensivbett</AM_CubicHospitalBed.label>
+    <!-- EN: Rest in the loving embrace of the Cube. Specially designed for use in hospitals. Adjustable for a patient and festooned with built-in equipment, it improves medical outcomes over normal beds. -->
+    <AM_CubicHospitalBed.description>Ruhe in der liebevollen Umarmung des Würfels. Eigens für Krankenhäuser entworfen. Es lässt sich auf den Patienten einstellen, ist mit eingebauten Geräten bestückt und verbessert die Behandlungsergebnisse gegenüber normalen Betten.</AM_CubicHospitalBed.description>
+</LanguageData>

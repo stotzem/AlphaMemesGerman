@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: body -->
+    <AA_Body.label>Körper</AA_Body.label>
+
+    <!-- EN: mouth -->
+    <AA_Mouth.label>Maul</AA_Mouth.label>
+
+    <!-- EN: stinger -->
+    <AA_Sting.label>Stachel</AA_Sting.label>
+
+    <!-- EN: pincer -->
+    <AA_PincerAttackTool.label>Zange</AA_PincerAttackTool.label>
+
+    <!-- EN: blade -->
+    <AA_BladeAttackTool.label>Klinge</AA_BladeAttackTool.label>
+
+    <!-- EN: tentacle -->
+    <AA_TentacleAttackTool.label>Tentakel</AA_TentacleAttackTool.label>
+
+    <!-- EN: eyestalk -->
+    <AA_EyestalkAttackTool.label>Augenstiel</AA_EyestalkAttackTool.label>
+
+    <!-- EN: leg -->
+    <LegAttackTool.label>Bein</LegAttackTool.label>
+
+    <!-- EN: tusk -->
+    <TuskAttackTool.label>Stoßzahn</TuskAttackTool.label>
+
+    <!-- EN: tail -->
+    <AA_Tail.label>Schwanz</AA_Tail.label>
+</LanguageData>

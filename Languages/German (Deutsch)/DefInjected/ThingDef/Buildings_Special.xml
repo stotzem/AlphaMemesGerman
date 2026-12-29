@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: animal database -->
+    <AM_AnimalDatabase.label>Tierdatenbank</AM_AnimalDatabase.label>
+    <!-- EN: An animal database containing detailed data of all scanned animals.\n\nIf the database gets somehow destroyed it will lose all its data, so you'd better protect it well.\n\nIt will display a total database completion on its infobox. Bear in mind you ABSOLUTELY do not need 100% completion, as it will most likely be impossible to attain, especially if you are using modded animals that only appear under special circumstances. -->
+    <AM_AnimalDatabase.description>Eine Tierdatenbank mit ausführlichen Daten aller gescannten Tiere.\n\nWird die Datenbank zerstört, gehen alle Daten verloren. Schütze sie also gut.\n\nIm Infofenster siehst du, wie vollständig die Datenbank ist. Du brauchst WIRKLICH KEINE 100 %. Das ist wahrscheinlich gar nicht zu schaffen, vor allem mit Tieren aus Mods, die nur unter besonderen Umständen auftauchen.</AM_AnimalDatabase.description>
+
+    <!-- EN: sanguophage radio beacon -->
+    <AM_RaidSpawner.label>Sanguophagen-Funkfeuer</AM_RaidSpawner.label>
+    <!-- EN: This device seems to be emitting weak radio waves. -->
+    <AM_RaidSpawner.description>Dieses Gerät scheint schwache Funkwellen auszusenden.</AM_RaidSpawner.description>
+</LanguageData>

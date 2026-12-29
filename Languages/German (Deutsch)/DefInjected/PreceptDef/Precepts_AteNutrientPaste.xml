@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: indifferent -->
+    <AM_NutrientPasteEating_Indifferent.label>gleichgültig</AM_NutrientPasteEating_Indifferent.label>
+    <!-- EN: Nutrient paste is a necessity on the Rim. It may not be tasty but it keeps you well fed for another day.\n\n&lt;color=#E5E54C&gt;Note:&lt;/color&gt;\n - This is just a version of the "Don't mind" rank of the precept that doesn't need Transhumanist or Inhuman (Anomaly DLC), so you can add it to other ideos if you want. -->
+    <AM_NutrientPasteEating_Indifferent.description>Nährpaste ist in den Randwelten eine Notwendigkeit. Sie schmeckt vielleicht nicht, aber sie macht dich einen weiteren Tag lang satt.\n\n&lt;color=#E5E54C&gt;Hinweis:&lt;/color&gt;\n - Das ist nur eine Variante der Gebotsstufe "Macht nichts aus", die weder Transhumanist noch Unmenschlich (Anomaly-DLC) voraussetzt. So kannst du sie auch anderen Ideologien geben, wenn du magst.</AM_NutrientPasteEating_Indifferent.description>
+
+    <!-- EN: preferred -->
+    <AM_NutrientPasteEating_Preferred.label>bevorzugt</AM_NutrientPasteEating_Preferred.label>
+    <!-- EN: Nutrient paste is divine ambrosia. A formless glop made of reprocessed meats, vegetables and... "other things". Who could say no to that? -->
+    <AM_NutrientPasteEating_Preferred.description>Nährpaste ist göttliche Ambrosia. Eine formlose Pampe aus wiederverwertetem Fleisch, Gemüse und ... "anderen Dingen". Wer könnte da Nein sagen?</AM_NutrientPasteEating_Preferred.description>
+
+    <!-- EN: forbidden -->
+    <AM_NutrientPasteEating_Forbidden.label>verboten</AM_NutrientPasteEating_Forbidden.label>
+    <!-- EN: We will absolutely never eat nutrient paste. What a disgusting, revolting thing. We'd rather starve.\n\n&lt;color=#E5E54C&gt;Note:&lt;/color&gt;\n - Colonist will immediately vomit a nutrient paste meal if consumed. -->
+    <AM_NutrientPasteEating_Forbidden.description>Wir werden niemals, unter keinen Umständen, Nährpaste essen. Was für ein widerliches, abstoßendes Zeug. Lieber verhungern wir.\n\n&lt;color=#E5E54C&gt;Hinweis:&lt;/color&gt;\n - Kolonisten erbrechen sich sofort, wenn sie eine Nährpastenmahlzeit essen.</AM_NutrientPasteEating_Forbidden.description>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN:
+        <li>r_deityName-&gt;The Cube</li>
+        <li>r_deityName-&gt;The Tetragold</li>
+        <li>r_deityName-&gt;The Auric Sanctum</li>
+        <li>r_deityName-&gt;The Gilded Ascendancy</li>
+        <li>r_deityName-&gt;The Archonic Reliquary</li>
+        <li>r_deityName-&gt;The Golden Luminae Devotion</li>
+    -->
+    <AM_NamerDeityCubic.rulePack.rulesStrings>
+        <li>r_deityName-&gt;Der Würfel</li>
+        <li>r_deityName-&gt;Das Tetragold</li>
+        <li>r_deityName-&gt;Das Goldene Sanktum</li>
+        <li>r_deityName-&gt;Die Vergoldete Vorherrschaft</li>
+        <li>r_deityName-&gt;Der Archonische Reliquienschrein</li>
+        <li>r_deityName-&gt;Die Goldene Lichtandacht</li>
+    </AM_NamerDeityCubic.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: disliked -->
+    <AM_Creep_Disliked.label>unbeliebt</AM_Creep_Disliked.label>
+    <!-- EN: Creep is disgusting. We have to tolerate it if we want to create our own insectoid hive, but the less we have to experience its stench, the better. -->
+    <AM_Creep_Disliked.description>Insektengeflecht ist widerlich. Wir müssen es ertragen, wenn wir einen eigenen Insektoidenstock wollen, aber je weniger wir von seinem Gestank mitbekommen, desto besser.</AM_Creep_Disliked.description>
+
+    <!-- EN: don't care -->
+    <AM_Creep_DontCare.label>egal</AM_Creep_DontCare.label>
+    <!-- EN: Creep is disgusting, but we have to tolerate it if we want to create our own insectoid hive.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Insectoid creep will now have a beauty of 0. -->
+    <AM_Creep_DontCare.description>Insektengeflecht ist widerlich, aber wir müssen es ertragen, wenn wir einen eigenen Insektoidenstock wollen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Insektengeflecht hat jetzt eine Schönheit von 0.</AM_Creep_DontCare.description>
+
+    <!-- EN: sublime -->
+    <AM_Creep_Sublime.label>erhaben</AM_Creep_Sublime.label>
+    <!-- EN: We will fully embrace our insectoid brethren and bathe in the magnificence of their excretions.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Insectoid creep will now have a beauty of 3. -->
+    <AM_Creep_Sublime.description>Wir nehmen unsere insektoiden Brüder voll und ganz an und baden in der Pracht ihrer Ausscheidungen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Insektengeflecht hat jetzt eine Schönheit von 3.</AM_Creep_Sublime.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Participants -->
+    <AM_TantrumRitualBehavior.spectatorsLabel>Teilnehmer</AM_TantrumRitualBehavior.spectatorsLabel>
+    <!-- EN: participate -->
+    <AM_TantrumRitualBehavior.spectatorGerund>teilnehmen</AM_TantrumRitualBehavior.spectatorGerund>
+    <!-- EN: {0}: Everyone has gathered. Time to begin the destruction -->
+    <AM_TantrumRitualBehavior.stages.0.postAction.text>{0}: Alle sind versammelt. Zeit, mit der Zerstörung zu beginnen</AM_TantrumRitualBehavior.stages.0.postAction.text>
+</LanguageData>

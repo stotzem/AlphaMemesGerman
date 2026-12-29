@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: barbed spear -->
+    <AM_Kemetic_BarbedSpear.overrideLabel>Speer mit Widerhaken</AM_Kemetic_BarbedSpear.overrideLabel>
+
+    <!-- EN: javelin -->
+    <AM_Kemetic_Javelin.overrideLabel>Wurfspieß</AM_Kemetic_Javelin.overrideLabel>
+
+    <!-- EN: short sword -->
+    <AM_Kemetic_ShortSword.overrideLabel>Kurzschwert</AM_Kemetic_ShortSword.overrideLabel>
+
+    <!-- EN: battle axe -->
+    <AM_Kemetic_BattleAxe.overrideLabel>Streitaxt</AM_Kemetic_BattleAxe.overrideLabel>
+
+    <!-- EN: discoidal mace -->
+    <AM_Kemetic_Mace.overrideLabel>Scheibenkeule</AM_Kemetic_Mace.overrideLabel>
+
+    <!-- EN: khopesh -->
+    <AM_Kemetic_Khopesh.overrideLabel>Chepesch</AM_Kemetic_Khopesh.overrideLabel>
+
+    <!-- EN: laser staff -->
+    <AM_Kemetic_Staff.overrideLabel>Laserstab</AM_Kemetic_Staff.overrideLabel>
+
+    <!-- EN: palm axe -->
+    <AM_Kemetic_PalmAxe.overrideLabel>Handaxt</AM_Kemetic_PalmAxe.overrideLabel>
+
+    <!-- EN: helwan 951 pistol -->
+    <AM_Kemetic_Pistol.overrideLabel>Helwan-951-Pistole</AM_Kemetic_Pistol.overrideLabel>
+
+    <!-- EN: misr assault rifle -->
+    <AM_Kemetic_Rifle.overrideLabel>Misr-Sturmgewehr</AM_Kemetic_Rifle.overrideLabel>
+
+    <!-- EN: port said machinegun -->
+    <AM_Kemetic_MachineGun.overrideLabel>Port-Said-Maschinenpistole</AM_Kemetic_MachineGun.overrideLabel>
+
+    <!-- EN: rasheed carbine -->
+    <AM_Kemetic_Carbine.overrideLabel>Rasheed-Karabiner</AM_Kemetic_Carbine.overrideLabel>
+
+    <!-- EN: crude bronze axe -->
+    <AM_Kemetic_TribalAxe.overrideLabel>grobe Bronzeaxt</AM_Kemetic_TribalAxe.overrideLabel>
+
+    <!-- EN: senet board -->
+    <AM_KemeticChessTable.overrideLabel>Senet-Brett</AM_KemeticChessTable.overrideLabel>
+
+    <!-- EN: short kilt -->
+    <AM_Kemetic_Pants.overrideLabel>kurzer Schurz</AM_Kemetic_Pants.overrideLabel>
+
+    <!-- EN: flak short kilt -->
+    <AM_Kemetic_FlakPants.overrideLabel>kurzer Schutzschurz</AM_Kemetic_FlakPants.overrideLabel>
+</LanguageData>

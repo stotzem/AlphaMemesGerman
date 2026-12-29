@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: observed corpse -->
+    <AM_Corpses_Sublime_ObservedLayingCorpse.stages.0.label>sah eine Leiche</AM_Corpses_Sublime_ObservedLayingCorpse.stages.0.label>
+    <!-- EN: I saw a dead body laying on the ground. What a glorious sight! -->
+    <AM_Corpses_Sublime_ObservedLayingCorpse.stages.0.description>Ich habe eine Leiche auf dem Boden liegen sehen. Was für ein herrlicher Anblick!</AM_Corpses_Sublime_ObservedLayingCorpse.stages.0.description>
+
+    <!-- EN: observed rotting corpse -->
+    <AM_Corpses_Sublime_ObservedLayingRottingCorpse.stages.0.label>sah eine verwesende Leiche</AM_Corpses_Sublime_ObservedLayingRottingCorpse.stages.0.label>
+    <!-- EN: I saw a rotting corpse laying on the ground. What a glorious sight! -->
+    <AM_Corpses_Sublime_ObservedLayingRottingCorpse.stages.0.description>Ich habe eine verwesende Leiche auf dem Boden liegen sehen. Was für ein herrlicher Anblick!</AM_Corpses_Sublime_ObservedLayingRottingCorpse.stages.0.description>
+</LanguageData>

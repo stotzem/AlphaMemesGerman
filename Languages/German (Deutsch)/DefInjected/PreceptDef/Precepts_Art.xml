@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: desired -->
+    <AM_Art_Desired.label>erwünscht</AM_Art_Desired.label>
+    <!-- EN: A true work of art is the revelation of a new conception of life arising in the artist's soul, which, when expressed, lights up the path along which humanity progresses.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists with "Low" expectations or higher will demand art pieces around the colony, at the very least one per colonist. -->
+    <AM_Art_Desired.description>Ein wahres Kunstwerk ist die Offenbarung einer neuen Auffassung vom Leben, die in der Seele des Künstlers entsteht. Kommt sie zum Ausdruck, erhellt sie den Weg, auf dem die Menschheit voranschreitet.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten mit niedrigen oder höheren Erwartungen verlangen nach Kunstwerken in der Kolonie, mindestens eines pro Kolonist.</AM_Art_Desired.description>
+    <!-- EN: No art nearby -->
+    <AM_Art_Desired.comps.0.thoughtStageDescriptions.0>Keine Kunst in der Nähe</AM_Art_Desired.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Very little art around (less than 1 per colonist) -->
+    <AM_Art_Desired.comps.0.thoughtStageDescriptions.1>Sehr wenig Kunst in der Umgebung (weniger als 1 pro Kolonist)</AM_Art_Desired.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: A few art pieces around (less than 1,5 per colonist) -->
+    <AM_Art_Desired.comps.0.thoughtStageDescriptions.2>Ein paar Kunstwerke in der Umgebung (weniger als 1,5 pro Kolonist)</AM_Art_Desired.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Several art pieces around (less than 2 per colonist) -->
+    <AM_Art_Desired.comps.0.thoughtStageDescriptions.3>Mehrere Kunstwerke in der Umgebung (weniger als 2 pro Kolonist)</AM_Art_Desired.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: Lots of art pieces around (less than 3 per colonist) -->
+    <AM_Art_Desired.comps.0.thoughtStageDescriptions.4>Viele Kunstwerke in der Umgebung (weniger als 3 pro Kolonist)</AM_Art_Desired.comps.0.thoughtStageDescriptions.4>
+    <!-- EN: Surrounded by art -->
+    <AM_Art_Desired.comps.0.thoughtStageDescriptions.5>Von Kunst umgeben</AM_Art_Desired.comps.0.thoughtStageDescriptions.5>
+</LanguageData>

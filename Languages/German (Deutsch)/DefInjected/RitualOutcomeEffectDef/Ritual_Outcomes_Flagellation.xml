@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: If the flagellation ritual goes well (anything over the worst result), the flagellant will receive a number of scarifications. -->
+    <AM_FlagellationOutcome.description>Verläuft die Geißelung gut (alles außer dem schlechtesten Ergebnis), erhält der Flagellant einige Ziernarben.</AM_FlagellationOutcome.description>
+    <!-- EN: started at altar -->
+    <AM_FlagellationOutcome.comps.0.label>an einem Altar begonnen</AM_FlagellationOutcome.comps.0.label>
+    <!-- EN: an altar -->
+    <AM_FlagellationOutcome.comps.0.expectedThingLabelTip>ein Altar</AM_FlagellationOutcome.comps.0.expectedThingLabelTip>
+    <!-- EN: participant count -->
+    <AM_FlagellationOutcome.comps.1.label>Teilnehmerzahl</AM_FlagellationOutcome.comps.1.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <AM_FlagellationOutcome.comps.2.label>Sozialer Eindruck von {PAWN_labelShort}</AM_FlagellationOutcome.comps.2.label>
+    <!-- EN: speaker's social impact -->
+    <AM_FlagellationOutcome.comps.2.labelAbstract>Sozialer Eindruck des Redners</AM_FlagellationOutcome.comps.2.labelAbstract>
+    <!-- EN: Failed -->
+    <AM_FlagellationOutcome.outcomeChances.0.label>Gescheitert</AM_FlagellationOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was a failure. The ritual failed to leave even a single scar, making the entire ceremony feel pointless. -->
+    <AM_FlagellationOutcome.outcomeChances.0.description>Das Ritual '{0}' ist gescheitert. Es hat keine einzige Narbe hinterlassen, und so wirkt die ganze Zeremonie sinnlos.</AM_FlagellationOutcome.outcomeChances.0.description>
+    <!-- EN: Underwhelming -->
+    <AM_FlagellationOutcome.outcomeChances.1.label>Enttäuschend</AM_FlagellationOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was underwhelming. Only a few ritual scars were earned, leaving much to be desired. -->
+    <AM_FlagellationOutcome.outcomeChances.1.description>Das Ritual '{0}' war enttäuschend. Es hat nur wenige rituelle Narben gebracht und lässt viel zu wünschen übrig.</AM_FlagellationOutcome.outcomeChances.1.description>
+    <!-- EN: Satisfying -->
+    <AM_FlagellationOutcome.outcomeChances.2.label>Überzeugend</AM_FlagellationOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was satisfying. The ritual left its participant bearing several new scars as marks of their devotion. -->
+    <AM_FlagellationOutcome.outcomeChances.2.description>Das Ritual '{0}' war überzeugend. Es hinterließ mehrere neue Narben als Zeichen der Hingabe.</AM_FlagellationOutcome.outcomeChances.2.description>
+    <!-- EN: Exemplary -->
+    <AM_FlagellationOutcome.outcomeChances.3.label>Vorbildlich</AM_FlagellationOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was exemplary! The ritual left its participant covered in new scars, displaying their devotion for all to see. -->
+    <AM_FlagellationOutcome.outcomeChances.3.description>Das Ritual '{0}' war vorbildlich! Neue Narben bedecken den ganzen Körper und zeigen allen die Hingabe.</AM_FlagellationOutcome.outcomeChances.3.description>
+</LanguageData>

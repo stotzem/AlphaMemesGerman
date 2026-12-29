@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: ocular priest -->
+    <AM_OcularWarping.roles.0.label>Augenpriester</AM_OcularWarping.roles.0.label>
+    <!-- EN: sacrifice -->
+    <AM_OcularWarping.roles.1.label>Opfer</AM_OcularWarping.roles.1.label>
+    <!-- EN: a tamed animal, the bigger the better -->
+    <AM_OcularWarping.roles.1.missingDesc>ein gezähmtes Tier, je größer, desto besser</AM_OcularWarping.roles.1.missingDesc>
+    <!-- EN: channel -->
+    <AM_OcularWarping.roles.2.label>Medium</AM_OcularWarping.roles.2.label>
+    <!-- EN: an ocular dryad from a corrupted gauranlen tree -->
+    <AM_OcularWarping.roles.2.missingDesc>eine okulare Dryade eines verderbten Gauralanbaums</AM_OcularWarping.roles.2.missingDesc>
+    <!-- EN: Participants -->
+    <AM_OcularWarping.spectatorsLabel>Teilnehmer</AM_OcularWarping.spectatorsLabel>
+    <!-- EN: participate -->
+    <AM_OcularWarping.spectatorGerund>teilnehmen</AM_OcularWarping.spectatorGerund>
+    <!-- EN: Animal is not reachable. -->
+    <AM_OcularWarping.stages.0.failTriggers.0.desc>Das Tier ist nicht erreichbar.</AM_OcularWarping.stages.0.failTriggers.0.desc>
+    <!-- EN: Dryad is not reachable. -->
+    <AM_OcularWarping.stages.1.failTriggers.0.desc>Die Dryade ist nicht erreichbar.</AM_OcularWarping.stages.1.failTriggers.0.desc>
+</LanguageData>

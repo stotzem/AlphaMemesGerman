@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: speaker -->
+    <AM_RelicDestructionBehavior.roles.0.label>Redner</AM_RelicDestructionBehavior.roles.0.label>
+    <!-- EN: Participants -->
+    <AM_RelicDestructionBehavior.spectatorsLabel>Teilnehmer</AM_RelicDestructionBehavior.spectatorsLabel>
+    <!-- EN: participate -->
+    <AM_RelicDestructionBehavior.spectatorGerund>teilnehmen</AM_RelicDestructionBehavior.spectatorGerund>
+</LanguageData>

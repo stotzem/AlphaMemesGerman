@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: corpse rum vat -->
+    <AM_RumBurialSpot.label>Leichenrumfass</AM_RumBurialSpot.label>
+    <!-- EN: Pirates have to use everything to get rum, this invention turns corpses into delicious rum! -->
+    <AM_RumBurialSpot.description>Piraten müssen alles verwerten, um an Rum zu kommen. Diese Erfindung macht aus Leichen köstlichen Rum!</AM_RumBurialSpot.description>
+</LanguageData>

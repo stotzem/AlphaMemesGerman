@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: abhorrent -->
+    <AM_Recreation_Abhorrent.label>verhasst</AM_Recreation_Abhorrent.label>
+    <!-- EN: Recreation is a complete waste of time. We have much more important things to do than indulging in meaningless recreational activities.\n\n&lt;color=#E5E54C&gt;Stats:&lt;/color&gt;\n - Colonists get -15 mood for half a day after doing a recreation job. -->
+    <AM_Recreation_Abhorrent.description>Entspannung ist reine Zeitverschwendung. Wir haben viel Wichtigeres zu tun, als uns sinnlosen Freizeitbeschäftigungen hinzugeben.\n\n&lt;color=#E5E54C&gt;Werte:&lt;/color&gt;\n - Kolonisten erhalten nach einer Freizeitbeschäftigung einen halben Tag lang -15 Stimmung.</AM_Recreation_Abhorrent.description>
+</LanguageData>

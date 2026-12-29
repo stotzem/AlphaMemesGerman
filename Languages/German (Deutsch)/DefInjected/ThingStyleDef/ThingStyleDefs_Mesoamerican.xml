@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: patolli board -->
+    <AM_MesoamericanChessTable.overrideLabel>Patolli-Brett</AM_MesoamericanChessTable.overrideLabel>
+
+    <!-- EN: tlaximaltepoztli -->
+    <AM_Mesoamerican_Axe.overrideLabel>Tlaximaltepoztli</AM_Mesoamerican_Axe.overrideLabel>
+
+    <!-- EN: tlahhuītōlli -->
+    <AM_Mesoamerican_Bow.overrideLabel>Tlahhuītōlli</AM_Mesoamerican_Bow.overrideLabel>
+
+    <!-- EN: quauholōlli -->
+    <AM_Mesoamerican_Club.overrideLabel>Quauholōlli</AM_Mesoamerican_Club.overrideLabel>
+
+    <!-- EN: great tlahhuītōlli -->
+    <AM_Mesoamerican_GreatBow.overrideLabel>großer Tlahhuītōlli</AM_Mesoamerican_GreatBow.overrideLabel>
+
+    <!-- EN: cuauhololli -->
+    <AM_Mesoamerican_Hammer.overrideLabel>Cuauhololli</AM_Mesoamerican_Hammer.overrideLabel>
+
+    <!-- EN: macuahuitzōctli -->
+    <AM_Mesoamerican_Knife.overrideLabel>Macuahuitzōctli</AM_Mesoamerican_Knife.overrideLabel>
+
+    <!-- EN: macuahuitl -->
+    <AM_Mesoamerican_Mace.overrideLabel>Macuahuitl</AM_Mesoamerican_Mace.overrideLabel>
+
+    <!-- EN: recurve tlahhuītōlli -->
+    <AM_Mesoamerican_RecurveBow.overrideLabel>Recurve-Tlahhuītōlli</AM_Mesoamerican_RecurveBow.overrideLabel>
+
+    <!-- EN: huitzauhqui -->
+    <AM_Mesoamerican_Sword.overrideLabel>Huitzauhqui</AM_Mesoamerican_Sword.overrideLabel>
+
+    <!-- EN: tepoztopilli -->
+    <AM_Mesoamerican_Spear.overrideLabel>Tepoztopilli</AM_Mesoamerican_Spear.overrideLabel>
+
+    <!-- EN: curved huitzauhqui -->
+    <AM_Mesoamerican_Gladius.overrideLabel>gebogener Huitzauhqui</AM_Mesoamerican_Gladius.overrideLabel>
+
+    <!-- EN: compound tlahhuītōlli -->
+    <AM_Mesoamerican_CompoundBow.overrideLabel>Compound-Tlahhuītōlli</AM_Mesoamerican_CompoundBow.overrideLabel>
+
+    <!-- EN: long tlahhuītōlli -->
+    <AM_Mesoamerican_LongBow.overrideLabel>langer Tlahhuītōlli</AM_Mesoamerican_LongBow.overrideLabel>
+
+    <!-- EN: sharpened stick -->
+    <AM_Mesoamerican_LightClub.overrideLabel>angespitzter Stock</AM_Mesoamerican_LightClub.overrideLabel>
+
+    <!-- EN: crude stone ax -->
+    <AM_Mesoamerican_TribalAxe.overrideLabel>grobe Steinaxt</AM_Mesoamerican_TribalAxe.overrideLabel>
+
+    <!-- EN: cap -->
+    <AM_Mesoamerican_Tuque.overrideLabel>Kappe</AM_Mesoamerican_Tuque.overrideLabel>
+
+    <!-- EN: plumed cap -->
+    <AM_Mesoamerican_CowboyHat.overrideLabel>Federkappe</AM_Mesoamerican_CowboyHat.overrideLabel>
+
+    <!-- EN: copilli -->
+    <AM_Mesoamerican_BowlerHat.overrideLabel>Copilli</AM_Mesoamerican_BowlerHat.overrideLabel>
+
+    <!-- EN: hipcloth -->
+    <AM_Mesoamerican_Pants.overrideLabel>Hüfttuch</AM_Mesoamerican_Pants.overrideLabel>
+
+    <!-- EN: plumed flak skirt -->
+    <AM_Mesoamerican_FlakPants.overrideLabel>gefiederter Schutzrock</AM_Mesoamerican_FlakPants.overrideLabel>
+
+    <!-- EN: padded war vest -->
+    <AM_Mesoamerican_FlakVest.overrideLabel>gepolsterte Kriegsweste</AM_Mesoamerican_FlakVest.overrideLabel>
+
+    <!-- EN: padded vest -->
+    <AM_Mesoamerican_Shirt.overrideLabel>gepolsterte Weste</AM_Mesoamerican_Shirt.overrideLabel>
+
+    <!-- EN: vest -->
+    <AM_Mesoamerican_ButtonShirt.overrideLabel>Weste</AM_Mesoamerican_ButtonShirt.overrideLabel>
+
+    <!-- EN: cape -->
+    <AM_Mesoamerican_Parka.overrideLabel>Cape</AM_Mesoamerican_Parka.overrideLabel>
+
+    <!-- EN: cloak -->
+    <AM_Mesoamerican_Duster.overrideLabel>Umhang</AM_Mesoamerican_Duster.overrideLabel>
+
+    <!-- EN: padded war jacket -->
+    <AM_Mesoamerican_FlakJacket.overrideLabel>gepolsterte Kriegsjacke</AM_Mesoamerican_FlakJacket.overrideLabel>
+</LanguageData>

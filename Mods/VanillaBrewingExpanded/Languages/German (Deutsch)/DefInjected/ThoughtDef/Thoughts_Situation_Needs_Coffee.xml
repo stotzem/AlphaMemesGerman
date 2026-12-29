@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: craving coffee -->
+    <AM_CoffeeNeed.stages.0.label>giert nach Kaffee</AM_CoffeeNeed.stages.0.label>
+    <!-- EN: I need coffee, badly... My head feels foggy, my energy is gone... I'd chew roasted dirt if it smelled remotely like coffee right now. -->
+    <AM_CoffeeNeed.stages.0.description>Ich brauche Kaffee, dringend ... Mein Kopf ist benebelt, meine Energie ist weg ... Ich würde geröstete Erde kauen, wenn sie auch nur entfernt nach Kaffee röche.</AM_CoffeeNeed.stages.0.description>
+    <!-- EN: desiring coffee -->
+    <AM_CoffeeNeed.stages.1.label>sehnt sich nach Kaffee</AM_CoffeeNeed.stages.1.label>
+    <!-- EN: It's been too long since I had a proper cup of coffee. The day just doesn't feel right without it. -->
+    <AM_CoffeeNeed.stages.1.description>Es ist zu lange her, dass ich eine anständige Tasse Kaffee hatte. Ohne sie fühlt sich der Tag einfach nicht richtig an.</AM_CoffeeNeed.stages.1.description>
+    <!-- EN: wanting coffee -->
+    <AM_CoffeeNeed.stages.2.label>möchte Kaffee</AM_CoffeeNeed.stages.2.label>
+    <!-- EN: A cup of coffee would be nice. Just something hot and invigorating to get me going. -->
+    <AM_CoffeeNeed.stages.2.description>Eine Tasse Kaffee wäre schön. Einfach etwas Heißes, Belebendes, das mich in Gang bringt.</AM_CoffeeNeed.stages.2.description>
+    <!-- EN: content -->
+    <AM_CoffeeNeed.stages.3.label>zufrieden</AM_CoffeeNeed.stages.3.label>
+    <!-- EN: Ahh, I've had my coffee. I feel awake and ready to take on the day. -->
+    <AM_CoffeeNeed.stages.3.description>Ahh, ich hatte meinen Kaffee. Ich bin wach und bereit für den Tag.</AM_CoffeeNeed.stages.3.description>
+    <!-- EN: perfectly brewed -->
+    <AM_CoffeeNeed.stages.4.label>perfekt gebrüht</AM_CoffeeNeed.stages.4.label>
+    <!-- EN: This was divine. Perfectly brewed coffee, warming my body and sharpening my mind. -->
+    <AM_CoffeeNeed.stages.4.description>Das war göttlich. Perfekt gebrühter Kaffee, der meinen Körper wärmt und meinen Geist schärft.</AM_CoffeeNeed.stages.4.description>
+</LanguageData>

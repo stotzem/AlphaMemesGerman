@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: ocular -->
+    <AM_Ocular.label>okular</AM_Ocular.label>
+    <!-- EN: A corrupted dryad afflicted by a bizarre extradimensional disease that causes gaping wounds to appear all over its body, from which ocular orbs slowly emerge. Ocular dryads can be further mutated into grotesque beasts by an Ocular Priest. -->
+    <AM_Ocular.description>Eine verderbte Dryade, befallen von einer bizarren Krankheit aus einer anderen Dimension. Am ganzen Körper öffnen sich klaffende Wunden, aus denen langsam Augäpfel hervortreten. Ein Augenpriester kann okulare Dryaden zu grotesken Bestien weitermutieren lassen.</AM_Ocular.description>
+
+    <!-- EN: spitter -->
+    <AM_Spitter.label>Speier</AM_Spitter.label>
+    <!-- EN: A dryad caste specialized in venomous ranged attacks. Their ranged attacks can be commanded directly, or ordered to attack on their own by their trainer. -->
+    <AM_Spitter.description>Eine Dryadenkaste, die auf giftige Fernangriffe spezialisiert ist. Ihre Bezugsperson kann die Angriffe direkt befehlen oder die Dryade selbstständig angreifen lassen.</AM_Spitter.description>
+
+    <!-- EN: unstable -->
+    <AM_Unstable.label>instabil</AM_Unstable.label>
+    <!-- EN: A dangerous dryad caste that will explode with acid when dead. They can be commanded to explode... for the good of the tree. -->
+    <AM_Unstable.description>Eine gefährliche Dryadenkaste, die beim Tod in einer Säurewolke explodiert. Man kann ihr auch befehlen, zu explodieren ... zum Wohl des Baumes.</AM_Unstable.description>
+
+    <!-- EN: tumorous -->
+    <AM_Tumorous.label>wuchernd</AM_Tumorous.label>
+    <!-- EN: A dryad caste specialized in creating meat. Together with its Gauranlen tree, this dryad can generate harvestable meat on an ongoing basis. However, it is slow and ineffective at work or combat. -->
+    <AM_Tumorous.description>Eine Dryadenkaste, die auf die Erzeugung von Fleisch spezialisiert ist. Zusammen mit ihrem Gauralanbaum bildet diese Dryade laufend erntbares Fleisch. Bei der Arbeit und im Kampf ist sie jedoch langsam und nutzlos.</AM_Tumorous.description>
+
+    <!-- EN: corruptor dryad -->
+    <AM_Corruptor.label>Verderberdryade</AM_Corruptor.label>
+    <!-- EN: A dryad caste with the unique ability to produce corrupted Gauranlen pods and reproduce the Gauranlen tree along with its symbiote, the dryad queen. To do this, three corruptor dryads must slowly merge. -->
+    <AM_Corruptor.description>Eine Dryadenkaste mit der einzigartigen Fähigkeit, verderbte Gauralankapseln zu erzeugen und so den Gauralanbaum samt seinem Symbionten, der Dryadenkönigin, zu vermehren. Dazu müssen drei Verderberdryaden langsam miteinander verschmelzen.</AM_Corruptor.description>
+</LanguageData>

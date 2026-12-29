@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: forbidden -->
+    <AM_Armour_Forbidden.label>verboten</AM_Armour_Forbidden.label>
+    <!-- EN: Armor is forbidden. I will never hide my body behind clothing or armor. The body must remain exposed, for there is nothing shameful about our natural form.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists can't equip ANY apparel. -->
+    <AM_Armour_Forbidden.description>Rüstung ist verboten. Ich werde meinen Körper niemals hinter Kleidung oder Rüstung verstecken. Der Körper muss unverhüllt bleiben, denn an unserer natürlichen Gestalt ist nichts Beschämendes.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten können KEINERLEI Kleidung anlegen.</AM_Armour_Forbidden.description>
+
+    <!-- EN: blunt -->
+    <AM_Armour_Blunt.label>Wucht</AM_Armour_Blunt.label>
+    <!-- EN: Defense is paramount to any military strategy. We will be like a bulwark that stops all attacks our enemies try to direct against us.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists wearing any kind of apparel will get +25% blunt armour bonus. -->
+    <AM_Armour_Blunt.description>Verteidigung ist das Wichtigste an jeder Militärstrategie. Wir werden wie ein Bollwerk sein, das jeden Angriff unserer Feinde aufhält.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten, die irgendeine Art von Kleidung tragen, erhalten +25 % Rüstung gegen Wucht.</AM_Armour_Blunt.description>
+    <!-- EN: No metallic armor -->
+    <AM_Armour_Blunt.comps.0.thoughtStageDescriptions.0>Keine Metallrüstung</AM_Armour_Blunt.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Strong armor -->
+    <AM_Armour_Blunt.comps.0.thoughtStageDescriptions.1>Starke Rüstung</AM_Armour_Blunt.comps.0.thoughtStageDescriptions.1>
+
+    <!-- EN: sharp -->
+    <AM_Armour_Sharp.label>Stich</AM_Armour_Sharp.label>
+    <!-- EN: Defense is paramount to any military strategy. We will be like a bulwark that stops all attacks our enemies try to direct against us.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists wearing any kind of apparel will get +25% sharp armour bonus. -->
+    <AM_Armour_Sharp.description>Verteidigung ist das Wichtigste an jeder Militärstrategie. Wir werden wie ein Bollwerk sein, das jeden Angriff unserer Feinde aufhält.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten, die irgendeine Art von Kleidung tragen, erhalten +25 % Rüstung gegen Stich.</AM_Armour_Sharp.description>
+    <!-- EN: No metallic armor -->
+    <AM_Armour_Sharp.comps.0.thoughtStageDescriptions.0>Keine Metallrüstung</AM_Armour_Sharp.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Strong armor -->
+    <AM_Armour_Sharp.comps.0.thoughtStageDescriptions.1>Starke Rüstung</AM_Armour_Sharp.comps.0.thoughtStageDescriptions.1>
+
+    <!-- EN: heat -->
+    <AM_Armour_Heat.label>Hitze</AM_Armour_Heat.label>
+    <!-- EN: Defense is paramount to any military strategy. We will be like a bulwark that stops all attacks our enemies try to direct against us.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists wearing any kind of apparel will get +25% heat armour bonus. -->
+    <AM_Armour_Heat.description>Verteidigung ist das Wichtigste an jeder Militärstrategie. Wir werden wie ein Bollwerk sein, das jeden Angriff unserer Feinde aufhält.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten, die irgendeine Art von Kleidung tragen, erhalten +25 % Rüstung gegen Hitze.</AM_Armour_Heat.description>
+    <!-- EN: No metallic armor -->
+    <AM_Armour_Heat.comps.0.thoughtStageDescriptions.0>Keine Metallrüstung</AM_Armour_Heat.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Strong armor -->
+    <AM_Armour_Heat.comps.0.thoughtStageDescriptions.1>Starke Rüstung</AM_Armour_Heat.comps.0.thoughtStageDescriptions.1>
+</LanguageData>

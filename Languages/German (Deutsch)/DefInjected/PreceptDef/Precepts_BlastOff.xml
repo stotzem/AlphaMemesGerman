@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: blast off funeral -->
+    <AM_BlastOffFuneral.label>Himmelfahrtsbestattung</AM_BlastOffFuneral.label>
+    <!-- EN: A gathering to witness our friend be sent off to the stars. -->
+    <AM_BlastOffFuneral.description>Eine Zusammenkunft, bei der wir miterleben, wie unser Freund zu den Sternen geschickt wird.</AM_BlastOffFuneral.description>
+    <!-- EN: {PAWN_nameDef} should be loaded into a transport pod and blasted off, so {PAWN_possessive} friends and family can move on. -->
+    <AM_BlastOffFuneral.extraTextPawnDeathLetter>{PAWN_nameDef} sollte in eine Transportkapsel geladen und ins All geschossen werden, damit Freunde und Familie Abschied nehmen können.</AM_BlastOffFuneral.extraTextPawnDeathLetter>
+</LanguageData>

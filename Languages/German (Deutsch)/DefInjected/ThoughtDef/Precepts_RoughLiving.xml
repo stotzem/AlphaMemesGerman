@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: slept in wooden bed -->
+    <AM_RoughLiving_Disliked_SleptInWoodenBed.stages.0.label>in Holzbett geschlafen</AM_RoughLiving_Disliked_SleptInWoodenBed.stages.0.label>
+    <!-- EN: There's something deeply satisfying about resting on the remains of felled trees. A proper victory over nature. -->
+    <AM_RoughLiving_Disliked_SleptInWoodenBed.stages.0.description>Es hat etwas zutiefst Befriedigendes, auf den Überresten gefällter Bäume zu ruhen. Ein echter Sieg über die Natur.</AM_RoughLiving_Disliked_SleptInWoodenBed.stages.0.description>
+
+    <!-- EN: ate in wooden table -->
+    <AM_RoughLiving_Disliked_AteInWoodenTable.stages.0.label>an Holztisch gegessen</AM_RoughLiving_Disliked_AteInWoodenTable.stages.0.label>
+    <!-- EN: Dining on a table crafted from fallen trees fills me with pride. A symbol of our dominance over the wild. -->
+    <AM_RoughLiving_Disliked_AteInWoodenTable.stages.0.description>An einem Tisch aus gefällten Bäumen zu speisen, erfüllt mich mit Stolz. Ein Symbol unserer Herrschaft über die Wildnis.</AM_RoughLiving_Disliked_AteInWoodenTable.stages.0.description>
+
+    <!-- EN: ate without table -->
+    <AM_RoughLiving_Disliked_AteWithoutATable.stages.0.label>aß ohne Tisch</AM_RoughLiving_Disliked_AteWithoutATable.stages.0.label>
+    <!-- EN: I had to eat a meal off the filthy ground like a wild animal. This is beneath even the barest standards of decency! -->
+    <AM_RoughLiving_Disliked_AteWithoutATable.stages.0.description>Ich musste wie ein wildes Tier vom dreckigen Boden essen. Das unterschreitet selbst die niedrigsten Anstandsregeln!</AM_RoughLiving_Disliked_AteWithoutATable.stages.0.description>
+</LanguageData>

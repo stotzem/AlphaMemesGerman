@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: burnt coffee beans -->
+    <AM_CoffeeRoastingBurnt.stages.0.label>verbrannte Kaffeebohnen</AM_CoffeeRoastingBurnt.stages.0.label>
+    <!-- EN: The roasting was an affront to the sacred art of coffee. This desecration will linger in my thoughts. -->
+    <AM_CoffeeRoastingBurnt.stages.0.description>Diese Röstung war ein Affront gegen die heilige Kunst des Kaffees. Diese Schändung geht mir nicht aus dem Kopf.</AM_CoffeeRoastingBurnt.stages.0.description>
+
+    <!-- EN: underwhelming coffee roasting -->
+    <AM_CoffeeRoastingUnderwhelming.stages.0.label>enttäuschendes Kaffeerösten</AM_CoffeeRoastingUnderwhelming.stages.0.label>
+    <!-- EN: The roasting lacked the care and craft it deserved. It felt hollow and uninspired. -->
+    <AM_CoffeeRoastingUnderwhelming.stages.0.description>Der Röstung fehlten die Sorgfalt und das Können, die sie verdient hätte. Sie wirkte hohl und einfallslos.</AM_CoffeeRoastingUnderwhelming.stages.0.description>
+
+    <!-- EN: rich coffee roasting -->
+    <AM_CoffeeRoastingRich.stages.0.label>aromatisches Kaffeerösten</AM_CoffeeRoastingRich.stages.0.label>
+    <!-- EN: That was a delightful moment of connection with the art of coffee roasting. It left me feeling renewed. -->
+    <AM_CoffeeRoastingRich.stages.0.description>Das war ein wunderbarer Moment der Verbundenheit mit der Kunst des Kaffeeröstens. Ich fühle mich wie neugeboren.</AM_CoffeeRoastingRich.stages.0.description>
+
+    <!-- EN: masterful coffee roasting -->
+    <AAM_CoffeeRoastingMasterful.stages.0.label>meisterhaftes Kaffeerösten</AAM_CoffeeRoastingMasterful.stages.0.label>
+    <!-- EN: The roasting was a profound experience, an unforgettable communion with the sacred art of coffee. -->
+    <AAM_CoffeeRoastingMasterful.stages.0.description>Das Rösten war eine tiefgreifende Erfahrung, eine unvergessliche Kommunion mit der heiligen Kunst des Kaffees.</AAM_CoffeeRoastingMasterful.stages.0.description>
+</LanguageData>

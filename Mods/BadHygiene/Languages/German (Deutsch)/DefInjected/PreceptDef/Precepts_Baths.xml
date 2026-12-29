@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: desired -->
+    <AM_Baths_Desired.label>erwünscht</AM_Baths_Desired.label>
+    <!-- EN: Water is not just a necessity; it is a sacred medium for renewal and purity. The presence of bathtubs and showers reflects our devotion to cleanliness, both physical and spiritual. To neglect such facilities is to fall into disgrace, while their abundance brings harmony and joy. -->
+    <AM_Baths_Desired.description>Wasser ist nicht nur eine Notwendigkeit, es ist ein heiliges Mittel der Erneuerung und Reinheit. Badewannen und Duschen zeigen unsere Hingabe an die Sauberkeit, körperlich wie geistig. Wer sie vernachlässigt, fällt in Ungnade, doch wo es sie im Überfluss gibt, herrschen Harmonie und Freude.</AM_Baths_Desired.description>
+    <!-- EN: No bathtubs or showers -->
+    <AM_Baths_Desired.comps.0.thoughtStageDescriptions.0>Keine Badewannen oder Duschen</AM_Baths_Desired.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Very few bathtubs and showers (less than 1 per colonist) -->
+    <AM_Baths_Desired.comps.0.thoughtStageDescriptions.1>Sehr wenige Badewannen und Duschen (weniger als 1 pro Kolonist)</AM_Baths_Desired.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Enough bathtubs and showers (less than 1.25 per colonist) -->
+    <AM_Baths_Desired.comps.0.thoughtStageDescriptions.2>Genug Badewannen und Duschen (weniger als 1,25 pro Kolonist)</AM_Baths_Desired.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Lots of bathtubs and showers (1.25 per colonist or more) -->
+    <AM_Baths_Desired.comps.0.thoughtStageDescriptions.3>Viele Badewannen und Duschen (mindestens 1,25 pro Kolonist)</AM_Baths_Desired.comps.0.thoughtStageDescriptions.3>
+</LanguageData>

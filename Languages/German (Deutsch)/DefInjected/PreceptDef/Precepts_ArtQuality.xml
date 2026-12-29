@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: expected -->
+    <AM_ArtQuality_Expected.label>erwartet</AM_ArtQuality_Expected.label>
+    <!-- EN: The true work of art is but a shadow of divine perfection. There is no valid excuse for shoddily executed art, and we shouldn't have to suffer it.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - Colonists with "High" expectations or higher will demand high quality art. Art quality will be averaged between all art pieces present in the colony. -->
+    <AM_ArtQuality_Expected.description>Das wahre Kunstwerk ist nur ein Schatten der göttlichen Vollkommenheit. Für schlampig ausgeführte Kunst gibt es keine Entschuldigung, und wir sollten sie nicht ertragen müssen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Kolonisten mit hohen oder höheren Erwartungen verlangen hochwertige Kunst. Maßgeblich ist die Durchschnittsqualität aller Kunstwerke in der Kolonie.</AM_ArtQuality_Expected.description>
+    <!-- EN: Awful art -->
+    <AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.0>Üble Kunst</AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.0>
+    <!-- EN: Poor art -->
+    <AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.1>Schlechte Kunst</AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.1>
+    <!-- EN: Normal art -->
+    <AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.2>Normale Kunst</AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.2>
+    <!-- EN: Good art -->
+    <AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.3>Gute Kunst</AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.3>
+    <!-- EN: Excellent art -->
+    <AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.4>Exzellente Kunst</AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.4>
+    <!-- EN: Masterwork art -->
+    <AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.5>Meisterliche Kunst</AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.5>
+    <!-- EN: Legendary art -->
+    <AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.6>Legendäre Kunst</AM_ArtQuality_Expected.comps.0.thoughtStageDescriptions.6>
+</LanguageData>

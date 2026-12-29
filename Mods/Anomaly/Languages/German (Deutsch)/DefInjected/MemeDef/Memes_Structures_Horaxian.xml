@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: void-touched -->
+    <AM_Structure_Horaxian.label>Von der Leere berührt</AM_Structure_Horaxian.label>
+    <!-- EN: Space to you is a sterile grid, governed by logic. But we perceive the truth—a boundless sea of nightmares beneath the facade. From its depths, a mind rules, its tendrils stretching from the abyss to bless those who heed its call. -->
+    <AM_Structure_Horaxian.description>Für dich ist der Weltraum ein steriles Raster, von Logik beherrscht. Doch wir erkennen die Wahrheit: ein grenzenloses Meer aus Albträumen unter der Fassade. Aus seinen Tiefen herrscht ein Geist, dessen Tentakel aus dem Abgrund greifen, um jene zu segnen, die seinem Ruf folgen.</AM_Structure_Horaxian.description>
+    <!-- EN: abyssal sanctum -->
+    <AM_Structure_Horaxian.worshipRoomLabel>abgründiges Sanktum</AM_Structure_Horaxian.worshipRoomLabel>
+    <!-- EN:
+        <li>memeAdjective-&gt;shadowed</li>
+        <li>memeAdjective-&gt;abyssal</li>
+        <li>memeAdjective-&gt;corrupt</li>
+        <li>memeAdjective-&gt;tainted</li>
+        <li>memeLeaderNoun-&gt;shadowcaller</li>
+        <li>memeLeaderNoun-&gt;darkseer</li>
+        <li>memeMoralist-&gt;shadowbound acolyte</li>
+        <li>memeMoralist-&gt;netherseeker</li>
+        <li>memeMoralist-&gt;darkwatcher</li>
+        <li>memeMoralist-&gt;voidweaver</li>
+    -->
+    <AM_Structure_Horaxian.generalRules.rulesStrings>
+        <li>memeAdjective-&gt;schattenhaft</li>
+        <li>memeAdjective-&gt;abgründig</li>
+        <li>memeAdjective-&gt;verderbt</li>
+        <li>memeAdjective-&gt;befleckt</li>
+        <li>memeComPrefix-&gt;Schatten</li>
+        <li>memeComPrefix-&gt;Abgrund</li>
+        <li>memeLeaderNoun-&gt;Schattenrufer</li>
+        <li>memeLeaderNoun-&gt;Dunkelseher</li>
+        <li>memeLeaderNounGender-&gt;|M|Schattenrufer</li>
+        <li>memeLeaderNounGender-&gt;|M|Dunkelseher</li>
+        <li>memeLeaderNounComSuffix-&gt;schattenrufer</li>
+        <li>memeLeaderNounComSuffix-&gt;dunkelseher</li>
+        <li>memeMoralist-&gt;Schattenakolyth</li>
+        <li>memeMoralist-&gt;Untergrundsucher</li>
+        <li>memeMoralist-&gt;Dunkelwächter</li>
+        <li>memeMoralist-&gt;Leerenweber</li>
+        <li>memeMoralistGender-&gt;|M|Schattenakolyth</li>
+        <li>memeMoralistGender-&gt;|M|Untergrundsucher</li>
+        <li>memeMoralistGender-&gt;|M|Dunkelwächter</li>
+        <li>memeMoralistGender-&gt;|M|Leerenweber</li>
+        <li>memeMoralistComSuffix-&gt;schattenakolyth</li>
+        <li>memeMoralistComSuffix-&gt;untergrundsucher</li>
+        <li>memeMoralistComSuffix-&gt;dunkelwächter</li>
+        <li>memeMoralistComSuffix-&gt;leerenweber</li>
+    </AM_Structure_Horaxian.generalRules.rulesStrings>
+    <!-- EN: void-touched -->
+    <AM_Structure_Horaxian.symbolPacks.0.theme>der Leere</AM_Structure_Horaxian.symbolPacks.0.theme>
+    <!-- EN: void-touched -->
+    <AM_Structure_Horaxian.symbolPacks.0.adjective>leerenberührt</AM_Structure_Horaxian.symbolPacks.0.adjective>
+    <!-- EN: nightmare devotee -->
+    <AM_Structure_Horaxian.symbolPacks.0.member>Albtraumjünger</AM_Structure_Horaxian.symbolPacks.0.member>
+</LanguageData>

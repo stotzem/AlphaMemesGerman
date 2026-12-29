@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: sanguophage -->
+    <AM_HuntFocus_Sanguophage.label>Sanguophagen</AM_HuntFocus_Sanguophage.label>
+    <!-- EN: Our purpose is clear: to seek out the cursed sanguophages wherever they may hide.\n\nNormal Sanguophages will be the focus of this precept.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt;\n - All attacks against a Sanguophage will cause extra 10 burn damage.\n - You'll get extra hunt focus precepts with VE Races - Sanguophage and Alpha Genes. -->
+    <AM_HuntFocus_Sanguophage.description>Unser Ziel ist klar: die verfluchten Sanguophagen aufzuspüren, wo immer sie sich verstecken.\n\nDieses Gebot richtet sich gegen gewöhnliche Sanguophagen.\n\n&lt;color=#E5E54C&gt;Auswirkung im Spiel:&lt;/color&gt;\n - Alle Angriffe gegen Sanguophagen verursachen 10 zusätzlichen Verbrennungsschaden.\n - Mit VE Races - Sanguophage und Alpha Genes gibt es weitere Gebote für den Jagdschwerpunkt.</AM_HuntFocus_Sanguophage.description>
+</LanguageData>

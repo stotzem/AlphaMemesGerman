@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+    <AM_SparringMatchOutcome.description>Je nach Ritualqualität erhalten Teilnehmer zwischen {MINMOOD} und {MAXMOOD} Stimmung für {MOODDAYS} Tage.</AM_SparringMatchOutcome.description>
+    <!-- EN: Duelists and viewers will gain melee combat experience. -->
+    <AM_SparringMatchOutcome.extraPredictedOutcomeDescriptions.0>Duellanten und Zuschauer sammeln Erfahrung im Nahkampf.</AM_SparringMatchOutcome.extraPredictedOutcomeDescriptions.0>
+    <!-- EN: Spectators will gain a mood boost and fill their recreation bars. -->
+    <AM_SparringMatchOutcome.extraPredictedOutcomeDescriptions.1>Zuschauer erhalten einen Stimmungsbonus, und ihr Bedürfnis nach Entspannung wird gestillt.</AM_SparringMatchOutcome.extraPredictedOutcomeDescriptions.1>
+    <!-- EN: participant count -->
+    <AM_SparringMatchOutcome.comps.0.label>Teilnehmerzahl</AM_SparringMatchOutcome.comps.0.label>
+    <!-- EN: leader present -->
+    <AM_SparringMatchOutcome.comps.1.label>Anführer anwesend</AM_SparringMatchOutcome.comps.1.label>
+    <!-- EN: room impressiveness -->
+    <AM_SparringMatchOutcome.comps.2.label>Raumeindruck</AM_SparringMatchOutcome.comps.2.label>
+    <!-- EN: {PAWN_labelShort}'s social impact -->
+    <AM_SparringMatchOutcome.comps.3.label>Sozialer Eindruck von {PAWN_labelShort}</AM_SparringMatchOutcome.comps.3.label>
+    <!-- EN: speaker's social impact -->
+    <AM_SparringMatchOutcome.comps.3.labelAbstract>Sozialer Eindruck des Redners</AM_SparringMatchOutcome.comps.3.labelAbstract>
+    <!-- EN: Embarrassing -->
+    <AM_SparringMatchOutcome.outcomeChances.0.label>Peinlich</AM_SparringMatchOutcome.outcomeChances.0.label>
+    <!-- EN: The {0} was embarrassing. The match lacked skill, discipline, and respect. It was a shameful display that will not be easily forgotten. -->
+    <AM_SparringMatchOutcome.outcomeChances.0.description>Das Ritual '{0}' war peinlich. Dem Kampf fehlte es an Können, Disziplin und Respekt. Diese beschämende Darbietung wird so schnell niemand vergessen.</AM_SparringMatchOutcome.outcomeChances.0.description>
+    <!-- EN: Uneventful -->
+    <AM_SparringMatchOutcome.outcomeChances.1.label>Ereignislos</AM_SparringMatchOutcome.outcomeChances.1.label>
+    <!-- EN: The {0} was uneventful. The match lacked energy and intensity, leaving everyone feeling unimpressed. -->
+    <AM_SparringMatchOutcome.outcomeChances.1.description>Das Ritual '{0}' war ereignislos. Dem Kampf fehlte es an Energie und Intensität, und niemand war beeindruckt.</AM_SparringMatchOutcome.outcomeChances.1.description>
+    <!-- EN: Invigorating -->
+    <AM_SparringMatchOutcome.outcomeChances.2.label>Belebend</AM_SparringMatchOutcome.outcomeChances.2.label>
+    <!-- EN: The {0} was invigorating. A lively match that showcased skill and spirit, leaving everyone feeling energized. -->
+    <AM_SparringMatchOutcome.outcomeChances.2.description>Das Ritual '{0}' war belebend. Ein lebhafter Kampf voller Können und Kampfgeist, der allen neue Energie gab.</AM_SparringMatchOutcome.outcomeChances.2.description>
+    <!-- EN: Exhilarating -->
+    <AM_SparringMatchOutcome.outcomeChances.3.label>Berauschend</AM_SparringMatchOutcome.outcomeChances.3.label>
+    <!-- EN: The {0} was exhilarating! A breathtaking display of mastery and determination, leaving a lasting impression on everyone present. -->
+    <AM_SparringMatchOutcome.outcomeChances.3.description>Das Ritual '{0}' war berauschend! Eine atemberaubende Vorführung von Meisterschaft und Entschlossenheit, die bei allen Anwesenden bleibenden Eindruck hinterließ.</AM_SparringMatchOutcome.outcomeChances.3.description>
+</LanguageData>

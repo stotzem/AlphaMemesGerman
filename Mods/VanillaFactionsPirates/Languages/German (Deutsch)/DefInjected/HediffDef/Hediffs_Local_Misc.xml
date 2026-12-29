@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Warcasket Life Support -->
+    <AM_WarCasketLifeSupport.label>Warcasket-Lebenserhaltung</AM_WarCasketLifeSupport.label>
+    <!-- EN: This person is alive against all odds, without the warcasket they would perish immediately. -->
+    <AM_WarCasketLifeSupport.description>Diese Person lebt entgegen jeder Wahrscheinlichkeit. Ohne das Warcasket würde sie sofort sterben.</AM_WarCasketLifeSupport.description>
+</LanguageData>

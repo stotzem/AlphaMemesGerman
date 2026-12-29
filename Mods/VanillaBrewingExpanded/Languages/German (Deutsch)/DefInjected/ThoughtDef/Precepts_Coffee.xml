@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: drank coffee -->
+    <AM_CoffeeDrinking_Required_DrankCoffee.stages.0.label>Kaffee getrunken</AM_CoffeeDrinking_Required_DrankCoffee.stages.0.label>
+    <!-- EN: That coffee was refreshing and invigorating. A nice moment of energy and focus. -->
+    <AM_CoffeeDrinking_Required_DrankCoffee.stages.0.description>Dieser Kaffee war erfrischend und belebend. Ein schöner Moment der Energie und Konzentration.</AM_CoffeeDrinking_Required_DrankCoffee.stages.0.description>
+
+    <!-- EN: drank specialty coffee -->
+    <AM_CoffeeDrinking_Required_DrankSpecialtyCoffee.stages.0.label>Kaffeespezialität getrunken</AM_CoffeeDrinking_Required_DrankSpecialtyCoffee.stages.0.label>
+    <!-- EN: That specialty coffee was exquisite—rich, aromatic, and exactly what I needed. -->
+    <AM_CoffeeDrinking_Required_DrankSpecialtyCoffee.stages.0.description>Diese Kaffeespezialität war exquisit – vollmundig, aromatisch und genau das, was ich gebraucht habe.</AM_CoffeeDrinking_Required_DrankSpecialtyCoffee.stages.0.description>
+</LanguageData>
